@@ -1,5 +1,140 @@
 [
   {
+    "id": "70739d00b451249cf578453423b1b707",
+    "title": "OpenAI звинуватила Apple у крадіжці секретів і тиску на постачальників • Межа",
+    "description": "Судова боротьба у протистоянні Apple та OpenAI загострилась: розробник ChatGPT подав зустрічний позов проти компанії із Купертіно зі звинуваченнями у крадіжці комерційних таємниць і спробах перешкодити розробці її майбутніх пристроїв, зокрема шляхом \"залякування\" потенційних партнерів.",
+    "content": "Судова боротьба у протистоянні Apple та OpenAI загострилась: розробник ChatGPT подав зустрічний позов проти компанії із Купертіно зі звинуваченнями у крадіжці комерційних таємниць і спробах перешкодити розробці її майбутніх пристроїв. Про це повідомл... [1595 chars]",
+    "url": "https://mezha.ua/news/openai-sues-apple-over-trade-secrets-317674/",
+    "image": "https://img.mezha.ua/mezha/images/doc/7/2/336353/72ab84c836e478023bc97c90f524b416.jpeg?w=1200&q=85&stamp=1795823841",
+    "publishedAt": "2026-11-28T00:01:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "6b0257d31504a630dde7752eed4e1e39",
+      "name": "Mezha",
+      "url": "https://mezha.ua"
+    }
+  },
+  {
+    "id": "524c01ff081cedee7453dd8747d867d3",
+    "title": "OpenAI подала зустрічний позов проти Apple",
+    "description": "Apple звинуватила OpenAI у викраденні комерційної таємниці, після чого отримала зустрічний позов із звинуваченням у недобросовісній діловій практиці.",
+    "content": "Apple звинуватила OpenAI у викраденні комерційної таємниці, після чого отримала зустрічний позов із звинуваченням у недобросовісній діловій практиці.\nКомпанія OpenAI у п’ятницю, 27 листопада подала позов проти Apple, звинувативши технологічного гіган... [2853 chars]",
+    "url": "https://ua.korrespondent.net/business/companies/4932723-OpenAI-podala-zustrichnyi-pozov-proty-Apple",
+    "image": "https://kor.ill.in.ua/m/1260x900/4657706.jpg",
+    "publishedAt": "2026-11-27T22:53:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
+      "name": "Korrespondent.net",
+      "url": "https://ua.korrespondent.net"
+    }
+  },
+  {
+    "id": "21a0450a33da66a3bf2adebafeeeafef",
+    "title": "прихована функція допоможе відчинити авто",
+    "description": "Якщо розрядилася батарейка в автомобільному ключі, не поспішайте викликати евакуатор. Експерти пояснили, як відчинити авто та завести двигун без брелока.",
+    "content": "Автомобільні технології еволюціонували за останні роки. Зокрема тепер в автомобілі однією з таких технологій є безключовий доступ та запуск двигуна. Про це пише Elmotor.\n\"Те, що раніше вимагало дістати брелок із кишені, розкласти ключ і вставити його... [2783 chars]",
+    "url": "https://www.unian.ua/curiosities/sila-batareyka-v-avtomobilnomu-klyuchi-prihovana-funkciya-dopomozhe-vidchiniti-avto-13573371.html",
+    "image": "https://images.unian.net/photos/2026_11/thumb_files/620_324_1795784297-4187.jpg?1",
+    "publishedAt": "2026-11-27T22:23:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "d4361862486677369ff2ae7719b8d313",
+      "name": "УНІАН",
+      "url": "https://www.unian.ua"
+    }
+  },
+  {
+    "id": "3eda7fd6b34082bbdc7ea64e4cab185c",
+    "title": "Toyota презентувала революційний двигун",
+    "description": "Компанія Toyota представила абсолютно новий кросовер Innova HyCross, який вперше для Індії отримав технологію flex-fuel.",
+    "content": "Компанія Toyota представила абсолютно новий кросовер Innova HyCross, який вперше для Індії отримав технологію flex-fuel.\nToyota показала новий кросовер Innova Hycross.\nНовинка отримала технологію flex-fuel.\nАвтомобіль використовує різні паливні суміш... [3692 chars]",
+    "url": "https://motorcar.com.ua/news/toyota-innova-revolyuczijnyj-dvygun-2026/",
+    "image": "https://motorcar.com.ua/wp-content/uploads/2026/11/toyota-innova-hycross-flex-fuel.jpg",
+    "publishedAt": "2026-11-27T19:22:41Z",
+    "lang": "uk",
+    "source": {
+      "id": "ccf5b23cf2f813320e7baafea8cf4ea7",
+      "name": "Motorcar",
+      "url": "https://motorcar.com.ua"
+    }
+  },
+  {
+    "id": "339d69a086be776985dbf2944124f611",
+    "title": "Toyota оновила позашляховик 4Runner: усі комплектації подорожчали",
+    "description": "Базова версія SR5 тепер коштує від $45 085. Усі комплектації позашляховика отримали підігрів передніх сидінь, а дорожчі модифікації - додаткові оновлення оснащення.",
+    "content": "Базова версія SR5 тепер коштує від $45 085. Усі комплектації позашляховика отримали підігрів передніх сидінь, а дорожчі модифікації - додаткові оновлення оснащення.\nКомпанія Toyota представила 4Runner 2027 модельного року в США та підвищила ціни на в... [2599 chars]",
+    "url": "https://ua.korrespondent.net/lifestyle/motors/4932684-Toyota-onovyla-pozashliakhovyk-4Runner-usi-komplektatsii-podorozhchaly",
+    "image": "https://kor.ill.in.ua/m/1260x900/4657426.jpg",
+    "publishedAt": "2026-11-27T18:42:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
+      "name": "Korrespondent.net",
+      "url": "https://ua.korrespondent.net"
+    }
+  },
+  {
+    "id": "b5ae890307eca3a0db4f15223347bf2e",
+    "title": "Світові загрожує новий дефіцит дизелю у 2027 році",
+    "description": "Ремонти НПЗ та перебої постачання з РФ і Близького Сходу загрожують дефіцитом дизелю у 2027 році. Найвразливішими називають Європу й Латинську Америку.",
+    "content": "Світовий ринок дизелю може перейти в дефіцит у другому кварталі 2027 року через ремонти нафтопереробних заводів та перебої з постачанням із Росії й Близького Сходу.\nПро це пише Reuters із посиланням на галузеві прогнози.\nЕкспорт газойлю з Близького С... [738 chars]",
+    "url": "https://epravda.com.ua/energetika/svitovi-zagrozhuye-deficit-dizelyu-u-drugomu-kvartali-2027-roku-828136/",
+    "image": "https://img.epravda.com.ua/epravda/images/doc/4/2/201670/42d2ecafbb2c1b1608be1f34d9c31dc0.jpeg?w=1920&q=85",
+    "publishedAt": "2026-11-27T18:20:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "9b9cf9e76aeefea346957bfe5f6dafc5",
+      "name": "Економічна правда",
+      "url": "https://epravda.com.ua"
+    }
+  },
+  {
+    "id": "8d2983161f2b7f018749880a85658eaa",
+    "title": "Характеристики нового Nissan Terrano стали відомі до прем'єри",
+    "description": "Документи китайського Міністерства промисловості та інформаційних технологій розкрили габарити, характеристики двигунів, буксирувальні можливості та позашляхове оснащення нового Nissan Terrano PHEV.",
+    "content": "Документи китайського Міністерства промисловості та інформаційних технологій розкрили габарити, характеристики двигунів, буксирувальні можливості та позашляхове оснащення нового Nissan Terrano PHEV.\nКомпанія Nissan готує повернення назви Terrano у ви... [2730 chars]",
+    "url": "https://ua.korrespondent.net/lifestyle/motors/4932679-kharakterystyky-novoho-Nissan-Terrano-staly-vidomi-do-premiery",
+    "image": "https://kor.ill.in.ua/m/1260x900/4657397.jpg",
+    "publishedAt": "2026-11-27T18:19:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
+      "name": "Korrespondent.net",
+      "url": "https://ua.korrespondent.net"
+    }
+  },
+  {
+    "id": "8a450980d90dc867b55d3835fd6328ab",
+    "title": "Вживані електрокари стрімко дешевшають: причини",
+    "description": "Електромобілі на вторинному ринку втрачають до 55% ціни значно швидше за авто з ДВЗ. Чому так відбувається та чи варто їх купувати — читайте на Авто24.",
+    "content": "Як свідчать дані сайту caredge.com, розрив у втраті вартості між батарейними машинами та класичними авто з двигунами внутрішнього згоряння стає дедалі помітнішим. Якщо традиційні бензинові моделі за два-три роки експлуатації зазвичай позбуваються 25-... [1409 chars]",
+    "url": "https://24tv.ua/auto/premium_za_tsinoiu_masmarketu_chomu_vzhyvani_elektrokary_strimko_vtrachaiut_u_tsini_n78184",
+    "image": "https://24tv.ua/auto/resources/photos/news/202611/78184661b28c0-f5d0-4e75-9ac5-aa449e0828e4.jpg",
+    "publishedAt": "2026-11-27T18:00:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
+    }
+  },
+  {
+    "id": "dcda1ea1bbb73a056ff6910f631f2b27",
+    "title": "Скасування рейсів Norse Atlantic Airways ASA",
+    "description": "Авіакомпанія з Норвегії Norse Atlantic Airways ASA заявила про призупинення усіх рейсів – чому це відбувається. Чи збанкрутує авіакомпанія – як там намагаються заощадити гроші – Закордон.",
+    "content": "Авіакомпанія Norse Atlantic Airways ASA очікує на з'ясування, чи вдасться далі фінансувати її діяльність. І якщо найближчим часом гроші не знайдуться, рада директорів має намір подати заяву про банкрутство, повідомили у пресслужбі компанії.\nпопулярні... [1687 chars]",
+    "url": "https://24tv.ua/zakordon24/skasuvannya-reysiv-norse-atlantic-airways-asa-zbankrutuye-kompaniya_n3215720",
+    "image": "https://24tv.ua/resources/photos/news/202611/3215720.jpg?v=1795774806000&w=1200&h=675&fit=cover",
+    "publishedAt": "2026-11-27T15:03:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
+    }
+  },
+  {
     "id": "ff19f33d90123ce67ac68613d0e30e70",
     "title": "Nissan випустив кросовер NX7 із запасом ходу 1666 км",
     "description": "У Китаї дебютував новий гібридний позашляховик Nissan NX7 за 18 тисяч доларів. Усі характеристики, комплектації та фото новинки дивіться на Авто24.",
@@ -12,141 +147,6 @@
       "id": "e737a8e76b161ef4526698e2ec5f60c9",
       "name": "24 Канал",
       "url": "https://24tv.ua"
-    }
-  },
-  {
-    "id": "7d299a4d8bff4db4fcfc51f6789a80ba",
-    "title": "У JPMorgan заявили про \"капітуляцію\" біткоїна через рекордно низький коефіцієнт Strategy",
-    "description": "Коефіцієнт оцінки компанії Strategy щодо її біткоїн-резервів опустився приблизно до 0,88x, оновивши мінімум кінця червня та вказавши на «капітуляцію» на ринку біткоїна. Про це заявили аналітики JPMorgan, повідомляє The Block.",
-    "content": "За оцінками аналітиків JPMorgan, коефіцієнт оцінки Strategy щодо її біткоїн-резервів впав до 0,88x, оновивши мінімум кінця червня.\nФонд IBIT від BlackRock продовжує фіксувати відтоки капіталу навіть під час короткочасних відскоків ціни біткоїна.\nРозр... [1716 chars]",
-    "url": "https://incrypted.com/ua/u-jpmorgan-zayavili-pro-kapitulyaciyu-bitkoyina-cherez-rekordno-nizkij-koeficiyent-strategy/",
-    "image": "https://incrypted.com/wp-content/uploads/2023/07/cropped-incrypted_icon-32x32.png",
-    "publishedAt": "2026-11-27T09:22:58Z",
-    "lang": "uk",
-    "source": {
-      "id": "e6ef6ee8f68b3eada120a3b0280902b7",
-      "name": "Incrypted",
-      "url": "https://incrypted.com"
-    }
-  },
-  {
-    "id": "c1c7bbd93dc884c6c892ee683bab556b",
-    "title": "\"Повітряна батарея\": створено перший у світі детандер на 600 МВт",
-    "description": "Китай виготовив перший у світі детандер класу 600 МВт для накопичення енергії на стисненому повітрі. Як працює «повітряна батарея» і чим вона краща за літієві сховища.",
-    "content": "Китайські інженери завершили виготовлення ключового вузла для системи накопичення енергії на стисненому повітрі класу 600 МВт. Ідеться про детандер, або розширювальну машину, яку розробники називають першою у світі такої потужності. Фактично це серце... [3482 chars]",
-    "url": "https://itc.ua/ua/novini/povitryana-batareya-stvoreno-pershyj-u-sviti-detander-na-600-mvt/",
-    "image": "https://cdn.itc.ua/uploads/2026/11/detander-1.jpeg",
-    "publishedAt": "2026-11-27T08:00:42Z",
-    "lang": "uk",
-    "source": {
-      "id": "391d17d071b755a4bda37c1b43f47c2c",
-      "name": "ITC.ua",
-      "url": "https://itc.ua"
-    }
-  },
-  {
-    "id": "006a944013a7dc9c2580bf6baedbdf76",
-    "title": "Найменш ліквідні автомобілі в Україні: рейтинг моделей",
-    "description": "Інститут досліджень авторинку проаналізував понад 76 тисяч оголошень. Які вживані автомобілі найчастіше залишаються у продажу понад два місяці.",
-    "content": "Інститут досліджень авторинку проаналізував 76 385 вживаних легковиків, які вперше з'явилися в оголошеннях AUTO.RIA у серпні 2026 року. Через 60 днів у пропозиції знову зафіксували 47,5% цих автомобілів.\nЧим дорожче авто, тим важче його продати\nСеред... [1456 chars]",
-    "url": "https://24tv.ua/auto/yaki_vzhyvani_avtomobili_naivazhche_prodaty_v_ukraini_nazvani_modeli_n78151",
-    "image": "https://24tv.ua/auto/resources/photos/news/202611/781516d17a85e-5d68-4e24-af08-d61908e11a96.jpg",
-    "publishedAt": "2026-11-27T07:43:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "e737a8e76b161ef4526698e2ec5f60c9",
-      "name": "24 Канал",
-      "url": "https://24tv.ua"
-    }
-  },
-  {
-    "id": "3d599d4af11788b57b71a1e8f74a6015",
-    "title": "У Польщі відкрили перший Taco Bell: у ресторан вишикувалися величезні черги",
-    "description": "Американська мережа ресторанів Taco Bell відкрила перший заклад у Польщі. Він розташований у варшавському торговому центрі Galeria Młociny.",
-    "content": "Ілюстративне фото: shoppingmalldova.md\nАмериканська мережа ресторанів Taco Bell відкрила перший заклад у Польщі. Він розташований у варшавському торговому центрі Galeria Młociny. Про це повідомляє Dla Handlu.\nВідкриття Taco Bell викликало фурор — пер... [1049 chars]",
-    "url": "https://retailers.ua/news/menedjment/u-polschi-vidkrili-pershiy-taco-bell-u-restoran-vishikuvalisya-velichezni-chergi",
-    "image": "https://retailers.ua/media/news/364-s/00/22/22455/777-34627.jpg",
-    "publishedAt": "2026-11-27T03:26:51Z",
-    "lang": "uk",
-    "source": {
-      "id": "e1db65ee22b4e2d08bcca5c44a306103",
-      "name": "Retailers.ua",
-      "url": "https://retailers.ua"
-    }
-  },
-  {
-    "id": "4517ff64627f700c63eac27b756c3ab6",
-    "title": "OKKO: хто володіє мережею АЗК і скільки заробляє паливний бізнес",
-    "description": "OKKO — одна з найбільших мереж АЗК в Україні, заснована підприємцем Віталієм Антоновим. Розповідаємо, хто володіє паливним бізнесом, як розвивається мережа та скільки вона заробляє.",
-    "content": "Колаж Retailers\nOKKO — одна з найбільших мереж автозаправних комплексів України. Компанія входить до однойменної групи, засновником якої є підприємець Віталій Антонов. Основний паливний бізнес розвиває АТ \"Концерн Галнафтогаз\"\nХто володіє OKKO\nВіталі... [4139 chars]",
-    "url": "https://retailers.ua/news/menedjment/okko-hto-volodiye-merejeyu-azk-i-skilki-zaroblyaye-palivniy-biznes",
-    "image": "https://retailers.ua/media/news/364-s/00/22/22454/c1f11889-f86d-44f7-b35d-6223e3d8b355-34637.jpg",
-    "publishedAt": "2026-11-27T02:01:47Z",
-    "lang": "uk",
-    "source": {
-      "id": "e1db65ee22b4e2d08bcca5c44a306103",
-      "name": "Retailers.ua",
-      "url": "https://retailers.ua"
-    }
-  },
-  {
-    "id": "e07beb5924a917fa442f92228bc6c113",
-    "title": "Трамп готовий помилувати голову NVIDIA у разі необхідності • Межа",
-    "description": "Дональд Трамп висловив готовність помилувати Дженсена Хуанга, відповідаючи на питання щодо виступу голови NVIDIA у Конгресі, але впевнений у його чесності. Водночас уряд США не проводив розслідування щодо Хуанга.",
-    "content": "В інтерв'ю The Post президент США Дональд Трамп висловив готовність помилувати Дженсена Хуанга, відповідаючи на питання щодо виступу генерального директора NVIDIA у Конгресі. Трамп продовжував наполягати на невинності Хуанга, однак Генеральний прокур... [1796 chars]",
-    "url": "https://mezha.ua/news/donald-tramp-gotuyetsya-pomiluvati-golovu-nvidia-317628/",
-    "image": "https://img.mezha.ua/mezha/images/doc/7/6/336067/76b2c56d4bf9a9f80771df9f4b18f2b9.jpeg?w=1200&q=85&stamp=1795718079",
-    "publishedAt": "2026-11-26T23:12:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "6b0257d31504a630dde7752eed4e1e39",
-      "name": "Mezha",
-      "url": "https://mezha.ua"
-    }
-  },
-  {
-    "id": "8f3927da68b0efac2de8d0627b0de689",
-    "title": "Китайська BYD намагається придбати автозавод Ineos у Франції",
-    "description": "Китайський автовиробник розпочав ексклюзивні переговори щодо підприємства в Амбаші. У разі укладення угоди це стане другим заводом BYD із виробництва автомобілів у Європі.",
-    "content": "Китайський автовиробник розпочав ексклюзивні переговори щодо підприємства в Амбаші. У разі укладення угоди це стане другим заводом BYD із виробництва автомобілів у Європі.\nКитайська компанія BYD веде переговори з Ineos Automotive щодо придбання автом... [1527 chars]",
-    "url": "https://ua.korrespondent.net/business/auto/4932360-kytaiska-BYD-namahaietsia-prydbaty-avtozavod-Ineos-u-frantsii",
-    "image": "https://kor.ill.in.ua/m/1260x900/4655865.jpg",
-    "publishedAt": "2026-11-26T20:16:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
-      "name": "Korrespondent.net",
-      "url": "https://ua.korrespondent.net"
-    }
-  },
-  {
-    "id": "074ef259ba278aaedd7f8c2b7e8da21c",
-    "title": "Suzuki представила новий Ignis, який став повністю електричним",
-    "description": "Компактний електрокросовер отримав батарею на 26 кВт·год, двигун потужністю 90 к.с. та чотиримісний салон. Продажі новинки мають розпочатися влітку 2027 року.",
-    "content": "Компактний електрокросовер отримав батарею на 26 кВт·год, двигун потужністю 90 к.с. та чотиримісний салон. Продажі новинки мають розпочатися влітку 2027 року.\nКомпанія Suzuki представила нове покоління компактної моделі Ignis, яка вперше за свою істо... [2570 chars]",
-    "url": "https://ua.korrespondent.net/lifestyle/motors/4932355-Suzuki-predstavyla-novyi-Ignis-yakyi-stav-povnistui-elektrychnym",
-    "image": "https://kor.ill.in.ua/m/1260x900/4655833.jpg",
-    "publishedAt": "2026-11-26T19:56:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
-      "name": "Korrespondent.net",
-      "url": "https://ua.korrespondent.net"
-    }
-  },
-  {
-    "id": "55dc0e3fa846e20a8ab85852b32630a6",
-    "title": "Новий кросовер Renault Boreal дебютував в Україні",
-    "description": "Французький бренд Renault презентував новий кросовер Boreal для українського ринку. Старт продажів призначено на 27 листопада 2026 року.",
-    "content": "Французький бренд Renault презентував новий кросовер Boreal для українського ринку. Старт продажів призначено на 27 листопада 2026 року.\nRenault Boreal дебютував на українському ринку.\nКросовер позиціонується як глобальна модель.\nВ Україні новинка ст... [4177 chars]",
-    "url": "https://motorcar.com.ua/news/krosover-renault-boreal-debyut-ukrayina-2026/",
-    "image": "https://motorcar.com.ua/wp-content/uploads/2026/11/2026-renault-boreal.webp",
-    "publishedAt": "2026-11-26T19:31:50Z",
-    "lang": "uk",
-    "source": {
-      "id": "ccf5b23cf2f813320e7baafea8cf4ea7",
-      "name": "Motorcar",
-      "url": "https://motorcar.com.ua"
     }
   }
 ]
