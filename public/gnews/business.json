@@ -1,5 +1,35 @@
 [
   {
+    "id": "aa85aa7d445ebc1bc618bd2e20bf9e27",
+    "title": "Дуров закликав власників iPhone оновити iOS",
+    "description": "Telegram розсилає власникам iPhone повідомлення із закликом оновити iOS. Деталі та заява Дурова ᐅTSN.ua (новини 1+1).",
+    "content": "Месенджер Telegram почав надсилати користувачам iPhone повідомлення із закликом оновити операційну систему iOS. Засновник платформи Павло Дуров заявив про нібито масові хакерські атаки на власників смартфонів Apple.\nПро це Дуров написав у соцмережі X... [639 chars]",
+    "url": "https://tsn.ua/nauka_it/durov-zaklykaye-vlasnykiv-iphone-terminovo-onovyty-smartfony-u-chomu-prychyna-3229287.html",
+    "image": "https://img.tsn.ua/cached/512/tsn-fc8d4bb0191801bebf97b41f256288af/thumbs/1200x630/55/c0/412a739c7e513c6ab4be89230f63c055.jpeg",
+    "publishedAt": "2026-11-28T10:17:13Z",
+    "lang": "uk",
+    "source": {
+      "id": "ae8b9c98d707754fca5e1ea622855c50",
+      "name": "ТСН",
+      "url": "https://tsn.ua"
+    }
+  },
+  {
+    "id": "03d814c25a93a3e94080259725473515",
+    "title": "Битий автомобіль віком 57 років продали дорожче за новий Lexus",
+    "description": "На страховому аукціоні в США продали пошкоджений Plymouth Road Runner 1969 року за ціною нового Lexus. Чим цей американський маслкар цікавий колекціонерам.",
+    "content": "За даними історії аукціонних торгів, червоний Plymouth із механічною коробкою передач продали у листопаді 2026 року. Автомобіль має пошкодження передньої частини кузова та обох боків, хоча, за інформацією аукціону, заводиться і може самостійно рухати... [1684 chars]",
+    "url": "https://24tv.ua/auto/bytyi_avtomobil_vikom_57_rokiv_prodaly_dorozhche_za_novyi_lexus_n78069",
+    "image": "https://24tv.ua/auto/resources/photos/news/202611/780692a005f84-5827-4c9e-a6aa-f1a84edaa9ae.jpg",
+    "publishedAt": "2026-11-28T08:29:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
+    }
+  },
+  {
     "id": "70739d00b451249cf578453423b1b707",
     "title": "OpenAI звинуватила Apple у крадіжці секретів і тиску на постачальників • Межа",
     "description": "Судова боротьба у протистоянні Apple та OpenAI загострилась: розробник ChatGPT подав зустрічний позов проти компанії із Купертіно зі звинуваченнями у крадіжці комерційних таємниць і спробах перешкодити розробці її майбутніх пристроїв, зокрема шляхом \"залякування\" потенційних партнерів.",
@@ -112,36 +142,6 @@
     "url": "https://24tv.ua/auto/premium_za_tsinoiu_masmarketu_chomu_vzhyvani_elektrokary_strimko_vtrachaiut_u_tsini_n78184",
     "image": "https://24tv.ua/auto/resources/photos/news/202611/78184661b28c0-f5d0-4e75-9ac5-aa449e0828e4.jpg",
     "publishedAt": "2026-11-27T18:00:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "e737a8e76b161ef4526698e2ec5f60c9",
-      "name": "24 Канал",
-      "url": "https://24tv.ua"
-    }
-  },
-  {
-    "id": "dcda1ea1bbb73a056ff6910f631f2b27",
-    "title": "Скасування рейсів Norse Atlantic Airways ASA",
-    "description": "Авіакомпанія з Норвегії Norse Atlantic Airways ASA заявила про призупинення усіх рейсів – чому це відбувається. Чи збанкрутує авіакомпанія – як там намагаються заощадити гроші – Закордон.",
-    "content": "Авіакомпанія Norse Atlantic Airways ASA очікує на з'ясування, чи вдасться далі фінансувати її діяльність. І якщо найближчим часом гроші не знайдуться, рада директорів має намір подати заяву про банкрутство, повідомили у пресслужбі компанії.\nпопулярні... [1687 chars]",
-    "url": "https://24tv.ua/zakordon24/skasuvannya-reysiv-norse-atlantic-airways-asa-zbankrutuye-kompaniya_n3215720",
-    "image": "https://24tv.ua/resources/photos/news/202611/3215720.jpg?v=1795774806000&w=1200&h=675&fit=cover",
-    "publishedAt": "2026-11-27T15:03:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "e737a8e76b161ef4526698e2ec5f60c9",
-      "name": "24 Канал",
-      "url": "https://24tv.ua"
-    }
-  },
-  {
-    "id": "ff19f33d90123ce67ac68613d0e30e70",
-    "title": "Nissan випустив кросовер NX7 із запасом ходу 1666 км",
-    "description": "У Китаї дебютував новий гібридний позашляховик Nissan NX7 за 18 тисяч доларів. Усі характеристики, комплектації та фото новинки дивіться на Авто24.",
-    "content": "Як повідомляє видання Motor1, публічна прем'єра четвертої моделі з лінійки N Series відбулася 27 листопада на автосалоні в Гуанчжоу. Виробник одразу відкрив продажі, запропонувавши покупцям три комплектації з дуже агресивною ціновою політикою.\nБазова... [1752 chars]",
-    "url": "https://24tv.ua/auto/tsina_vrazhaie_nissan_pokazav_novyi_hibrydnyi_krosover_nx7_iz_zapasom_khodu_ponad_1600_km_n78166",
-    "image": "https://24tv.ua/auto/resources/photos/news/202611/7816674ed8b82-a778-4a5f-984e-c32afd7d0c33.jpg",
-    "publishedAt": "2026-11-27T11:30:00Z",
     "lang": "uk",
     "source": {
       "id": "e737a8e76b161ef4526698e2ec5f60c9",
