@@ -1,5 +1,65 @@
 [
   {
+    "id": "a7d53220d9aa42a5f8f8f8cab0821765",
+    "title": "Біткоїн у падінні встановив черговий антирекорд",
+    "description": "Найбільша криптовалюта світу впала на цілих 22% до 41 985 доларів, подолавши показник січня 2024 року.",
+    "content": "Найбільша криптовалюта світу впала на цілих 22% до 41 985 доларів, подолавши показник січня 2024 року.\nЦіна біткоїна вперше з початку 2024 року впала до позначки нижче 42 тисяч доларів. У п'ятницю, 4 грудня, найбільша криптовалюта впала на цілих 22% ... [1101 chars]",
+    "url": "https://ua.korrespondent.net/business/financial/4934592-bitkoin-u-padinni-vstanovyv-cherhovyi-antyrekord",
+    "image": "https://kor.ill.in.ua/m/1260x900/4669421.jpg",
+    "publishedAt": "2026-12-05T04:27:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
+      "name": "Korrespondent.net",
+      "url": "https://ua.korrespondent.net"
+    }
+  },
+  {
+    "id": "0125e9745a9c94d9034a811ff52ba9d2",
+    "title": "Вперше за два роки: Біткоїн впав до 45 тисяч доларів",
+    "description": "Курс біткоїна опустився до 44 тисяч доларів, а капіталізація – нижче 1 трлн.",
+    "content": "В ніч на 5 грудня криптовалюта біткоїн вперше за понад два роки опустилась до 45 тисяч доларів.\nДжерело: Bloomberg, портал CoinDesk\nДеталі: Повідомляється, що у п'ятницю, 4 грудня, біткоїн подешевшав до 44 тисяч доларів. Це сталось вперше з лютого 20... [734 chars]",
+    "url": "https://www.pravda.com.ua/news/2026/12/05/8066145/",
+    "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/5/a/970989/5ac456f430194a9ccf429fa238bd84c8.jpeg?w=1200&q=85&stamp=1796428661",
+    "publishedAt": "2026-12-04T23:57:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "f22da91c498603eb4d447ae38063cc99",
+      "name": "Українська правда",
+      "url": "https://www.pravda.com.ua"
+    }
+  },
+  {
+    "id": "4bd605b806bdb28e9fd6e1e818363ea4",
+    "title": "ЄС готує перевірки OpenAI та Anthropic через інциденти з ШІ-агентами • Межа",
+    "description": "Єврокомісія планує розпочати офіційні розслідування щодо OpenAI та Anthropic після того, як обидві компанії повідомили про інциденти, під час яких агенти штучного інтелекту виходили за межі тестових середовищ і здійснювали несанкціоновані дії.",
+    "content": "Європейська комісія планує розпочати офіційні розслідування щодо OpenAI та Anthropic після того, як обидві компанії повідомили про інциденти, під час яких агенти штучного інтелекту виходили за межі тестових середовищ і здійснювали несанкціоновані дії... [1752 chars]",
+    "url": "https://mezha.ua/news/yes-gotuye-perevirki-openai-ta-anthropic-cherez-incidenti-z-shi-agentami-317955/",
+    "image": "https://img.mezha.ua/mezha/images/doc/c/b/337314/cbcd1596b94f0600363e912cb97c8666.jpeg?w=1200&q=85&stamp=1796417410",
+    "publishedAt": "2026-12-04T21:08:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "6b0257d31504a630dde7752eed4e1e39",
+      "name": "Mezha",
+      "url": "https://mezha.ua"
+    }
+  },
+  {
+    "id": "bba3d31b5a2aedd2ca4d2b73ec2bb0e0",
+    "title": "AWS та Azure можуть отримати статус gatekeepers у Євросоюзі • Межа",
+    "description": "Європейська комісія готується надати Amazon Web Services (AWS) і Microsoft Azure статус \"контролерів доступу\" (gatekeepers) у межах Закону про цифрові ринки (DMA). Таке рішення може призвести до посилення контролю над двома найбільшими постачальниками хмарних послуг у Європі.",
+    "content": "Європейські регулятори готуються визнати хмарні сервіси Amazon і Microsoft \"контролерами доступу\" (gatekeepers), через що вони підпадатимуть під нові зобов'язання на додачу до вже чинних вимог. У разі схвалення рішення це посилить нагляд за двома най... [1625 chars]",
+    "url": "https://mezha.ua/news/aws-ta-azure-mozhut-otrimati-status-gatekeepers-u-yevrosoyuzi-317953/",
+    "image": "https://img.mezha.ua/mezha/images/doc/5/a/337308/5ae49fcf2c463835fc73af96a7844a8e.jpeg?w=1200&q=85&stamp=1796410624",
+    "publishedAt": "2026-12-04T19:47:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "6b0257d31504a630dde7752eed4e1e39",
+      "name": "Mezha",
+      "url": "https://mezha.ua"
+    }
+  },
+  {
     "id": "38b65321a2e44237d88e504ac5eb6b69",
     "title": "Комісія з цінних паперів і бірж США звинувачує Тимура Турлова у шахрайстві",
     "description": "Комісія з цінних паперів і бірж США звинуватила компанію Freedom Holding Corp. та її генерального директора Тимура Турлова у шахрайстві",
@@ -45,6 +105,21 @@
     }
   },
   {
+    "id": "917ab3374bdd26053e392b429af3d6a1",
+    "title": "Мідь різко подешевшала на світовому ринку: скільки за неї дають в Україні",
+    "description": "Втратила 3% вартості",
+    "content": "п'ятниця, 04 грудня 2026 18:20\nВтратила 3% вартості\nСвітові ціни на мідь різко пішли вниз після трьох днів зростання. За одну торгову сесію метал подешевшав на 3%, а разом із ним знизилася вартість алюмінію та олова.\nЗа даними Bloomberg, під час торг... [1589 chars]",
+    "url": "https://radiotrek.rv.ua/news/mid-rizko-podeshevshala-na-svitovomu-rinku-skilki-za-neyi-dayut-v-ukrayini_376433.html",
+    "image": "https://radiotrek.rv.ua/uploads/media/fe/22/fe22973a395270d19defbe4ba3d40a69_orig.jpg",
+    "publishedAt": "2026-12-04T16:20:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "60510e5dd05ebc090df0b3585363b2e6",
+      "name": "Радіо ТРЕК",
+      "url": "https://radiotrek.rv.ua"
+    }
+  },
+  {
     "id": "354611ddf964ca15e5443621dcbb289b",
     "title": "США втратили 6 тисяч робочих місць у листопаді",
     "description": "Замість очікуваного приросту на 90 тисяч робочих місць економіка США втратила 6 тисяч. Показники вересня та жовтня також переглянули вниз.",
@@ -72,81 +147,6 @@
       "id": "c5c959cb41bdd64f8b2b81a75752cf74",
       "name": "Дзеркало тижня",
       "url": "https://zn.ua"
-    }
-  },
-  {
-    "id": "d3ec170fed825392dce5543939e58001",
-    "title": "Біткоїн летить донизу, але під ударом не лише крипта: що відбувається і чому це важливо",
-    "description": "Біткоїн упав до найнижчого рівня за два роки після попереджень про те, що потужні системи на базі ШІ в майбутньому можуть допомогти зламувати нинішні методи шифрування.",
-    "content": "Author, Пітер Госкінс\nRole, Бізнес-кореспондент BBC\nAuthor, Том Еспінер\nRole, Бізнес-кореспондент BBC\ni\nAuthor, Том Геркен\nRole, Кореспондент BBC з питань технологій\nPublished\nЧас прочитання: 4 хв\nБіткоїн упав до найнижчого рівня за два роки після по... [5185 chars]",
-    "url": "https://www.bbc.com/ukrainian/articles/cq0mdk7y7vevo",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_ukrainian/2055/live/192f3600-efcb-11f1-99b6-a35a62fa4264.jpg",
-    "publishedAt": "2026-12-04T15:22:23Z",
-    "lang": "uk",
-    "source": {
-      "id": "f331a5ed3965fb59761dfcecfc7e7a34",
-      "name": "BBC",
-      "url": "https://www.bbc.com"
-    }
-  },
-  {
-    "id": "244b10e63b26f4cc813412e11e3d21fc",
-    "title": "Продажі Toyota Prius обвалилися на 33%: що буде далі",
-    "description": "Попит на культовий гібрид Toyota Prius стрімко падає через конкуренцію з Camry та RAV4. Яке майбутнє чекає на модель — читайте в матеріалі на Авто24.",
-    "content": "Як повідомляє видання Motor1, японський автовиробник ризикує завершити цей рік із найгіршими показниками реалізації моделі з 2022 року. Наразі обсяги збуту становлять лише малу частку від тих рекордних цифр, які компанія фіксувала понад десять років ... [1764 chars]",
-    "url": "https://24tv.ua/auto/prodazhi_toyota_prius_obvalylysia_na_tretynu_chomu_yoho_bilshe_ne_kupuiut_n78389",
-    "image": "https://24tv.ua/auto/resources/photos/news/202612/78389fb8b9866-a002-4cd3-a8d6-06800fee4c8c.jpg",
-    "publishedAt": "2026-12-04T14:15:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "e737a8e76b161ef4526698e2ec5f60c9",
-      "name": "24 Канал",
-      "url": "https://24tv.ua"
-    }
-  },
-  {
-    "id": "2e9b944cc44ad6a6c98ea5bec52bdfe1",
-    "title": "Екзистенційна загроза: на крипторинці заговорили про смерть біткоїна",
-    "description": "Штучний інтелект може зламати захист біткоїна значно раніше, ніж очкувалося. Представники криптоіндустрії називають це екзистенційною загрозою.",
-    "content": "Штучний інтелект може зламати захист біткоїна значно раніше, ніж очкувалося. Представники криптоіндустрії називають це екзистенційною загрозою.\nПовідомлення про загрози системам шифрування, що з'явилися цього тижня, можуть стати ударом по біткоїну. Д... [709 chars]",
-    "url": "https://ua.korrespondent.net/business/financial/4934459-ekzystentsiina-zahroza-na-kryptoryntsi-zahovoryly-pro-smert-bitkoina",
-    "image": "https://kor.ill.in.ua/m/1260x900/4668549.jpg",
-    "publishedAt": "2026-12-04T13:52:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
-      "name": "Korrespondent.net",
-      "url": "https://ua.korrespondent.net"
-    }
-  },
-  {
-    "id": "1ad2fbdb3d120f44ecab970efa8d6e3a",
-    "title": "Чеські пожежники отримали спеціальні кросовери Skoda Kodiaq",
-    "description": "Skoda передала рятувальникам Чехії партію модифікованих кросоверів Kodiaq. Які розумні фішки отримали ці авто для кризових ситуацій – читайте на Авто24.",
-    "content": "Як повідомляє офіційний портал Škoda Storyboard, нові кросовери призначені насамперед для оперативних офіцерів, слідчих та керівників кризових штабів. Вибір припав саме на цю модель через просторий салон, повний привід та збільшений дорожній просвіт,... [1802 chars]",
-    "url": "https://24tv.ua/auto/cheski_riatuvalnyky_otrymaly_osoblyvi_koda_kodiaq_chym_dyvuiut_tsi_mobilni_ofisy_n78381",
-    "image": "https://24tv.ua/auto/resources/photos/news/202612/783816f72920f-0c16-40ad-9f37-a0342a3bcce6.jpg",
-    "publishedAt": "2026-12-04T12:45:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "e737a8e76b161ef4526698e2ec5f60c9",
-      "name": "24 Канал",
-      "url": "https://24tv.ua"
-    }
-  },
-  {
-    "id": "5be72010c24e7d342dac149050c43726",
-    "title": "Біткоїн вперше за понад 2 роки подешевшав до 50 тисяч доларів",
-    "description": "Біткоїн знизився на 6% до 50 330 доларів. Токени NEAR, Zcash і Quantus виросли на 10–40% на тлі попиту на квантово-стійкі активи.",
-    "content": "У п'ятницю, 4 грудня, вартість біткоїна вперше з серпня 2024 року наблизилась до 50 тисяч доларів.\nПро це повідомляє Reuters.\nКапіталізація світового ринку криптовалют втратила 100 млрд доларів, оскільки інвестори почали позбуватися токенів, які, на ... [1596 chars]",
-    "url": "https://epravda.com.ua/svit/kriptovalyuti-padinnya-rinku-cherez-poboyuvannya-shchodo-shi-ta-kvantovih-obchislen-828357/",
-    "image": "https://img.epravda.com.ua/epravda/images/doc/8/2/203596/82fadff8f7c54d6a4ebfa46662d8bb21.jpeg?w=1920&q=85",
-    "publishedAt": "2026-12-04T12:43:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "9b9cf9e76aeefea346957bfe5f6dafc5",
-      "name": "Економічна правда",
-      "url": "https://epravda.com.ua"
     }
   }
 ]
