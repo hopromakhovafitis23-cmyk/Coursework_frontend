@@ -1,132 +1,12 @@
 [
   {
-    "id": "55de2e885add55b2c215ea1c9f1703db",
-    "title": "Електромобілі здають позиції: які авто купували українці в листопаді",
-    "description": "За рік частка електромобілів серед нових авто в Україні скоротилася з 38,5% до 10,3%. Найбільше покупці обирали бензинові моделі та гібриди.",
-    "content": "За рік частка електромобілів серед нових авто в Україні скоротилася з 38,5% до 10,3%. Найбільше покупці обирали бензинові моделі та гібриди.\nУ листопаді 2026 року електромобілі становили 10,3% ринку нових авто в Україні. Роком раніше їхня частка сяга... [920 chars]",
-    "url": "https://ua.korrespondent.net/business/auto/4935076-elektromobili-zdauit-pozytsii-yaki-avto-kupuvaly-ukraintsi-v-lystopadi",
-    "image": "https://kor.ill.in.ua/m/1260x900/4673319.jpg",
-    "publishedAt": "2026-12-07T13:13:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
-      "name": "Korrespondent.net",
-      "url": "https://ua.korrespondent.net"
-    }
-  },
-  {
-    "id": "0c3384b875828bcad1504450b4d2952c",
-    "title": "Генеральним директором \"Сільпо\" з 1 січня стане Віктор Вардіміаді",
-    "description": "З 1 січня 2027 року мережу супермаркетів «Сільпо» очолить Віктор Вардіміаді, який із 2024 року керує комерційним офісом компанії. На посаді генерального директора він замінить Володимира Костельмана.",
-    "content": "З 1 січня 2027 року мережу супермаркетів «Сільпо» очолить Віктор Вардіміаді, який із 2024 року керує комерційним офісом компанії. На посаді генерального директора він замінить Володимира Костельмана.\nПро це повідомляє пресслужба компанії.\nКостельман ... [2679 chars]",
-    "url": "https://mind.ua/news/20313184-generalnim-direktorom-silpo-z-1-sichnya-stane-viktor-vardimiadi",
-    "image": "https://s.mind.ua/img/forall/a/203131/84_large.png?1796649124",
-    "publishedAt": "2026-12-07T12:29:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "9acd43f269ada6828998dfefa82cdd39",
-      "name": "Mind.ua",
-      "url": "https://mind.ua"
-    }
-  },
-  {
-    "id": "11c8b8b1e12a47986edc945be692bbf5",
-    "title": "що про нього відомо? • Межа",
-    "description": "Samsung Electronics Україна отримала нового президента – ним став Хансу Кім, який обійняв посаду 1 грудня 2026 року. Раніше він очолював підрозділ компанії у Греції та керував мобільним бізнесом Samsung в Італії.",
-    "content": "З 1 грудня 2026 року посаду президента Samsung Electronics Україна обійняв Хансу Кім. До призначення він керував підрозділом Samsung у Греції, а раніше відповідав за мобільний бізнес компанії в Італії.\nНа посаді президента Samsung Electronics у Греці... [755 chars]",
-    "url": "https://mezha.ua/news/hansu-kim-stav-novim-prezidentom-samsung-ukrajina-317992/",
-    "image": "https://img.mezha.ua/mezha/images/doc/3/d/337395/3d2a286b915934592ca3793f9abbe29c.jpeg?w=1200&q=85&stamp=1796636523",
-    "publishedAt": "2026-12-07T10:12:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "6b0257d31504a630dde7752eed4e1e39",
-      "name": "Mezha",
-      "url": "https://mezha.ua"
-    }
-  },
-  {
-    "id": "2eb5ce0e00a74b8881a5068f2d3a8c47",
-    "title": "Найкращій у світі ШІ не потрібен: Китай знає, як обвалити акції Anthropic та OpenAI",
-    "description": "Китайські відкриті ШІ-моделі можуть обвалити акції великих західних компаній, зокрема Anthropic та OpenAI/",
-    "content": "Китай може виграти ШІ-перегони, навіть не маючи найкращої моделі. Достатньо лише роздавати свої моделі безплатно.\nЗакриті західні моделі ШІ проти відкритих китайських\nТакої думки дотримується директор Центру машинного інтелекту Шеффілдського універси... [2717 chars]",
-    "url": "https://itc.ua/ua/novini/najkrashhij-u-sviti-shi-ne-potriben-kytaj-znaye-yak-obvalyty-aktsiyi-anthropic-ta-openai/",
-    "image": "https://cdn.itc.ua/uploads/2026/12/antalya-turkey-january-2025-deepseek-Depositphotos_784855640_L.jpg",
-    "publishedAt": "2026-12-07T09:17:38Z",
-    "lang": "uk",
-    "source": {
-      "id": "391d17d071b755a4bda37c1b43f47c2c",
-      "name": "ITC.ua",
-      "url": "https://itc.ua"
-    }
-  },
-  {
-    "id": "a1bf8a0b286364805032de18379dbc02",
-    "title": "США можуть обмежити дослідження криптографії за допомогою ШІ • Межа",
-    "description": "АНБ обговорює спецдопуски для дослідників, обмеження комерційних ШІ-моделей і право першого перегляду важливих криптографічних відкриттів. OpenAI, Anthropic і Google вже призупинили частину робіт, хоча негайної загрози сучасному шифруванню влада США поки не бачить.",
-    "content": "Агентство національної безпеки США розглядає нові обмеження для досліджень криптографії за допомогою штучного інтелекту, пише Reuters із посиланням на двох обізнаних співрозмовників. Дослідникам можуть знадобитися допуски до секретної інформації, а А... [1911 chars]",
-    "url": "https://mezha.ua/news/us-ai-cryptography-restrictions-317985/",
-    "image": "https://img.mezha.ua/mezha/images/doc/6/a/337377/6ab9d5ce947c72317dae3104fc6f4668.jpeg?w=1200&q=85&stamp=1796627048",
-    "publishedAt": "2026-12-07T08:23:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "6b0257d31504a630dde7752eed4e1e39",
-      "name": "Mezha",
-      "url": "https://mezha.ua"
-    }
-  },
-  {
-    "id": "b6d03844c74c924a4a860ba3bcd9acb6",
-    "title": "Віктор Вардіміаді очолить \"Сільпо\" з 1 січня 2027 року",
-    "description": "\"Сільпо\" призначило Віктора Вардіміаді новим CEO. Він очолить мережу з 1 січня 2027 року, Володимир Костельман залишиться президентом Fozzy Group.",
-    "content": "Віктор Вардіміаді. Фото пресслужба Сільпо\nМережу супермаркетів \"Сільпо\" з 1 січня 2027 року очолить Віктор Вардіміаді, який із 2024-го керує комерційним офісом компанії. Володимир Костельман залишається президентом і головним акціонером Fozzy Group. ... [2160 chars]",
-    "url": "https://retailers.ua/news/menedjment/silpo-priznachilo-novogo-generalnogo-direktora-hto-keruvatime-merejeyu",
-    "image": "https://retailers.ua/media/news/364-s/00/22/22627/4zebng---c7862x4422x0sx33s-wt--8983ac3ac04ab1bb2c25459fbc47c97e-34861.jpg",
-    "publishedAt": "2026-12-07T08:18:49Z",
-    "lang": "uk",
-    "source": {
-      "id": "e1db65ee22b4e2d08bcca5c44a306103",
-      "name": "Retailers.ua",
-      "url": "https://retailers.ua"
-    }
-  },
-  {
-    "id": "518cd0bf5e677a37a59c72e8d2ec5982",
-    "title": "Парковка на 127 авто, зарядки для електрокарів і пандус: ремонт простору біля Полтавської облради оцінили у 47,8 млн грн",
-    "description": "У Єдиній державній електронній системі у сфері будівництва оприлюднили позитивний висновок експертизи проєкту капітального ремонту елементів благоустрою біля будівлі Полтавської обласної ради та обласної військової адміністрації на вулиці Соборності, 45. Робочий проєкт рекомендували до затвердження з очікуваною вартістю робіт 47 млн 806 тис. грн.",
-    "content": "Експертизу 30 листопада завершило ТОВ «Науково-експертний центр будівельних технологій „Експертиза ЗО“». Проєктну документацію на замовлення комунальної установи облради з експлуатації адміністративних будівель розробив підприємець Роман Мягкохліб. П... [1961 chars]",
-    "url": "https://poltava.to/news/89238/",
-    "image": "https://i1.poltava.to/uploads/2026/12/07/1-1.jpg",
-    "publishedAt": "2026-12-07T07:52:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "517a4f77e1b70e6a44ca3b45f34cd587",
-      "name": "Інтернет-видання «Полтавщина",
-      "url": "https://poltava.to"
-    }
-  },
-  {
-    "id": "b41a0bab089e76b203b57f60a2485e83",
-    "title": "16 днів тому радив купувати: Кійосакі \"на 100% вийшов із крипти\"",
-    "description": "Роберт Кійосакі заявив, що продав усю криптовалюту через попередження про злам ШІ, хоча 16 днів тому закликав купувати біткоїн на падінні.",
-    "content": "Автор бестселера «Багатий тато, бідний тато» Роберт Кійосакі заявив, що повністю вийшов із криптовалют. У дописі в X 6 грудня інвестор розповів, що продав усі свої криптоактиви після того, як його попередили, що штучний інтелект може зламати криптова... [3330 chars]",
-    "url": "https://itc.ua/ua/novini/16-dniv-tomu-radyv-kupuvaty-kijosaki-na-100-vyjshov-iz-krypty/",
-    "image": "https://cdn.itc.ua/uploads/2026/12/00b4cbec-cac3-4dd0-8bda-eb7ac15006b2.jpg",
-    "publishedAt": "2026-12-07T06:00:13Z",
-    "lang": "uk",
-    "source": {
-      "id": "391d17d071b755a4bda37c1b43f47c2c",
-      "name": "ITC.ua",
-      "url": "https://itc.ua"
-    }
-  },
-  {
-    "id": "252a017a01f48a10a6186b470c55f29c",
-    "title": "Чи піде глава ФРС проти Трампа: чому тиждень буде нервовим для валюти та золота",
-    "description": "Ринок очікує підвищення ставок. Як це вплине на ціну долара та євро",
-    "content": "Цей тиждень на світовому та українському валютних ринках мине динамічно, напружено та з потенційним розширенням коливань курсу долара й євро. Усьому виною майбутнє 8−9 грудня засідання ФРС США щодо процентних ставок, а також найближче аналогічне засі... [7709 chars]",
-    "url": "https://minfin.com.ua/ua/currency/articles/poidet-ly-hlava-frs-protyv-trampa-pochemu-nedelia-stanet-nervnoi-dlia-valiut-y-zolota/",
-    "image": "https://minfin.com.ua/img/2026/187314623/8f4834fe09054ac8e6b4dcb924d74bed.jpeg",
-    "publishedAt": "2026-12-07T05:12:00Z",
+    "id": "20aed8865020aca394f05d26b029a647",
+    "title": "Квантові ризики обвалили біткоїн до $41 000: чи переросте відскок у відновлення",
+    "description": "За якими рівнями стежити, які дати грудня вирішать долю ринку та що робити інвесторам",
+    "content": "Чому заяви про ШІ та квантові ризики обвалили крипторинок\nГрудень крипторинок зустрів уже під тиском. У листопаді з американських спотових біткоїн-ETF вивели рекордні $6,2 млрд, дохідність держоблігацій США зростала на сильних даних ринку праці, а ін... [13020 chars]",
+    "url": "https://minfin.com.ua/ua/crypto/articles/kvantovi-ryzyky-obvalyly-bitkoin-do-41-000-chy-pereroste-vidskok-u-vidnovlennia/",
+    "image": "https://minfin.com.ua/img/2026/187347998/3f22abddc51823e3032aa7ff7d1a1c6e.png",
+    "publishedAt": "2026-12-08T05:30:00Z",
     "lang": "uk",
     "source": {
       "id": "6028444ee1303e4577f50406a4c7988e",
@@ -135,18 +15,138 @@
     }
   },
   {
-    "id": "d414ac1a4c2c808f68657f22ebc07351",
-    "title": "Українці масово купують дорогі нові автомобілі: скільки коштує найпопулярніша модель",
-    "description": "У листопаді українці придбали 4 836 нових легкових автомобілів . Найпопулярнішою моделлю стала TOYOTA RAV-4 – таких придбали 380 штук. Ціни на такі ав",
-    "content": "У листопаді українці придбали 4 836 нових легкових автомобілів. Найпопулярнішою моделлю стала TOYOTA RAV-4 – таких придбали 380 штук. Ціни на такі автомобілі стартують від 1,94 млн грн.\nПро загальну ситуацію на ринку розповіли в УкрАвтопромі. Там заз... [1164 chars]",
-    "url": "https://www.obozrevatel.com/ukr/section-ekonomika-glavnaya/economy/news-ukrayintsi-masovo-kupuyut-dorohi-novi-avtomobili-skilky-koshtuye-naypopulyarnisha-model-06-12-2026.html",
-    "image": "https://i.obozrevatel.com/news/2026/12/5/thumb8220292dccargalleryslider2.webp?size=1600x900",
-    "publishedAt": "2026-12-06T21:46:00Z",
+    "id": "d012ef525970574081e9c7ac776d3420",
+    "title": "Автор книги \"Багатий тато, бідний тато\" вийшов із крипторинку через загрози ШІ • Межа",
+    "description": "Американський інвестор, багаторічний прихильник біткоїна і автор книги \"Багатий тато, бідний тато\" Роберт Кійосакі заявив, що продав усю свою криптовалюту на тлі побоювань, що ШІ зруйнує ринок цифрових активів.",
+    "content": "Американський інвестор, багаторічний прихильник біткоїна і автор книги \"Багатий тато, бідний тато\" Роберт Кійосакі заявив, що продав усю свою криптовалюту на тлі побоювань, що ШІ зруйнує ринок цифрових активів.\n\"Я на 100% вийшов із криптовалют\", – на... [1370 chars]",
+    "url": "https://mezha.ua/news/kiyosaki-sells-all-crypto-over-ai-fears-318018/",
+    "image": "https://img.mezha.ua/mezha/images/doc/b/4/337433/b4e5f414fcfe83344e6434525b2d948c.jpeg?w=1200&q=85&stamp=1796674350",
+    "publishedAt": "2026-12-07T22:40:00Z",
     "lang": "uk",
     "source": {
-      "id": "ca149ffefb31c86f82d7f299d744af59",
-      "name": "OBOZ.UA",
-      "url": "https://www.obozrevatel.com"
+      "id": "6b0257d31504a630dde7752eed4e1e39",
+      "name": "Mezha",
+      "url": "https://mezha.ua"
+    }
+  },
+  {
+    "id": "f124f60ed4c1111d903b27ef8eae5798",
+    "title": "Amazon, Nvidia та OpenAI вклалися у компанію Безоса",
+    "description": "Космічна компанія Джеффа Безоса Blue Origin залучила понад 10 млрд доларів від великих технологічних гравців.",
+    "content": "Космічна компанія Джеффа Безоса Blue Origin залучила понад 10 млрд доларів від великих технологічних гравців.\nКосмічна компанія Blue Origin, заснована мільярдером Джеффом Безосом, залучила понад 10 млрд доларів зовнішнього фінансування в межах раунду... [1000 chars]",
+    "url": "https://ua.korrespondent.net/business/companies/4935200-Amazon-Nvidia-ta-OpenAI-vklalysia-u-kompaniui-bezosa",
+    "image": "https://kor.ill.in.ua/m/1260x900/4673940.jpg",
+    "publishedAt": "2026-12-07T20:58:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
+      "name": "Korrespondent.net",
+      "url": "https://ua.korrespondent.net"
+    }
+  },
+  {
+    "id": "c32bb2a4566cff10d5d7df676b2e0117",
+    "title": "Mercedes-Benz збереже заводи в Німеччині в обмін на поступки працівників",
+    "description": "Автовиробник інвестує понад €7 млрд у німецькі підприємства, тоді як співробітники погодилися працювати довше без підвищення зарплати та відмовитися від частини додаткових виплат.",
+    "content": "Автовиробник інвестує понад €7 млрд у німецькі підприємства, тоді як співробітники погодилися працювати довше без підвищення зарплати та відмовитися від частини додаткових виплат.\nНімецький автомобільний концерн Mercedes-Benz домовився з профспілками... [1266 chars]",
+    "url": "https://ua.korrespondent.net/business/auto/4935196-Mercedes-Benz-zberezhe-zavody-v-nimechchyni-v-obmin-na-postupky-pratsivnykiv",
+    "image": "https://kor.ill.in.ua/m/1260x900/4673919.jpg",
+    "publishedAt": "2026-12-07T20:10:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
+      "name": "Korrespondent.net",
+      "url": "https://ua.korrespondent.net"
+    }
+  },
+  {
+    "id": "3bcb42b0b1b21d0999279273f1a7f3e4",
+    "title": "Нове покоління Toyota Corolla не стане виключно гібридним",
+    "description": "Toyota збереже звичайний бензиновий двигун у наступному поколінні Corolla, щоб не підвищувати вартість автомобіля.",
+    "content": "Toyota збереже звичайний бензиновий двигун у наступному поколінні Corolla, щоб не підвищувати вартість автомобіля.\nНаступне покоління Toyota Corolla не відмовиться від традиційного бензинового двигуна на користь виключно гібридної силової установки. ... [1306 chars]",
+    "url": "https://ua.korrespondent.net/lifestyle/motors/4935194-nove-pokolinnia-Toyota-Corolla-ne-stane-vykluichno-hibrydnym",
+    "image": "https://kor.ill.in.ua/m/1260x900/4673890.jpg",
+    "publishedAt": "2026-12-07T20:06:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
+      "name": "Korrespondent.net",
+      "url": "https://ua.korrespondent.net"
+    }
+  },
+  {
+    "id": "d462d7d7d8eddf22e83556615b8b2e70",
+    "title": "Шалений попит на Toyota RAV4 змусив збільшити виробництво",
+    "description": "Японська марка Toyota планує досягти рекордних обсягів виробництва RAV4, аби задовольнити шалений попит на нове покоління кросовера.",
+    "content": "Японська марка Toyota планує досягти рекордних обсягів виробництва RAV4, аби задовольнити шалений попит на нове покоління кросовера.\nToyota збільшить виробництво кросовера RAV4\nРобота заводів у Японії, Канаді та США буде скоординована.\nДефіцит на кро... [3351 chars]",
+    "url": "https://motorcar.com.ua/news/popyt-toyota-rav4-vyrobnycztvo-2026/",
+    "image": "https://motorcar.com.ua/wp-content/uploads/2026/06/toyota-rav4-vyrobnycztvo.webp",
+    "publishedAt": "2026-12-07T19:19:23Z",
+    "lang": "uk",
+    "source": {
+      "id": "ccf5b23cf2f813320e7baafea8cf4ea7",
+      "name": "Motorcar",
+      "url": "https://motorcar.com.ua"
+    }
+  },
+  {
+    "id": "7b994a0b298486e69481959c7941a80f",
+    "title": "Після обвалу Bitcoin активізувалися гаманці, які спали 17 років",
+    "description": "На початку грудня власники найстаріших біткоїнів перемістили понад 14 тисяч монет загальною вартістю близько 660 млн доларів. Активізація криптовалют…",
+    "content": "На початку грудня власники найстаріших біткоїнів перемістили понад 14 тисяч монет загальною вартістю близько 660 млн доларів. Активізація криптовалютних гаманців, кошти на яких залишалися без руху майже 17 років, збіглася з різким падінням курсу бітк... [1728 chars]",
+    "url": "https://novyny.live/ekonomi/pislia-obvalu-bitcoin-aktivizuvalisia-gamantsi-iaki-spali-17-rokiv-358346.html",
+    "image": "https://novyny.live/cdn-cgi/imagedelivery/4_JwVYxosZqzJ7gIDJgTLA/0ea7b06f-787c-40d9-1d4b-acb4068fde00/16x9",
+    "publishedAt": "2026-12-07T19:01:30Z",
+    "lang": "uk",
+    "source": {
+      "id": "24859de7683ddeaf2e8bc4f3eec7de6b",
+      "name": "Novyny.LIVE",
+      "url": "https://novyny.live"
+    }
+  },
+  {
+    "id": "5be3ba43e453ef58f47b3b6bc71614fd",
+    "title": "Nissan показала прототип нового Skyline у камуфляжі",
+    "description": "Замаскований седан 14-го покоління вперше з’явився на публіці під час фестивалю Nismo. Автомобілем особисто керував генеральний директор компанії Іван Еспіноса.",
+    "content": "Замаскований седан 14-го покоління вперше з’явився на публіці під час фестивалю Nismo. Автомобілем особисто керував генеральний директор компанії Іван Еспіноса.\nПід час фестивалю Nismo Festival 2026 на японській трасі Fuji Speedway компанія Nissan не... [2004 chars]",
+    "url": "https://ua.korrespondent.net/lifestyle/motors/4935180-Nissan-pokazala-prototyp-novoho-Skyline-u-kamufliazhi",
+    "image": "https://kor.ill.in.ua/m/1260x900/4673795.jpg",
+    "publishedAt": "2026-12-07T18:56:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
+      "name": "Korrespondent.net",
+      "url": "https://ua.korrespondent.net"
+    }
+  },
+  {
+    "id": "d1d70f3f7aec115c33cee82b9c88e953",
+    "title": "Продажі Crimson Desert перетнули нову позначку: фанати знайшли натяки на нове DLC",
+    "description": "Pearl Abyss відзначила 7 млн гравців Crimson Desert святковим артом, і фанати знайшли на ньому",
+    "content": "Pearl Abyss подякувала гравцям Crimson Desert за рік у Пайвелі й повідомила, що їх у світі вже понад 7 млн. Привітання студія супроводила святковим артом, на якому фанати розгледіли деталі, яких у грі поки немає. Гравці вважають їх натяком на нове до... [1624 chars]",
+    "url": "https://itc.ua/ua/novini/crimson-desert-7-mln-gravtsiv-natyaky-na-nove-dlc/",
+    "image": "https://cdn.itc.ua/uploads/2026/12/crimson-desert-7-mln-gravtsiv-svyatkovyj-art.jpg",
+    "publishedAt": "2026-12-07T17:57:13Z",
+    "lang": "uk",
+    "source": {
+      "id": "391d17d071b755a4bda37c1b43f47c2c",
+      "name": "ITC.ua",
+      "url": "https://itc.ua"
+    }
+  },
+  {
+    "id": "b114243223599a98efe0314bf772324b",
+    "title": "Чому закриваються лоукости",
+    "description": "Авіакомпанія Norse Atlantic Airways пропонувала недорогі перельоти без зайвих послуг з Європи через Атлантичний океан, а також до Таїланду та Південної Африки. Наприкінці листопада вона припинила роботу й подала заяву про банкрутство.",
+    "content": "Author, Тео Леггетт\nRole, Корреспондент BBC з бізнесу\nPublished\nЧас прочитання: 4 хв\nАвіакомпанія Norse Atlantic Airways пропонувала недорогі перельоти без зайвих послуг з Європи через Атлантичний океан, а також до Таїланду та Південної Африки. Напри... [4936 chars]",
+    "url": "https://www.bbc.com/ukrainian/articles/cvrlg1111dyno",
+    "image": "https://ichef.bbci.co.uk/news/1200/branded_ukrainian/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg",
+    "publishedAt": "2026-12-07T17:42:11Z",
+    "lang": "uk",
+    "source": {
+      "id": "f331a5ed3965fb59761dfcecfc7e7a34",
+      "name": "BBC",
+      "url": "https://www.bbc.com"
     }
   }
 ]
