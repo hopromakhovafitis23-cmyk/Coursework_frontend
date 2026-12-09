@@ -1,5 +1,65 @@
 [
   {
+    "id": "fae51e51a7e3434009c2c5d2a3e93572",
+    "title": "Подружжя знайшло 1427 золотих монет вартістю 10 мільйонів доларів у іржавих бляшанках",
+    "description": "Американське подружжя натрапило на іржаву бляшанку з золотими монетами під час прогулянки з собакою. Власники досі приховують свої імена, але продають монети.",
+    "content": "Як звичайна прогулянка закінчилася скарбом?\nУ лютому 2013 року пара середнього віку вигулювала собаку звичним маршрутом і помітила біля підніжжя дерева стару металеву бляшанку. Ерозія ґрунту оголила іржавий контейнер, тож він виднівся над землею. Зна... [2351 chars]",
+    "url": "https://24tv.ua/tech/podruzhzhya-znayshlo-1427-zolotih-monet-vartistyu-10-milyoniv_n3222071",
+    "image": "https://24tv.ua/resources/photos/news/202612/3222071.jpg?v=1796721437000&w=1200&h=675&fit=cover",
+    "publishedAt": "2026-12-08T14:31:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
+    }
+  },
+  {
+    "id": "0b3d61e18c3f967dad5b01f3cc5bb2d1",
+    "title": "температура, тара та поради пасічника",
+    "description": "Засновник «Пасіки Медович» Олег Шварновський розповів, в якій тарі та за якої температури зберігати мед вдома, як уберегти його від бродіння, чому не можна гріти банку в окропі та як правильно тримати...",
+    "content": "Як правильно зберігати мед вдома, щоб він не закис і не втратив користі: поради пасічника\nБагато господарів звикли тримати банку з медом на кухонному столі або на підвіконні, щоб солодкий смаколик завжди був під рукою. Проте неправильне сусідство, пе... [4955 chars]",
+    "url": "https://zemliak.com/news/pobut/11722-yak-pravilno-zberigati-med-vdoma-shchob-vin-ne-zakis-i-ne-vtrativ-koristi-poradi-pasichnika",
+    "image": "https://zemliak.com/uploads/all/67/6f/3a/676f3a0cecb3038c868f1e9b049ea76e.jpg",
+    "publishedAt": "2026-12-08T14:30:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "19a6aca7ed85577cc8344d65dfbcd756",
+      "name": "Zemliak",
+      "url": "https://zemliak.com"
+    }
+  },
+  {
+    "id": "8a958c3c7c53b3afcd23db469fc9d614",
+    "title": "Ще до анонсу Sony: дві грудневі гри PS Plus Extra і Premium уже відомі",
+    "description": "Sony покаже повну добірку 9 грудня, але дві гри для PS Plus Extra і Premium уже відомі.",
+    "content": "Sony ще не оголосила грудневу добірку ігор для PlayStation Plus Extra і Premium, але дві гри з неї вже відомі. Це Dynasty Warriors: Origins для PS5 і класична Ratchet & Clank з PlayStation 2.\nDynasty Warriors: Origins поповнить каталог PS Plus Extra.... [1028 chars]",
+    "url": "https://itc.ua/ua/novini/ps-plus-extra-premium-gruden-2026-dynasty-warriors-origins-ratchet-clank/",
+    "image": "https://cdn.itc.ua/uploads/2026/12/ps-plus-extra-premium-gruden-2026.webp",
+    "publishedAt": "2026-12-08T09:52:23Z",
+    "lang": "uk",
+    "source": {
+      "id": "391d17d071b755a4bda37c1b43f47c2c",
+      "name": "ITC.ua",
+      "url": "https://itc.ua"
+    }
+  },
+  {
+    "id": "0cf4c2e36cf0a522c11f8a09873b1118",
+    "title": "Інвестиції Blue Origin: залучено понад $10 млрд, оцінка понад $140 млрд",
+    "description": "Blue Origin залучила понад $10 млрд у раунді фінансування серії А для запусків New Glenn та розвитку супутникових проєктів TeraWave і Project Sunrise.",
+    "content": "Компанія мільярдера Джефа Безоса Blue Origin LLC залучила понад 10 мільярдів доларів інвестицій у рамках раунду фінансування серії А, зокрема, від Amazon, Nvidia та OpenAI.\nПро це повідомляє Bloomberg.\nЦе відбувається на тлі підготовки ракетної компа... [1355 chars]",
+    "url": "https://epravda.com.ua/svit/investiciji-blue-origin-zalucheno-ponad-10-mlrd-ocinka-ponad-140-mlrd-828448/",
+    "image": "https://img.epravda.com.ua/epravda/images/doc/7/b/203741/7bcd3cff0244d90cd7f74fdd41848a59.jpeg?w=1920&q=85",
+    "publishedAt": "2026-12-08T07:14:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "9b9cf9e76aeefea346957bfe5f6dafc5",
+      "name": "Економічна правда",
+      "url": "https://epravda.com.ua"
+    }
+  },
+  {
     "id": "20aed8865020aca394f05d26b029a647",
     "title": "Квантові ризики обвалили біткоїн до $41 000: чи переросте відскок у відновлення",
     "description": "За якими рівнями стежити, які дати грудня вирішать долю ринку та що робити інвесторам",
@@ -87,66 +147,6 @@
       "id": "ccf5b23cf2f813320e7baafea8cf4ea7",
       "name": "Motorcar",
       "url": "https://motorcar.com.ua"
-    }
-  },
-  {
-    "id": "7b994a0b298486e69481959c7941a80f",
-    "title": "Після обвалу Bitcoin активізувалися гаманці, які спали 17 років",
-    "description": "На початку грудня власники найстаріших біткоїнів перемістили понад 14 тисяч монет загальною вартістю близько 660 млн доларів. Активізація криптовалют…",
-    "content": "На початку грудня власники найстаріших біткоїнів перемістили понад 14 тисяч монет загальною вартістю близько 660 млн доларів. Активізація криптовалютних гаманців, кошти на яких залишалися без руху майже 17 років, збіглася з різким падінням курсу бітк... [1728 chars]",
-    "url": "https://novyny.live/ekonomi/pislia-obvalu-bitcoin-aktivizuvalisia-gamantsi-iaki-spali-17-rokiv-358346.html",
-    "image": "https://novyny.live/cdn-cgi/imagedelivery/4_JwVYxosZqzJ7gIDJgTLA/0ea7b06f-787c-40d9-1d4b-acb4068fde00/16x9",
-    "publishedAt": "2026-12-07T19:01:30Z",
-    "lang": "uk",
-    "source": {
-      "id": "24859de7683ddeaf2e8bc4f3eec7de6b",
-      "name": "Novyny.LIVE",
-      "url": "https://novyny.live"
-    }
-  },
-  {
-    "id": "5be3ba43e453ef58f47b3b6bc71614fd",
-    "title": "Nissan показала прототип нового Skyline у камуфляжі",
-    "description": "Замаскований седан 14-го покоління вперше з’явився на публіці під час фестивалю Nismo. Автомобілем особисто керував генеральний директор компанії Іван Еспіноса.",
-    "content": "Замаскований седан 14-го покоління вперше з’явився на публіці під час фестивалю Nismo. Автомобілем особисто керував генеральний директор компанії Іван Еспіноса.\nПід час фестивалю Nismo Festival 2026 на японській трасі Fuji Speedway компанія Nissan не... [2004 chars]",
-    "url": "https://ua.korrespondent.net/lifestyle/motors/4935180-Nissan-pokazala-prototyp-novoho-Skyline-u-kamufliazhi",
-    "image": "https://kor.ill.in.ua/m/1260x900/4673795.jpg",
-    "publishedAt": "2026-12-07T18:56:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
-      "name": "Korrespondent.net",
-      "url": "https://ua.korrespondent.net"
-    }
-  },
-  {
-    "id": "d1d70f3f7aec115c33cee82b9c88e953",
-    "title": "Продажі Crimson Desert перетнули нову позначку: фанати знайшли натяки на нове DLC",
-    "description": "Pearl Abyss відзначила 7 млн гравців Crimson Desert святковим артом, і фанати знайшли на ньому",
-    "content": "Pearl Abyss подякувала гравцям Crimson Desert за рік у Пайвелі й повідомила, що їх у світі вже понад 7 млн. Привітання студія супроводила святковим артом, на якому фанати розгледіли деталі, яких у грі поки немає. Гравці вважають їх натяком на нове до... [1624 chars]",
-    "url": "https://itc.ua/ua/novini/crimson-desert-7-mln-gravtsiv-natyaky-na-nove-dlc/",
-    "image": "https://cdn.itc.ua/uploads/2026/12/crimson-desert-7-mln-gravtsiv-svyatkovyj-art.jpg",
-    "publishedAt": "2026-12-07T17:57:13Z",
-    "lang": "uk",
-    "source": {
-      "id": "391d17d071b755a4bda37c1b43f47c2c",
-      "name": "ITC.ua",
-      "url": "https://itc.ua"
-    }
-  },
-  {
-    "id": "b114243223599a98efe0314bf772324b",
-    "title": "Чому закриваються лоукости",
-    "description": "Авіакомпанія Norse Atlantic Airways пропонувала недорогі перельоти без зайвих послуг з Європи через Атлантичний океан, а також до Таїланду та Південної Африки. Наприкінці листопада вона припинила роботу й подала заяву про банкрутство.",
-    "content": "Author, Тео Леггетт\nRole, Корреспондент BBC з бізнесу\nPublished\nЧас прочитання: 4 хв\nАвіакомпанія Norse Atlantic Airways пропонувала недорогі перельоти без зайвих послуг з Європи через Атлантичний океан, а також до Таїланду та Південної Африки. Напри... [4936 chars]",
-    "url": "https://www.bbc.com/ukrainian/articles/cvrlg1111dyno",
-    "image": "https://ichef.bbci.co.uk/news/1200/branded_ukrainian/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg",
-    "publishedAt": "2026-12-07T17:42:11Z",
-    "lang": "uk",
-    "source": {
-      "id": "f331a5ed3965fb59761dfcecfc7e7a34",
-      "name": "BBC",
-      "url": "https://www.bbc.com"
     }
   }
 ]
