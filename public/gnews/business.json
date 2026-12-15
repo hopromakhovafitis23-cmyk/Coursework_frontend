@@ -1,72 +1,12 @@
 [
   {
-    "id": "92b169c0638db03ec5ed32e6662736cb",
-    "title": "5 старих гаджетів Apple, Samsung і Google, які досі отримують оновлення",
-    "description": "П'ять пристроїв Apple, Google, Samsung і Amazon, які зняли з виробництва, але вони досі отримують оновлення ОС і безпеки. Які моделі залишаються актуальними у 2026 році.",
-    "content": "Завершення продажів пристрою не означає припинення його програмної підтримки. Великі виробники продовжують випускати оновлення для старих моделей, щоб усувати вразливості, виправляти помилки та зберігати сумісність із сучасними сервісами. Про це пише... [5031 chars]",
-    "url": "https://24tv.ua/tech/5-starih-gadzhetiv-apple-samsung-google-yaki-dosi-otrimuyut-onovlennya_n3225463",
-    "image": "https://24tv.ua/resources/photos/news/202612/3225463.jpg?v=1797162407000&w=1200&h=675&fit=cover",
-    "publishedAt": "2026-12-13T15:00:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "e737a8e76b161ef4526698e2ec5f60c9",
-      "name": "24 Канал",
-      "url": "https://24tv.ua"
-    }
-  },
-  {
-    "id": "898bfef6835b9e93e9b45e624d2009bd",
-    "title": "GPT-6.3 Astra допомогла створити демоверсію гри в стилі Cyberpunk • Межа",
-    "description": "Нова ШІ-модель GPT-6.3 Astra вже почала використовуватися для розробки відеоігор. Розробник під ніком Shikhar продемонстрував у соцмережі X ранню версію футуристичного ігрового середовища, створеного за допомогою GPT-6.3 Astra, Unreal Engine 5, Blender і генеративної ШІ-платформи fal.",
-    "content": "Нова модель штучного інтелекту OpenAI GPT-6.3 Astra вже почала використовуватися для розробки відеоігор, повідомляє WccfTech. Розробник під ніком Shikhar (@xikhar) продемонстрував у соцмережі X ранню версію футуристичного ігрового середовища, створен... [2428 chars]",
-    "url": "https://mezha.ua/news/gpt-6-3-astra-dopomogla-stvoriti-demoversiyu-gri-v-stili-cyberpunk-za-12-godin-318203/",
-    "image": "https://img.mezha.ua/mezha/images/doc/b/0/338193/b02b0af189f59ce1f34a4b33d5dee9af.jpeg?w=1200&q=85&stamp=1797164687",
-    "publishedAt": "2026-12-13T13:20:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "6b0257d31504a630dde7752eed4e1e39",
-      "name": "Mezha",
-      "url": "https://mezha.ua"
-    }
-  },
-  {
-    "id": "335516fc4c7ac28cd395120f07f1810c",
-    "title": "Рада директорів PepsiCo розгляне кандидатів на заміну СЕО",
-    "description": "Рада директорів компанії PepsiCo розгляне кандидатів на заміну генерального директора Рамона Лагуарти та інші стратегічні зміни на тлі зростаючого невдоволення фінансовими результатами компанії, що виробляє снеки та напої.",
-    "content": "Рада директорів компанії PepsiCo розгляне кандидатів на заміну генерального директора Рамона Лагуарти та інші стратегічні зміни на тлі зростаючого невдоволення фінансовими результатами компанії, що виробляє снеки та напої.\nПро це повідомляє Reuters з... [1416 chars]",
-    "url": "https://epravda.com.ua/biznes/rada-direktoriv-pepsico-rozglyane-kandidativ-na-zaminu-seo-828644/",
-    "image": "https://img.epravda.com.ua/epravda/images/doc/b/4/204154/b472d6ad9d28f3b37c279dcceef83df2.jpeg?w=1920&q=85",
-    "publishedAt": "2026-12-13T10:57:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "9b9cf9e76aeefea346957bfe5f6dafc5",
-      "name": "Економічна правда",
-      "url": "https://epravda.com.ua"
-    }
-  },
-  {
-    "id": "9d1b8a786cb2eda3d38e43ded92a93b7",
-    "title": "Навіщо турецькій авіабомбі TOLUN-F функція “стріляти назад” і які переваги це дає носію такого боєприпасу",
-    "description": "У Туреччині провели успішний запуск авіабомби TOLUN-F розробки компанії Aselsan у задню напівсферу",
-    "content": "Турецька керована високоточна авіабомба TOLUN-F від компанії Aselsan, яку в ході випробувань запустили з винищувача F-16 методом “у задню напівсферу”, вперше успішно уразила ціль.\nЗагалом під час тестувань F-16 здійснив два пуски. Перший боєприпас ур... [3275 chars]",
-    "url": "https://defence-ua.com/news/navischo_turetskij_aviabombi_tolun_f_funktsija_striljati_nazad_i_jaki_perevagi_tse_daje_nosiju_takogo_bojepripasu-25010.html",
-    "image": "https://defence-ua.com/media/illustration/articles/64c6b1d79e2db507.jpg",
-    "publishedAt": "2026-12-13T09:58:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "f488af954cb509cbacccbd34e7f47985",
-      "name": "Defense Express",
-      "url": "https://defence-ua.com"
-    }
-  },
-  {
-    "id": "3b249ac0953da6cd563894b3fb6571de",
-    "title": "OpenAI відтермінувала випуск першого гаджета",
-    "description": "Новий пристрій має стати персональним ШІ-помічником для дому. Його вартість і характеристики поки невідомі.",
-    "content": "Новий пристрій має стати персональним ШІ-помічником для дому. Його вартість і характеристики поки невідомі.\nOpenAI перенесла презентацію свого першого споживчого пристрою на 2027 рік, відмовившись від початкового плану показати його вже цього року. П... [1401 chars]",
-    "url": "https://ua.korrespondent.net/business/companies/4936821-OpenAI-vidterminuvala-vypusk-pershoho-hadzheta",
-    "image": "https://kor.ill.in.ua/m/1260x900/4682551.jpg",
-    "publishedAt": "2026-12-13T09:43:00Z",
+    "id": "a3f5521cf2b60b160148de04377ddde7",
+    "title": "Китай захопив 70% російського авторинку",
+    "description": "Після початку війни в Україні з Росії пішли всі міжнародні автовиробники - вони закрили виробництва та припинили постачання.",
+    "content": "Після початку війни в Україні з Росії пішли всі міжнародні автовиробники - вони закрили виробництва та припинили постачання.\nКитайські автомобілі та моделі, пов’язані з автопромом КНР, зайняли 69,5% російського ринку нових машин за січень-листопад 20... [1325 chars]",
+    "url": "https://ua.korrespondent.net/business/auto/4937112-kytai-zakhopyv-70-rosiiskoho-avtorynku",
+    "image": "https://kor.ill.in.ua/m/1260x900/4684393.jpg",
+    "publishedAt": "2026-12-14T12:27:00Z",
     "lang": "uk",
     "source": {
       "id": "5f3893b2bdd83721567eef82ac0a6d2e",
@@ -75,28 +15,13 @@
     }
   },
   {
-    "id": "d467589139984e29fbeab5e02faa37a1",
-    "title": "падіння рекордне за 10 років",
-    "description": "Продажі нових авто в Китаї впали на 22,5% через зміну субсидій та правил для дилерів. Що чекає на ринок електрокарів та ціни далі — читайте на Авто24.",
-    "content": "Як повідомляє інформаційне агентство Reuters із посиланням на Китайську асоціацію легкових автомобілів (CPCA), сукупні відвантаження авто включно з експортом у листопаді скоротилися на 10,7%. Навіть високі закордонні поставки в обсязі 886 000 машин н... [1504 chars]",
-    "url": "https://24tv.ua/auto/hrandioznyi_obval_avtorynok_kytaiu_perezhyvaie_naihirshyi_spad_za_desiat_rokiv_n78601",
-    "image": "https://24tv.ua/auto/resources/photos/news/202612/7860170ad04c6-6745-4220-8ae6-34caa05b216b.jpg",
-    "publishedAt": "2026-12-13T08:40:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "e737a8e76b161ef4526698e2ec5f60c9",
-      "name": "24 Канал",
-      "url": "https://24tv.ua"
-    }
-  },
-  {
-    "id": "55d1ee9752432a43ca4bbfb7c6f9a5c2",
-    "title": "Від −152 до 5 883 м: Xpeng GX встановив рекорд Гіннеса",
-    "description": "SEO-опис: Кросовер Xpeng GX встановив рекорд Гіннеса, подолавши перепад висот 6 035 м — від озера нижче рівня моря до 5 883 м у Тибеті. Як пройшов маршрут і чим цей рекорд відрізняється від інших.",
-    "content": "Китайський кросовер Xpeng GX потрапив до Книги рекордів Гіннеса, подолавши перепад висот 6 035 м. Автомобіль стартував нижче рівня моря, від озера Айдинкьоль у Сіньцзяні, а фініш розташувався на висоті 5 883 м над рівнем моря в Тибеті. Рекорд затверд... [2945 chars]",
-    "url": "https://itc.ua/ua/novini/vid-152-do-5-883-m-xpeng-gx-vstanovyv-rekord-ginnesa/",
-    "image": "https://cdn.itc.ua/uploads/2026/12/Image_ly29fkly29fkly29.jpeg",
-    "publishedAt": "2026-12-13T07:40:04Z",
+    "id": "92dde798ec433216d45a802b278ecf28",
+    "title": "Листопад став найгіршим місяцем для USDT і USDC: чому так сталося",
+    "description": "Листопад став найгіршим місяцем в історії USDT і USDC: пропозиція скоротилася майже на $9 млрд, а за два місяці — на рекордні $15,39 млрд.",
+    "content": "Листопад 2026 року став найгіршим місяцем в історії двох найбільших стейблкоїнів. Сукупна пропозиція USDT і USDC за місяць скоротилася приблизно на $8,97 млрд, і понад дві третини цієї суми, близько $6,43 млрд, припало на USDT від Tether. На USDC від... [2853 chars]",
+    "url": "https://itc.ua/ua/novini/lystopad-stav-najgirshym-misyatsem-dlya-usdt-i-usdc-chomu-tak-stalosya/",
+    "image": "https://cdn.itc.ua/uploads/2026/12/abstract-futuristic-technology-background-tether-Depositphotos_535534546_L.jpg",
+    "publishedAt": "2026-12-14T12:00:59Z",
     "lang": "uk",
     "source": {
       "id": "391d17d071b755a4bda37c1b43f47c2c",
@@ -105,48 +30,123 @@
     }
   },
   {
-    "id": "fb286d3b6bc7ecffdcf3143bf00fa260",
-    "title": "PepsiCo планує переглянути власну стратегію - ЗМІ",
-    "description": "Рада директорів компанії розглядає можливість заміни СЕО компанії на тлі слабких результатів у Північній Америці, скорочення маржі та зростання витрат на сировину.",
-    "content": "Рада директорів компанії розглядає можливість заміни СЕО компанії на тлі слабких результатів у Північній Америці, скорочення маржі та зростання витрат на сировину.\nРада директорів PepsiCo розглядає можливість заміни генерального директора Рамона Лагу... [2252 chars]",
-    "url": "https://ua.korrespondent.net/business/companies/4936807-PepsiCo-planuie-perehlianuty-vlasnu-stratehiui-zmi",
-    "image": "https://kor.ill.in.ua/m/1260x900/4682383.jpg",
-    "publishedAt": "2026-12-13T07:17:00Z",
+    "id": "affc2c8e09010561ba0e6a3023f20ba3",
+    "title": "Топ-10 улюблених авто американців за версією Consumer Reports",
+    "description": "Consumer Reports визначив 10 машин, якими водії задоволені найбільше: серед них не лише спорткари, а й пікапи. Детальний перелік та аналіз читайте на Авто24.",
+    "content": "За даними дослідження Motor1, реальне задоволення від машини далеко не завжди залежить від її надійності чи бездоганних результатів заводських випробувань. Головним маркером стала щира готовність водіїв знову вкласти власні кошти в ту саму модель.\n\"А... [1461 chars]",
+    "url": "https://24tv.ua/auto/vid_cybertruck_do_miata_nazvano_10_avtomobiliv_yakymy_amerykanski_vodii_zadovoleni_naibilshe_n78671",
+    "image": "https://24tv.ua/auto/resources/photos/news/202612/78671ff48c19a-f377-4525-af1b-e6ae84153ace.jpg",
+    "publishedAt": "2026-12-14T11:30:00Z",
     "lang": "uk",
     "source": {
-      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
-      "name": "Korrespondent.net",
-      "url": "https://ua.korrespondent.net"
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
     }
   },
   {
-    "id": "2e3257fbd8c2e4f157d433be0abdbeca",
-    "title": "Українці масово купують старі автомобілі: скільки коштує найпопулярніша модель на бензині",
-    "description": "У листопаді 2026 року українці придбали одразу 12 тис. імпортних легкових авто з бензиновими двигунами. Водночас переважна більшість із цієї кількості",
-    "content": "Використання будь-яких матеріалів ( в тому числі фото- та відео-), розміщених на цьому сайті https://www.obozrevatel.com та всіх його піддоменах, в будь-якому вигляді суворо заборонено. Дозволяється використання при отриманні письмового дозволу на їх... [1817 chars]",
-    "url": "https://www.obozrevatel.com/ukr/section-ekonomika-glavnaya/economy/news-ukrayintsi-masovo-kupuyut-stari-avtomobili-skilky-koshtuye-naypopulyarnisha-model-na-benzyni1-13-12-2026.html",
-    "image": "https://i.obozrevatel.com/news/2026/12/12/medium-36972-tiguanelegance.webp?size=1600x900",
-    "publishedAt": "2026-12-13T01:20:00Z",
+    "id": "98a03273d9d3e4cde1070a8c7590960c",
+    "title": "Пончик з ШІ від OpenAI: інсайдер розкрив характеристики та дату релізу",
+    "description": "Авторитетний інсайдер розкриває подробиці та дату релізу першого компактного гаджета з ШІ від OpenAI.",
+    "content": "Перший компактний ШІ-гаджет OpenAI отримує попередні деталі щодо характеристик та дати релізу.\nЩо відомо про OpenAI Dots\nУ мережу потрапили апаратні деталі кишенькового ПК з ШІ під кодовою назвою Donuts, або Dots. Судячи з витоку, це металеве кільце ... [1827 chars]",
+    "url": "https://itc.ua/ua/novini/ponchyk-z-shi-vid-openai-insajder-rozkryv-harakterystyky-ta-datu-relizu/",
+    "image": "https://cdn.itc.ua/uploads/2026/12/OpenAI-Donut-AI-personal-computer.jpg",
+    "publishedAt": "2026-12-14T10:04:09Z",
     "lang": "uk",
     "source": {
-      "id": "ca149ffefb31c86f82d7f299d744af59",
-      "name": "OBOZ.UA",
-      "url": "https://www.obozrevatel.com"
+      "id": "391d17d071b755a4bda37c1b43f47c2c",
+      "name": "ITC.ua",
+      "url": "https://itc.ua"
     }
   },
   {
-    "id": "d617c14880b35b68bb0556715525a872",
-    "title": "Керівник Luxeed вважає запас ходу сучасних електромобілів надмірним",
-    "description": "Голова правління та генеральний директор автомобільного бренду Luxeed Го Жуй вважає, що конкуренція між виробниками електромобілів за максимальний запас ходу поступово втрачає актуальність.",
-    "content": "Голова правління та генеральний директор автомобільного бренду Luxeed Го Жуй вважає, що конкуренція між виробниками електромобілів за максимальний запас ходу поступово втрачає актуальність. Натомість дедалі більшого значення набувають енергоефективні... [1983 chars]",
-    "url": "https://news.infocar.ua/zapas_khodu_elektromobiliv_perestav_buty_holovnoyu_perevahoyu_194669.html",
-    "image": "https://i.infocar.ua/i/7/194669/600x396.jpg",
-    "publishedAt": "2026-12-12T21:53:42Z",
+    "id": "3503323eaed3bd34a1a3ca9960e28439",
+    "title": "Рімейк Zelda: Ocarina of Time на ПК: фанатський порт уже показав 4K і DLSS 5",
+    "description": "Неофіційний ПК-порт рімейку Zelda: Ocarina of Time під назвою Longshot отримав трасування проме",
+    "content": "Неофіційний ПК-порт рімейку The Legend of Zelda: Ocarina of Time під назвою Longshot отримав трасування променів, NVIDIA DLSS 5 і підтримку 4K. Проєкт є форком оригінального Hookshot від NotRexed, який раніше видалили.\nЩо вміє Longshot\nУ налаштування... [1307 chars]",
+    "url": "https://itc.ua/ua/novini/zelda-ocarina-of-time-remake-longshot-pk-dlss-5/",
+    "image": "https://cdn.itc.ua/uploads/2026/12/the-zelda-oot-longshot.jpg",
+    "publishedAt": "2026-12-14T09:39:23Z",
     "lang": "uk",
     "source": {
-      "id": "b9c3d8b68faf8a35c49050f7ca29d3cd",
-      "name": "InfoCar.ua",
-      "url": "https://news.infocar.ua"
+      "id": "391d17d071b755a4bda37c1b43f47c2c",
+      "name": "ITC.ua",
+      "url": "https://itc.ua"
+    }
+  },
+  {
+    "id": "3408bfdb3edb6cd2340c69c8171b09cf",
+    "title": "У яких компаніях хотіли б працювати айтівці - результати дослідження DOU 2026",
+    "description": "У 2026 році DOU та EBC провели четверте дослідження брендів tech-роботодавців в Україні. У 2026 році в п’ятірку найпривабливіших tech-брендів в Україні увійшли NVIDIA, mono, MacPaw, Superhuman (раніше – Grammarly) та Ajax Systems. У статті аналізуємо, що змінилося за три роки.",
+    "content": "💡 Усі статті, обговорення, новини про продукти — в одному місці. Приєднуйтесь до Product спільноти!\nУ 2023 році DOU разом з Employer Branding Community започаткували дослідження брендів tech-роботодавців в Україні. У 2026 році ми провели його вчетвер... [7700 chars]",
+    "url": "https://dou.ua/lenta/articles/tech-employer-brand-research-2026/",
+    "image": "https://s.dou.ua/img/announces/dou-ebr26_cover-1200x630.png",
+    "publishedAt": "2026-12-14T08:00:06Z",
+    "lang": "uk",
+    "source": {
+      "id": "d1ef16b5a7558a99f3c289a3b0f93527",
+      "name": "Спільнота програмістів",
+      "url": "https://dou.ua"
+    }
+  },
+  {
+    "id": "209b4ec3b6f032e29fcdd033f132feab",
+    "title": "Ford Puma: оригінально, не для всіх, але дуже весело!",
+    "description": "Тест-драйв компактного кросовера Ford Puma у спеціальному виконанні ST-Line X: це коли однолітровий турбомотор розвиває 155 к.с., а в перелік оснащення автомобіля складено за принципом \"все включено\". Чим ще може приємно здивувати кросовер Ford Puma? А чим він може засмутити? Ну й звісно – скільки коштує? Всі відповіді знайдете у нашому огляді.",
+    "content": "Компактний кросовер Ford Puma грає в одному з найбільш насичених класів, де дуже багато конкурентів. Відповідно, якщо ти хочеш виграти \"перегони гаманця\" певного покупця, то треба запропонувати щось визначне, відмінне від інших. Що може запропонувати... [21406 chars]",
+    "url": "https://mezha.ua/reviews/test-drayv-ford-puma-originalno-ne-dlya-vsih-ale-duzhe-veselo-318201/",
+    "image": "https://img.mezha.ua/mezha/images/doc/9/8/338133/9814e0aeb339fe4cef466aa5a39d23b8.jpeg?w=1200&q=85&stamp=1797149731",
+    "publishedAt": "2026-12-14T08:00:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "6b0257d31504a630dde7752eed4e1e39",
+      "name": "Mezha",
+      "url": "https://mezha.ua"
+    }
+  },
+  {
+    "id": "61516cf64f02e7206ffe277b515ec75d",
+    "title": "Великий сімейний кросовер Chevrolet Captiva XL стартує за ціною $21 900",
+    "description": "Компанія Chevrolet продовжує розвивати сімейство Captiva, перетворюючи його на повноцінну лінійку моделей із різними типами силових установок.",
+    "content": "Фото: Chevrolet\nПісля появи плагін-гібридної Captiva PHEV та повністю електричної Captiva EV виробник представив ще одну версію, орієнтовану на традиційних покупців великих сімейних автомобілів, які поки що не готові переходити на електрифікований тр... [5931 chars]",
+    "url": "https://pravdatutnews.com/avto/2026/12/13/90001-velykyy-simeynyy-krosover-chevrolet-captiva-xl-startuye-za-cinoyu",
+    "image": "https://pravdatutnews.com/sites/default/files/news/2026/12/13/chevrolet_captiva_xl.jpg",
+    "publishedAt": "2026-12-13T21:53:37Z",
+    "lang": "uk",
+    "source": {
+      "id": "716e7cb92f5f203aa3506c9ba057538c",
+      "name": "ПравдаТУТ NEWS",
+      "url": "https://pravdatutnews.com"
+    }
+  },
+  {
+    "id": "6bc0e8af979b6afdbb8fc904aabf8e06",
+    "title": "Електромобілі з найбільшим запасом ходу 2026 року: топ-15 моделей",
+    "description": "Рейтинг електромобілів із найбільшим запасом ходу в Китаї, Європі та США. Лідери долають до 1100 км. Чим відрізняються методики CLTC, WLTP та EPA.",
+    "content": "Платформа World Visualized оприлюднила рейтинг електромобілів із найбільшим запасом ходу станом на 9 грудня 2026 року. Як свідчать також дані профільного видання Gasgoo, китайські виробники вже пропонують цілу низку серійних електромобілів із запасом... [3846 chars]",
+    "url": "https://24tv.ua/auto/ponad_1000_km_na_odnomu_zariadi_yaki_elektromobili_maiut_naibilshyi_zapas_khodu_u_sviti_n78562",
+    "image": "https://24tv.ua/auto/resources/photos/news/202612/7856283306545-4108-4df3-9307-547b3148298a.jpg",
+    "publishedAt": "2026-12-13T16:11:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
+    }
+  },
+  {
+    "id": "37b7d96831fc87ebbb5160f5961abfad",
+    "title": "Статки Еріка Трампа - Forbes про падіння на 80% і новий інвестплан - Світ",
+    "description": "Син президента США Ерік Трамп за 15 місяців втратив близько 80% своїх статків. Деталі читайте ᐅ TSN.ua (новини 1+1)",
+    "content": "Статки Еріка Трампа, сина президента США Дональда Трампа, за 15 місяців скоротилися приблизно на 80% — з $1,3 млрд у вересні 2025 року до близько $270 млн.\nПро це пише Forbes.\nГоловна втрата — компанія American Bitcoin, яку Ерік Трамп заснував разом ... [1764 chars]",
+    "url": "https://tsn.ua/svit/syn-trampa-vtratyv-1-mlrd-i-zbidniv-na-80-iaka-prychyna-3242911.html",
+    "image": "https://img.tsn.ua/cached/004/tsn-7a7afafe7a64cd96a891771cf6bf5b51/thumbs/1200x630/69/c9/8b12d4f0b8b2753e9500461358b2c969.jpeg",
+    "publishedAt": "2026-12-13T15:59:45Z",
+    "lang": "uk",
+    "source": {
+      "id": "ae8b9c98d707754fca5e1ea622855c50",
+      "name": "ТСН",
+      "url": "https://tsn.ua"
     }
   }
 ]
