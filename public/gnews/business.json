@@ -1,5 +1,140 @@
 [
   {
+    "id": "3c2defbfeeedf86b7df9e1b1893883ed",
+    "title": "В App Store з'явилася підтримка Group Purchases для компаній • Межа",
+    "description": "Apple розширює можливості App Store для розробників, додаючи підтримку групових покупок (Group Purchases), що дає змогу продавати підписки не лише окремим користувачам, а й командам та компаніям.",
+    "content": "Apple розширює можливості App Store для розробників, додаючи підтримку групових покупок (Group Purchases), що дає змогу продавати підписки не лише окремим користувачам, а й командам та компаніям, передає TechCrunch. Нова функція дозволяє купувати кіл... [2150 chars]",
+    "url": "https://mezha.ua/news/v-app-store-z-yavilasya-pidtrimka-group-purchases-dlya-kompaniy-318288/",
+    "image": "https://img.mezha.ua/mezha/images/doc/9/3/338413/936aea9b23247337c39567a71f2386a2.jpeg?w=1200&q=85&stamp=1797370076",
+    "publishedAt": "2026-12-15T22:19:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "6b0257d31504a630dde7752eed4e1e39",
+      "name": "Mezha.ua",
+      "url": "https://mezha.ua"
+    }
+  },
+  {
+    "id": "11bb54a0d0b8360a41ebc2ded1c309a4",
+    "title": "Honda Pilot отримав дві нові версії: розкішну 8-місну та дешевшу антихромну",
+    "description": "Флагманський кросовер Honda Pilot вступає у 2027 модельний рік із двома новими комплектаціями, які звертаються до різних категорій покупців.",
+    "content": "Фото: Honda\nОдні шукають великий сімейний SUV із максимальною прохідністю та преміальним оснащенням, інші хочуть отримати модний «антихромний» дизайн без звернення до тюнінг-ательє. Саме для них Honda підготувала нові версії TrailSport Elite та EX-L ... [4938 chars]",
+    "url": "https://pravdatutnews.com/avto/2026/12/15/90073-honda-pilot-otrymav-dvi-novi-versiyi-rozkishnu-8-misnu-ta",
+    "image": "https://pravdatutnews.com/sites/default/files/news/2026/12/15/honda_pilot_trailsport_elite.jpg",
+    "publishedAt": "2026-12-15T21:45:17Z",
+    "lang": "uk",
+    "source": {
+      "id": "716e7cb92f5f203aa3506c9ba057538c",
+      "name": "ПравдаТУТ NEWS",
+      "url": "https://pravdatutnews.com"
+    }
+  },
+  {
+    "id": "2b17a6012ef1daf1d80a4e156678ce07",
+    "title": "Електричний BMW M3 дебютує у січні на виставці CES",
+    "description": "Перший електричний M3 отримає чотири електродвигуни сумарною потужністю 838 к.с., повний привод і запас ходу до 650 км за циклом WLTP.",
+    "content": "Перший електричний M3 отримає чотири електродвигуни сумарною потужністю 838 к.с., повний привод і запас ходу до 650 км за циклом WLTP.\nКомпанія BMW підтвердила дату світової прем'єри першого повністю електричного M3. Новинку представлять 6 січня 2027... [2197 chars]",
+    "url": "https://ua.korrespondent.net/lifestyle/motors/4937626-elektrychnyi-BMW-M3-debuituie-u-sichni-na-vystavtsi-CES",
+    "image": "https://kor.ill.in.ua/m/1260x900/4686725.jpg",
+    "publishedAt": "2026-12-15T20:58:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
+      "name": "Korrespondent.net",
+      "url": "https://ua.korrespondent.net"
+    }
+  },
+  {
+    "id": "ffdbc2fdb6766003010aac5cd6b469a9",
+    "title": "Tesla отримала дозвіл на використання в ЄС системи допомоги водію",
+    "description": "Комітет Європейської комісії підтримав ідею загальноєвропейського затвердження системи допомоги водію від компанії Tesla.",
+    "content": "Комітет Європейської комісії підтримав ідею загальноєвропейського затвердження системи допомоги водію від компанії Tesla.\nПро це повідомляє \"Європейська правда\" з посиланням на dpa.\nТехнічний комітет проголосував за пропозицію нідерландського відомст... [1220 chars]",
+    "url": "https://www.eurointegration.com.ua/news/2026/12/15/7252225/",
+    "image": "https://img.eurointegration.com.ua/images/doc/0/0/0054b68-yxaobid6sw-v1-ax-w800h450.jpeg",
+    "publishedAt": "2026-12-15T18:50:02Z",
+    "lang": "uk",
+    "source": {
+      "id": "92907bbd0364e9333834133beac47de2",
+      "name": "Європейська правда",
+      "url": "https://www.eurointegration.com.ua"
+    }
+  },
+  {
+    "id": "e848e34a76f219b1c8b578546f20ad41",
+    "title": "У Львові продають рідкісний ЗАЗ-968М за $4000",
+    "description": "У Львові продають 40-річний ЗАЗ-968М із пробігом менше 3000 км за майже $4000. Деталі про стан кузова та нюанси в документах авто шукайте на Авто24.",
+    "content": "Як свідчать дані оголошення на маркетплейсі AUTO.RIA, пише topgir.com.ua власник позиціонує автомобіль як колекційну знахідку та додав до публікації майже пів сотні детальних світлин. Втім, у самому описі бракує конкретики щодо умов сорокарічного гар... [1508 chars]",
+    "url": "https://24tv.ua/auto/u_lvovi_vystavyly_na_prodazh_40_richnyi_zaz_968m_za_4000_dolariv_chy_vartyi_vin_uvahy_n78742",
+    "image": "https://24tv.ua/auto/resources/photos/news/202612/787426a15831d-d05c-4832-b5f2-9c498e8b6585.jpg",
+    "publishedAt": "2026-12-15T18:45:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
+    }
+  },
+  {
+    "id": "fd7b39a36c756e353fc7bde968b5d5ee",
+    "title": "ChatGPT навчився самостійно працювати з комп’ютером",
+    "description": "Нова функція Skydive дає змогу штучному інтелекту самостійно відкривати програми, переміщувати курсор, натискати кнопки, вводити текст і перемикатися між застосунками.",
+    "content": "Нова функція Skydive дає змогу штучному інтелекту самостійно відкривати програми, переміщувати курсор, натискати кнопки, вводити текст і перемикатися між застосунками.\nOpenAI представила нову функцію ChatGPT під назвою Skydive, яка дозволяє штучному ... [1594 chars]",
+    "url": "https://ua.korrespondent.net/business/companies/4937589-ChatGPT-navchyvsia-samostiino-pratsuivaty-z-kompuiterom",
+    "image": "https://kor.ill.in.ua/m/1260x900/4686538.jpg",
+    "publishedAt": "2026-12-15T18:18:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
+      "name": "Korrespondent.net",
+      "url": "https://ua.korrespondent.net"
+    }
+  },
+  {
+    "id": "b4e3533abdd4ffd351bfaa3422504d53",
+    "title": "Новий прототип велетенського транспортника від Airbus здійснив перший політ (фото)",
+    "description": "Другий випробувальний літак Airbus A350F здійснив свій перший політ. Він злетів з аеропорту Тулуза-Бланьяк - подробиці читайте на УНІАН.",
+    "content": "Другий випробувальний літак Airbus A350F здійснив свій перший політ. Про це повідомив європейський авіабудівний гігант.\n\"Ще одна важлива віха для A350F! Другий випробувальний літак із серійним номером MSN701 уперше піднявся в повітря\", – написала кор... [2128 chars]",
+    "url": "https://www.unian.ua/economics/transport/noviy-prototip-veletenskogo-transportnika-vid-airbus-zdiysniv-pershiy-polit-foto-13592424.html",
+    "image": "https://images.unian.net/photos/2026_12/thumb_files/620_324_1797352869-5339.jpg?1",
+    "publishedAt": "2026-12-15T16:46:47Z",
+    "lang": "uk",
+    "source": {
+      "id": "d4361862486677369ff2ae7719b8d313",
+      "name": "УНІАН",
+      "url": "https://www.unian.ua"
+    }
+  },
+  {
+    "id": "1219bf308c21a09f2d728258ad73e1b7",
+    "title": "1000 км без підзарядки: BMW розкрила секрети батареї Gen6 з 765 Вт·год/л",
+    "description": "BMW розкрила деталі батареї Gen6 з циліндричними комірками 46 мм і щільністю до 765 Вт·год/л. Як вона влаштована, де її виробляють і чому з нею можна проїхати 1000 км.",
+    "content": "Понад 1000 км без зупинки на зарядку електромобілі BMW уже проїжджали на тестових маршрутах Європою та Китаєм. Тепер компанія розповіла, яка батарея це дозволила. Акумулятор шостого покоління отримав циліндричні комірки з об’ємною щільністю енергії д... [2768 chars]",
+    "url": "https://itc.ua/ua/novini/1000-km-bez-pidzaryadky-bmw-sekrety-batareyi-gen6/",
+    "image": "https://cdn.itc.ua/uploads/2026/12/BMW-iX3.webp",
+    "publishedAt": "2026-12-15T14:50:27Z",
+    "lang": "uk",
+    "source": {
+      "id": "391d17d071b755a4bda37c1b43f47c2c",
+      "name": "ITC.ua",
+      "url": "https://itc.ua"
+    }
+  },
+  {
+    "id": "798f401ee7ba7516446abe9674726e24",
+    "title": "Honda Pilot 2027 отримав нові версії TrailSport та Blackout",
+    "description": "Honda вивела на ринок оновлений Pilot 2027 у спецверсіях TrailSport Elite та Blackout. Ціни, оснащення та всі технічні подробиці читайте на Авто24.",
+    "content": "Як повідомляє видання Motor1, обидва варіанти надійшли в продаж до дилерів із 14 грудня 2026 року, пропонуючи перевірений часом атмосферний 3,5-літровий V6 у зв'язці з класичним 10-ступеневим автоматом. Флагманом усього сімейства став TrailSport Elit... [1497 chars]",
+    "url": "https://24tv.ua/auto/honda_pilot_otrymav_dvi_novi_versii_skilky_koshtuie_rozkish_dlia_bezdorizhzhia_n78728",
+    "image": "https://24tv.ua/auto/resources/photos/news/202612/7872820839d6e-b516-4e55-9b95-65fe4e1e108e.jpg",
+    "publishedAt": "2026-12-15T14:15:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
+    }
+  },
+  {
     "id": "48504e0da6f2034f7f6912318430c300",
     "title": "Renault запустив двосторонню зарядку V2G у багатоповерхівках",
     "description": "Renault Group та Tohmo запустили першу двосторонню зарядку для квартирних будинків. Як заробляти на батареї авто та економити до 5000 км пробігу, читайте на Авто24.",
@@ -12,141 +147,6 @@
       "id": "e737a8e76b161ef4526698e2ec5f60c9",
       "name": "24 Канал",
       "url": "https://24tv.ua"
-    }
-  },
-  {
-    "id": "f0bbdbe75157b1f727797b116c1ae705",
-    "title": "Біткоїн обвалився нижче $44 000",
-    "description": "Сильний долар та слабкі дані Китаю тиснуть на крипторинок. За добу біткоїн втратив майже 6%.",
-    "content": "Сильний долар та слабкі дані Китаю тиснуть на крипторинок. За добу біткоїн втратив майже 6%.\nВартість біткоїну у вівторок, 15 грудня, впала нижче за 44 000 доларів, слідуючи за зниженням на фондових ринках. Тиск на актив посилився через перспективи п... [1235 chars]",
-    "url": "https://ua.korrespondent.net/business/financial/4937431-bitkoin-obvalyvsia-nyzhche-44-000",
-    "image": "https://kor.ill.in.ua/m/1260x900/4686022.jpg",
-    "publishedAt": "2026-12-15T10:59:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
-      "name": "Korrespondent.net",
-      "url": "https://ua.korrespondent.net"
-    }
-  },
-  {
-    "id": "493bd7936aaf09a0e6be821e244c0df0",
-    "title": "Бензин дешевшає: до чого призведе нафтова війна за споживача",
-    "description": "Сергій Куюн пояснив, чому падіння світових цін на нафту може посилити фінансові проблеми росії, як це впливає на вартість пального в Україні та чому ринок поки спокійно реагує на ризики блокування Ормузької протоки.",
-    "content": "Нафтова війна за споживача може обвалити ціни до рівнів пандемії COVID-19, що стане серйозним ударом по російському бюджету. Якщо виробники нарощуватимуть видобуток, а Іран збільшить експорт, надлишок пропозиції може зробити частину російських нафтов... [6033 chars]",
-    "url": "https://www.slovoidilo.ua/2026/12/15/pogljad/svit/benzyn-deshevshaye-choho-pryzvede-naftova-vijna-spozhyvacha",
-    "image": "https://media.slovoidilo.ua/media/scimage/249/248905-uk.png",
-    "publishedAt": "2026-12-15T09:45:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "15797505fcdbf49191263455ed070cbb",
-      "name": "Слово і Діло",
-      "url": "https://www.slovoidilo.ua"
-    }
-  },
-  {
-    "id": "11b10ba5e98d2bbfb7d6b59219b12e61",
-    "title": "Надлишок нерозпроданих ПК і смартфонів може зупинити зростання цін на пам’ять • Межа",
-    "description": "У 2027 році ціни на NAND і DRAM можуть піти вниз через слабкий попит на ПК і смартфони та накопичення нерозпроданих пристроїв. Аналітики Kiwoom Securities прогнозують, що NAND почне дешевшати вже на початку року, а DRAM – у другому кварталі.",
-    "content": "Ціни на мікросхеми пам'яті NAND і DRAM можуть почати знижуватися у 2027 році через слабкий попит на ПК і смартфони. У каналах дистрибуції накопичилися значні запаси нерозпроданих пристроїв, що може змусити виробників переглянути ціни. Такий прогноз о... [2534 chars]",
-    "url": "https://mezha.ua/news/operativna-pam-yat-mozhe-podeshevshati-u-2027-roci-318258/",
-    "image": "https://img.mezha.ua/mezha/images/doc/5/e/338341/5ef3125b9567613382a249f108a97d27.jpeg?w=1200&q=85&stamp=1797324230",
-    "publishedAt": "2026-12-15T09:40:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "6b0257d31504a630dde7752eed4e1e39",
-      "name": "Mezha",
-      "url": "https://mezha.ua"
-    }
-  },
-  {
-    "id": "0d2e7c0f8bd23e42d83ed4e7bb39fb85",
-    "title": "Ринок продуктового ритейлу в Україні - як війна змінила формати магазинів",
-    "description": "Понад три чверті нових продуктових магазинів в Україні тепер відкривають у форматі мінімаркетів та точок біля дому. Великі супермаркети втрачають поку...",
-    "content": "Понад три чверті нових продуктових магазинів в Україні тепер відкривають у форматі мінімаркетів та точок біля дому. Великі супермаркети втрачають покупців через тривоги, а мережі борються за ефективність кожного квадратного метра.\nЧим насправді відрі... [8062 chars]",
-    "url": "https://www.rbc.ua/rus/news/magazini-bilya-domu-proti-supermarketiv-chomu-1797260756.html",
-    "image": "https://www.rbc.ua/static/img/e/k/ekspansiia_mahazyniv_bilia_domu_ta_vtrata_pokuptsiv_velykymy_supermarketamy_93bbc1b41aa0d8247536480408e4b1fd_1300x820.jpg",
-    "publishedAt": "2026-12-15T08:00:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "6f1ead09126f1f4738a48957e22f789c",
-      "name": "РБК-Україна",
-      "url": "https://www.rbc.ua"
-    }
-  },
-  {
-    "id": "778c49b8864a93e4817b836dd6c055e9",
-    "title": "новий режим, який допомагає ChatGPT керувати комп'ютером • Межа",
-    "description": "OpenAI почала розгортати новий режим керування комп'ютером Skydive для застосунку ChatGPT на macOS, який дозволить чатботу бачити вміст екрана, слухати користувача та самостійно виконувати завдання за його командами – від написання листа до редагування відео.",
-    "content": "OpenAI почала розгортати новий режим керування комп'ютером Skydive для застосунку ChatGPT на macOS, який дозволить чатботу бачити вміст екрана, слухати користувача та самостійно виконувати завдання за його командами – від написання листа до редагуван... [1892 chars]",
-    "url": "https://mezha.ua/news/openai-introduces-skydive-318252/",
-    "image": "https://img.mezha.ua/mezha/images/doc/0/a/338318/0a0e52a2e52d2d9de1153650a77b10f2.jpeg?w=1200&q=85&stamp=1797291901",
-    "publishedAt": "2026-12-15T07:03:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "6b0257d31504a630dde7752eed4e1e39",
-      "name": "Mezha",
-      "url": "https://mezha.ua"
-    }
-  },
-  {
-    "id": "39baf226aadbdfcf59eb8c1681b5fa38",
-    "title": "Найпотужніший Kodiaq в історії: перший огляд Škoda Kodiaq PHEV",
-    "description": "Найпотужніший Kodiaq в історії з гібридною установкою на 272 к.с. проїжджає понад 100 км без бензину. Розповідаємо про перший огляд Škoda Kodiaq PHEV.",
-    "content": "Десять років тому Kodiaq був просто великим сімейним кросовером, який ніхто не звинувачував у надмірній амбітності. Тепер він став найпотужнішою Škoda в історії, здатною проїхати понад сто кілометрів без жодної краплі бензину. І найцікавіше те, що вс... [15946 chars]",
-    "url": "https://itc.ua/ua/articles/najpotuzhnishyj-kodiaq-v-istoriyi-pershyj-oglyad-koda-kodiaq-phev/",
-    "image": "https://cdn.itc.ua/uploads/2026/12/AER_8444.jpg",
-    "publishedAt": "2026-12-15T07:00:08Z",
-    "lang": "uk",
-    "source": {
-      "id": "391d17d071b755a4bda37c1b43f47c2c",
-      "name": "ITC.ua",
-      "url": "https://itc.ua"
-    }
-  },
-  {
-    "id": "ca4f8b4de31f55f644b00b06c9ca465f",
-    "title": "Ціни на нафту знизилися: ринок очікує надлишку пропозиції",
-    "description": "У 2027 році на світовому ринку нафти, ймовірно, спостерігатиметься менший надлишок пропозиції, ніж очікувалося раніше.",
-    "content": "У 2027 році на світовому ринку нафти, ймовірно, спостерігатиметься менший надлишок пропозиції, ніж очікувалося раніше.\nЦіни на нафту дещо знизилися у вівторок, 15 грудня, оскільки очікування надлишку пропозиції на світовому ринку переважили наслідки ... [807 chars]",
-    "url": "https://ua.korrespondent.net/business/economics/4937329-tsiny-na-naftu-znyzylysia-rynok-ochikuie-nadlyshku-propozytsii",
-    "image": "https://kor.ill.in.ua/m/1260x900/4685677.jpg",
-    "publishedAt": "2026-12-15T06:58:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
-      "name": "Korrespondent.net",
-      "url": "https://ua.korrespondent.net"
-    }
-  },
-  {
-    "id": "9db1c0d8c2748fadf247a3032dc68298",
-    "title": "Мінус $1 млрд за 15 місяців: Ерік Трамп втратив 80% статків на крипті",
-    "description": "Forbes підрахував: за 15 місяців статки Еріка Трампа впали з $1,3 млрд до $270 млн через обвал American Bitcoin і WLFI. Тепер він запускає фонд на $200 млн.",
-    "content": "За 15 місяців другий син президента США Ерік Трамп втратив близько 80% статків. За оцінкою Forbes, у вересні 2025 року його капітал сягав $1,3 млрд, а тепер становить приблизно $270 млн. Майже весь мінус припав на один актив — частку в майнінговій ко... [3391 chars]",
-    "url": "https://itc.ua/ua/novini/minus-1-mlrd-za-15-misyatsiv-erik-tramp-vtratyv-80-statkiv-na-krypti/",
-    "image": "https://cdn.itc.ua/uploads/2026/12/Eric-Trump-American-Bitcoin-Business-2216894381.png",
-    "publishedAt": "2026-12-15T06:00:28Z",
-    "lang": "uk",
-    "source": {
-      "id": "391d17d071b755a4bda37c1b43f47c2c",
-      "name": "ITC.ua",
-      "url": "https://itc.ua"
-    }
-  },
-  {
-    "id": "a5caf32e8af7c3e886959ae9662823f5",
-    "title": "Дешеве срібло та х3 на новинках: які пам`ятні монети НБУ вибрати зараз",
-    "description": "Які випуски із нейзильберу та срібла зараз дають найкращу точку входу",
-    "content": "Що відбувається з цінами на найдешевші монети: найкращі позиції для інвестування\nСправді, на українському нумізматичному ринку останнім часом спостерігається зміна цін за багатьма позиціями срібних монет, відбувається корекція цінників і на монети із... [10213 chars]",
-    "url": "https://minfin.com.ua/ua/invest/articles/deshevoe-serebro-y-kh3-na-novynkakh-kakye-pamiatn-e-monet-nbu-v-brat-seichas/",
-    "image": "https://minfin.com.ua/img/2026/187908842/a95b8e7a62b159998dca02ebb60b1460.jpeg",
-    "publishedAt": "2026-12-15T05:10:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "6028444ee1303e4577f50406a4c7988e",
-      "name": "Мінфін",
-      "url": "https://minfin.com.ua"
     }
   }
 ]
