@@ -1,5 +1,110 @@
 [
   {
+    "id": "1b927103f46e49bc3ef0582212d436e7",
+    "title": "В Україні оживили унікальну капсулу часу Tatra 613",
+    "description": "Рідкісний седан Tatra 613-3 1991 року з пробігом 3349 км повернули до життя після 35 років простою. Усі деталі про унікальну капсулу часу читайте на Авто24.",
+    "content": "Як повідомляє topgir.com.ua, знайдений екземпляр пройшов делікатне миття, ретельне чищення салону та комплексне технічне обслуговування. Детальний перелік замінених розхідників і технічних операцій поки не розкривають, проте машина збереглася практич... [1096 chars]",
+    "url": "https://24tv.ua/auto/v_ukraini_ozhyvyly_ridkisnu_tatra_613_iz_probihom_3_tysiachi_kilometriv_n78850",
+    "image": "https://24tv.ua/auto/resources/photos/news/202612/7885004427d9f-63aa-440e-8a4b-9864e2d5ee27.jpg",
+    "publishedAt": "2026-12-18T16:00:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
+    }
+  },
+  {
+    "id": "cf147d793c863fc90fec394acc9cb1fb",
+    "title": "скільки коштує купити 1 біткоїн в доларах",
+    "description": "Біткоїн наразі коливається на рівні близько 45 000 доларів. Чому падає біткоїн зараз - читайте на УНІАН.",
+    "content": "Біткоїн у п'ятницю, 18 грудня, впав на 3,8% і на початку торгів у Нью-Йорку торгувався на рівні близько 44 600 доларів. Токен не може вирватися з вузького торгового діапазону з моменту падіння нижче 50 000 доларів цього місяця, оскільки побоювання що... [2183 chars]",
+    "url": "https://www.unian.ua/economics/finance/bitkojin-vpevneno-probiv-novu-psihologichnu-poznachku-skilki-koshtuye-kupiti-1-bitkojin-v-dolarah-13595754.html",
+    "image": "https://images.unian.net/photos/2026_12/thumb_files/620_324_1797604853-2050.jpg?1",
+    "publishedAt": "2026-12-18T14:48:37Z",
+    "lang": "uk",
+    "source": {
+      "id": "d4361862486677369ff2ae7719b8d313",
+      "name": "УНІАН",
+      "url": "https://www.unian.ua"
+    }
+  },
+  {
+    "id": "32779d75c629e429d4c205ce315a54a2",
+    "title": "Volvo розглядає передачу двох заводів під управління китайської Geely",
+    "description": "Компанія підтвердила переговори щодо підприємств у бельгійському Генті та китайському Ченду.",
+    "content": "Компанія підтвердила переговори щодо підприємств у бельгійському Генті та китайському Ченду.\nVolvo Cars підтвердила переговори з материнською компанією Geely Holding Group щодо можливих змін у структурі володіння або управління двома своїми виробничи... [1840 chars]",
+    "url": "https://ua.korrespondent.net/business/auto/4938447-Volvo-rozghliadaie-peredachu-dvokh-zavodiv-pid-upravlinnia-kytaiskoi-Geely",
+    "image": "https://kor.ill.in.ua/m/1260x900/4690190.jpg",
+    "publishedAt": "2026-12-18T12:15:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
+      "name": "Korrespondent.net",
+      "url": "https://ua.korrespondent.net"
+    }
+  },
+  {
+    "id": "8935dc2d57ea83ae7817b29517a4c7c0",
+    "title": "MEGOGO проводить скорочення частини працівників. Вони отримають дві зарплати і можливість викупити техніку",
+    "description": "У MEGOGO переглядають організаційну структуру компанії та скорочують частину працівників. Завершити цей процес планують у січні 20... (18 грудня 2026 р.).",
+    "content": "У MEGOGO переглядають організаційну структуру компанії та скорочують частину працівників. Завершити цей процес планують у січні 2027 року, повідомляє телеграм-канал «Підслухано в ІТ».\nСкорочення торкнеться близько 100 розробників. У липні 2026 року в... [1175 chars]",
+    "url": "https://dynamo.kiev.ua/uk/news/746395-megogo-provodyt-skorochennia-chastyny-pratsivnykiv-vony-otrymaiut-dvi-zarplaty-i-mozhlyvist-vykupyty-tekhniku",
+    "image": "https://dynamo.kiev.ua/media/postphoto2/2026/12/8_9.jpg",
+    "publishedAt": "2026-12-18T12:12:53Z",
+    "lang": "uk",
+    "source": {
+      "id": "65c51d622491ac46ec03f2c92e6d1dac",
+      "name": "Динамо Киев от Шурика",
+      "url": "https://dynamo.kiev.ua"
+    }
+  },
+  {
+    "id": "d211c76d918c82c8f1ae1d79163d0c59",
+    "title": "Claude навчився перекладати розмови наживо - як працює нова функція",
+    "description": "Anthropic оновила голосові можливості Claude, додавши нові інструменти для роботи без клавіатури. Тепер чатбот може виконувати завдання голосом, запис...",
+    "content": "Як працює quick write?\nФункція Quick Write у Claude Desktop для Mac, Windows і Linux дає змогу надиктовувати текст у більшості програм і на сайтах. Для цього потрібно утримувати клавіатурне скорочення.\nМодель також розпізнає самокорекцію під час дикт... [2106 chars]",
+    "url": "https://www.rbc.ua/rus/news/anthropic-suttevo-rozshirila-mozhlivosti-1797588079.html",
+    "image": "https://www.rbc.ua/static/img/_/1/_1_fd4b5caee900ac180afc019734cf6e3f_1300x820.jpg",
+    "publishedAt": "2026-12-18T11:14:11Z",
+    "lang": "uk",
+    "source": {
+      "id": "6f1ead09126f1f4738a48957e22f789c",
+      "name": "РБК-Україна",
+      "url": "https://www.rbc.ua"
+    }
+  },
+  {
+    "id": "c5976d9331e3f5e03600e874fe96f08e",
+    "title": "захищена зарядна станція для військових та будівельників",
+    "description": "В Україні з'явиться захищена зарядна станція EcoFlow PowerRock 4000. Особливості новинки, терміни поставок, нові EcoFlow RIVER 4, DELTA 4 та STREAM 5000.",
+    "content": "Про появу нової лінійки зарядних станцій EcoFlow в Україні розповіли під час презентації компанії Robotics Distribution 17 грудня. Однією з найцікавіших новинок стала EcoFlow PowerRock 4000, світова прем'єра якої відбулася у вересні 2026 року на міжн... [3101 chars]",
+    "url": "https://24tv.ua/military/ecoflow-powerrock-4000-zahishhena-zaryadna-stantsiya-dlya-viyskovih_n3228728",
+    "image": "https://24tv.ua/resources/photos/news/202612/3228728.jpg?v=1797587867000&w=1200&h=675&fit=cover",
+    "publishedAt": "2026-12-18T10:57:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
+    }
+  },
+  {
+    "id": "b39c8eb4ce51d6f56d5bbdde3fe9ca43",
+    "title": "\"Найкрасивіше авто року\" провалило краш-тест Euro NCAP",
+    "description": "Новий електричний Renault Twingo набрав лише 2 зірки, проходячи краш-тест Euro NCAP: у бічному ударі відчинилися двері, а систем допомоги мінімум. Китайські авто отримали по 5.",
+    "content": "Ще на початку грудня читачі Motor1 обрали новий електричний Renault Twingo найкрасивішим авто 2026 року, а тепер він отримав лише 2 зірки з 5 у краш-тестах Euro NCAP. Renault свідомо поставила в ситікар лише обов’язковий мінімум систем допомоги водіє... [2102 chars]",
+    "url": "https://itc.ua/ua/novini/najkrasyvishe-avto-roku-provalylo-krash-test/",
+    "image": "https://cdn.itc.ua/uploads/2026/12/Renault-Twingo.jpg",
+    "publishedAt": "2026-12-18T10:39:46Z",
+    "lang": "uk",
+    "source": {
+      "id": "391d17d071b755a4bda37c1b43f47c2c",
+      "name": "ITC.ua",
+      "url": "https://itc.ua"
+    }
+  },
+  {
     "id": "44e16ca1c2c9d18be18f2a088aeb9992",
     "title": "Audi випустить рамний позашляховик на базі Scout",
     "description": "Audi підтвердила створення потужного рамного позашляховика для ринку США. Усі технічні подробиці та плани бренду читайте у свіжому матеріалі на Авто24.",
@@ -42,111 +147,6 @@
       "id": "d4361862486677369ff2ae7719b8d313",
       "name": "УНІАН",
       "url": "https://www.unian.ua"
-    }
-  },
-  {
-    "id": "da9cba2355fc7efe7a65b58b681c86fe",
-    "title": "Ціни на вживані Škoda Octavia в повторних оголошеннях AUTO.RIA",
-    "description": "Як змінюються ціни на Škoda Octavia після повторної публікації на AUTO.RIA. ІДА порівняв 439 пар оголошень і визначив медіанне зниження ціни.",
-    "content": "Інститут досліджень авторинку проаналізував оголошення про продаж Škoda Octavia на AUTO.RIA за жовтень і листопад 2026 року. Серед 4489 унікальних автомобілів із коректним VIN для 441 знайшли щонайменше два оголошення. Для кожної машини взяли перші д... [1070 chars]",
-    "url": "https://24tv.ua/auto/na_skilky_deshevshaie_koda_octavia_koly_yii_vystavliaiut_na_prodazh_udruhe_n78828",
-    "image": "https://24tv.ua/auto/resources/photos/news/202612/788288bf715d2-9dfb-47b5-92cf-47463833966e.jpg",
-    "publishedAt": "2026-12-18T07:45:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "e737a8e76b161ef4526698e2ec5f60c9",
-      "name": "24 Канал",
-      "url": "https://24tv.ua"
-    }
-  },
-  {
-    "id": "b40b4afc83d7d84b2e2723e3a8b6752e",
-    "title": "Економічний вплив членства Китаю в СОТ: зростання, виклики, наслідки",
-    "description": "Вступ КНР до СОТ сприяв 12-кратному зростанню економіки, змінив глобальні ланцюги постачання, але призвів до розбалансування світових ринків.",
-    "content": "Крім цього, економісти та історики тепер розглядають приєднання Китаю до СОТ як один із факторів, що сприяли формуванню глобальних дисбалансів перед світовою фінансовою кризою 2008 року.\nЯк економічно виріс Китай за роки членства в СОТ? Чи було запро... [7142 chars]",
-    "url": "https://epravda.com.ua/svit/ekonomichniy-vpliv-chlenstva-kitayu-v-sot-zrostannya-vikliki-naslidki-828841/",
-    "image": "https://img.epravda.com.ua/epravda/images/doc/3/d/204598/3de18765ac54a97a06568745025b3d3c.jpeg?w=1920&q=85",
-    "publishedAt": "2026-12-18T04:00:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "9b9cf9e76aeefea346957bfe5f6dafc5",
-      "name": "Економічна правда",
-      "url": "https://epravda.com.ua"
-    }
-  },
-  {
-    "id": "cd73686feefee07a417874b45795751a",
-    "title": "рейтинг продажів",
-    "description": "Український ринок нових легкових автомобілів у листопаді продемонстрував падіння продажів порівняно з аналогічним періодом минулого року.",
-    "content": "Український ринок нових легкових автомобілів у листопаді продемонстрував падіння продажів порівняно з аналогічним періодом минулого року. Водночас уподобання приватних покупців та юридичних осіб суттєво відрізнялися.\nЗа даними асоціації \"Укравтопром\"... [1776 chars]",
-    "url": "https://www.stopcor.org/ukr/section-avto/news-najpopulyarnishi-novi-avto-v-ukraini-yaki-modeli-obirayut-vodii-ta-biznes-18-12-2026.html",
-    "image": "https://i.stopcor.org/news/2026/12/17/volkswagentouaregelegance14resize-2531-2-1-b5cec45d.jpg?size=2010x1050",
-    "publishedAt": "2026-12-17T23:15:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "a745e022fa4fd7830416e18fc8eea05e",
-      "name": "StopCor - інформаційний портал",
-      "url": "https://www.stopcor.org"
-    }
-  },
-  {
-    "id": "506ad8b6dfaae175e3bd367f0f8196f5",
-    "title": "Meta запровадить ліміти на використання ШІ для співробітників • Межа",
-    "description": "Meta готується запровадити щомісячні ліміти на використання токенів штучного інтелекту для своїх співробітників із січня 2027 року. Компанія прагне взяти під контроль витрати на ШІ після значного зростання його використання працівниками, яких раніше активно заохочували застосовувати такі інструменти у повсякденній роботі.",
-    "content": "Meta готується запровадити щомісячні ліміти на використання токенів штучного інтелекту для своїх співробітників із січня 2027 року. За інформацією The Information, про майбутні зміни повідомили технічний директор Meta Ендрю Босворт і віцепрезидент з ... [1829 chars]",
-    "url": "https://mezha.ua/news/meta-zaprovadit-limiti-na-vikoristannya-shi-dlya-spivrobitnikiv-318375/",
-    "image": "https://img.mezha.ua/mezha/images/doc/7/4/339055/74d5d5e5557ad93b87c572e7f6347b6f.jpeg?w=1200&q=85&stamp=1797539675",
-    "publishedAt": "2026-12-17T21:48:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "6b0257d31504a630dde7752eed4e1e39",
-      "name": "Mezha",
-      "url": "https://mezha.ua"
-    }
-  },
-  {
-    "id": "5643af0e488fb8912a40fbaf00e90aac",
-    "title": "Renault і Geely створили систему, яка перетворює електрокари на гібриди",
-    "description": "Спільне підприємство Horse Powertrain розробило силову установку F20, яка дає змогу адаптувати платформи електромобілів для використання бензинових двигунів.",
-    "content": "Спільне підприємство Horse Powertrain розробило силову установку F20, яка дає змогу адаптувати платформи електромобілів для використання бензинових двигунів.\nСпільне підприємство Renault і Geely під назвою Horse Powertrain представило нову силову уст... [2499 chars]",
-    "url": "https://ua.korrespondent.net/lifestyle/motors/4938280-Renault-i-Geely-stvoryly-systemu-yaka-peretvoruiie-elektrokary-na-hibrydy",
-    "image": "https://kor.ill.in.ua/m/1260x900/4689172.jpg",
-    "publishedAt": "2026-12-17T19:51:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
-      "name": "Korrespondent.net",
-      "url": "https://ua.korrespondent.net"
-    }
-  },
-  {
-    "id": "b7bda0e8408cdab4675ed1a4a6a6f0cf",
-    "title": "BYD Denza Z встановив рекорд Нюрбургринга серед серійних електрокарів",
-    "description": "Електричний суперкар з Китаю подолав Північну петлю за 6 хвилин 50,964 секунди, випередивши Porsche Taycan Turbo GT на 4,569 секунд.",
-    "content": "Електричний суперкар з Китаю подолав Північну петлю за 6 хвилин 50,964 секунди, випередивши Porsche Taycan Turbo GT на 4,569 секунд.\nЕлектричний суперкар BYD Denza Z Racing встановив новий рекорд кола Нюрбургринга серед серійних електромобілів, відіб... [2254 chars]",
-    "url": "https://ua.korrespondent.net/lifestyle/motors/4938273-BYD-Denza-Z-vstanovyv-rekord-nuirburhrynha-sered-seriinykh-elektrokariv",
-    "image": "https://kor.ill.in.ua/m/1260x900/4689165.jpg",
-    "publishedAt": "2026-12-17T19:35:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
-      "name": "Korrespondent.net",
-      "url": "https://ua.korrespondent.net"
-    }
-  },
-  {
-    "id": "930a052282225f0b70a3bb81f3021c9c",
-    "title": "Нью-Йорк схвалить законопроєкт проти Amazon",
-    "description": "Детальніше про це читайте у новині ЕП",
-    "content": "Очікується, що у четвер законодавці міста Нью-Йорка схвалять нові правила ліцензування, спрямовані проти компанії Amazon.com щодо використання водіїв-підрядників, стверджуючи, що відпрацьована система доставки компанії ставить швидкість та скорочення... [1744 chars]",
-    "url": "https://epravda.com.ua/svit/nyu-york-shvalit-zakonoproyekt-proti-amazon-828834/",
-    "image": "https://img.epravda.com.ua/epravda/images/doc/3/a/204582/3a76458d4f53389042ab95cb80da4138.jpeg?w=1920&q=85",
-    "publishedAt": "2026-12-17T18:39:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "9b9cf9e76aeefea346957bfe5f6dafc5",
-      "name": "Економічна правда",
-      "url": "https://epravda.com.ua"
     }
   }
 ]
