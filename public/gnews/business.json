@@ -1,5 +1,80 @@
 [
   {
+    "id": "6f9171ad14c797e23e6e2a35149e3707",
+    "title": "Чого очікувати світовим фінансовим ринкам у 2027 році - прогнози Волл-стріт",
+    "description": "УНН Слайдер ✎ Аналітики прогнозують S&P 500 на рівні 7000–9000 пунктів наприкінці 2027 року. Їхні очікування щодо ставок ФРС також розходяться.",
+    "content": "Після року фінансових потрясінь, спричинених війною з Іраном, інфляцією та побоюваннями щодо окупності інвестицій у штучний інтелект, аналітики Волл-стріт не можуть дійти згоди щодо перспектив ринків у 2027 році. Розрив між найбільш оптимістичним і п... [1639 chars]",
+    "url": "https://unn.ua/news/choho-ochikuvaty-svitovym-finansovym-rynkam-u-2027-rotsi-prohnozy-voll-strit",
+    "image": "https://unn.ua/img/2026/12/24/1798150630-3541-large.webp",
+    "publishedAt": "2026-12-25T00:16:10Z",
+    "lang": "uk",
+    "source": {
+      "id": "052123f557cbbddd4dd84cb648e3b977",
+      "name": "Українські Національні Новини (УНН)",
+      "url": "https://unn.ua"
+    }
+  },
+  {
+    "id": "c60be3b2fc49dcba2de51269590206a9",
+    "title": "Найдешевший електромобіль Америки втратив базову версію",
+    "description": "Японський виробник Nissan прибрав найдешевшу версію Leaf, яка коштувала від 29 990 доларів та пропонувала батарею від 52 кВт-год.",
+    "content": "Японський виробник Nissan прибрав найдешевшу версію Leaf, яка коштувала від 29 990 доларів та пропонувала батарею від 52 кВт-год.\nNissan Leaf 2027 року коштуватиме від 36 765 доларів.\nЕлектрокар має швидшу систему заряджання, проте менший запас ходу.... [3164 chars]",
+    "url": "https://motorcar.com.ua/news/najdeshevshyj-elektromobil-ameryky-nissan-leaf-komplektacziyi-2027/",
+    "image": "https://motorcar.com.ua/wp-content/uploads/2025/08/2026-nissan-leaf-us-spec-2.webp",
+    "publishedAt": "2026-12-24T19:11:36Z",
+    "lang": "uk",
+    "source": {
+      "id": "ccf5b23cf2f813320e7baafea8cf4ea7",
+      "name": "Motorcar",
+      "url": "https://motorcar.com.ua"
+    }
+  },
+  {
+    "id": "dd7f1febb753d6cb8cb7964f6d37143d",
+    "title": "Toyota розробила нові потужні двигуни",
+    "description": "Нові високопродуктивні двигуни Toyota встановлюватимуть на різні моделі. 2,0-літровий чотирициліндровий двигун та 4,0-літровий V8 з’являться на кількох автомобілях.",
+    "content": "Нові високопродуктивні двигуни Toyota встановлюватимуть на різні моделі. 2,0-літровий чотирициліндровий двигун та 4,0-літровий V8 з’являться на кількох автомобілях.\nНе вперше Toyota робить ставку на двигуни внутрішнього згоряння, і для автоентузіасті... [4090 chars]",
+    "url": "https://motorcar.com.ua/news/toyota-rozrobyla-novi-potuzhni-dvyguny-2026/",
+    "image": "https://motorcar.com.ua/wp-content/uploads/2026/12/new-toyota-1.5-liter-engine-1.jpg",
+    "publishedAt": "2026-12-24T17:11:12Z",
+    "lang": "uk",
+    "source": {
+      "id": "ccf5b23cf2f813320e7baafea8cf4ea7",
+      "name": "Motorcar",
+      "url": "https://motorcar.com.ua"
+    }
+  },
+  {
+    "id": "634b80e9a37ac87ddb39094643f5289d",
+    "title": "80% заряду за 5,5 хв і до 810 км: до чого Бетмен у Zeekr 001 2027",
+    "description": "Оновлений Zeekr 001 заряджається з 10 до 80% за 5,5 хвилини та має до 912 к.с. Порівнюємо версії, запас ходу до 810 км і пояснюємо, яка зарядка йому потрібна.",
+    "content": "П’ять із половиною хвилин біля зарядки, і батарея поповнилася з 10 до 80%. Таку швидкість обіцяє оновлений Zeekr 001, який добре знають українські покупці китайських електрокарів. У Китаї на нього вже приймають попередні замовлення, а продажі почнуть... [2303 chars]",
+    "url": "https://itc.ua/ua/novini/zeekr-001-2027-zariadka/",
+    "image": "https://cdn.itc.ua/uploads/2026/12/zeekr_001_2027_presales-1500x844-1.webp",
+    "publishedAt": "2026-12-24T16:02:32Z",
+    "lang": "uk",
+    "source": {
+      "id": "391d17d071b755a4bda37c1b43f47c2c",
+      "name": "ITC.ua",
+      "url": "https://itc.ua"
+    }
+  },
+  {
+    "id": "838f3a60998be2fc7ca31a22d5d7d2d0",
+    "title": "1Password позбавиться Linux після зламу • Межа",
+    "description": "Після зламу у листопаді 1Password вирішила відмовиться від комп'ютерів з Linux. Компанія пояснює це недоліками безпеки, що можуть призвести до виконання непідписаного коду.",
+    "content": "Після нещодавнього зламу 1Password вирішила поступово відмовиться від комп'ютерів під керуванням Linux. Небезпеку пояснюють виявленням слабких місць в захисті кінцевих точок та у засобах безпеки розгортання програмного забезпечення, повідомляє TechRa... [2386 chars]",
+    "url": "https://mezha.ua/news/1password-pozbavlyayetsya-linux-318579/",
+    "image": "https://img.mezha.ua/mezha/images/doc/0/a/339862/0a4f782656dc712906cc7c2d15cfb0e7.jpeg?w=1200&q=85&stamp=1798105821",
+    "publishedAt": "2026-12-24T13:44:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "6b0257d31504a630dde7752eed4e1e39",
+      "name": "Mezha",
+      "url": "https://mezha.ua"
+    }
+  },
+  {
     "id": "d9c23057d9538fa21726da225d90aae8",
     "title": "Два популярні у всьому світі японські автовиробники-гіганти можуть об’єднатися, - ЗМІ",
     "description": "Японська компанія Honda Motor звернулася до Nissan Motor із пропозицією поглибити партнерство, що може передбачати також укладення альянсу - подробиці на УНІАН.",
@@ -12,6 +87,21 @@
       "id": "d4361862486677369ff2ae7719b8d313",
       "name": "УНІАН",
       "url": "https://www.unian.ua"
+    }
+  },
+  {
+    "id": "cdf7bdae9afa95e86a5beb5b3799d5fc",
+    "title": "Рекорд Гіннеса для китайського електромобіля: про що мовчить Huawei",
+    "description": "Електроседан Aion Ray 7 проїхав 552 км із витратою 7,62 кВт·год на 100 км. Розповідаємо, чого не розкрили про рекорд Гіннеса, які в авто характеристики та ціна.",
+    "content": "Дев’ять міст, 552,72 км і лише 42,1 кВт·год енергії. Китайський електроседан Aion Ray 7 проїхав цей маршрут на одному заряді, витратив у середньому 7,62 кВт·год на 100 км і потрапив до Книги рекордів Гіннеса. Щоправда, умови заїзду розкрили не повніс... [2462 chars]",
+    "url": "https://itc.ua/ua/novini/aion-ray-7-rekord-hinnesa/",
+    "image": "https://cdn.itc.ua/uploads/2026/12/e59bbee78987-131-e1798075858678.webp",
+    "publishedAt": "2026-12-24T10:48:36Z",
+    "lang": "uk",
+    "source": {
+      "id": "391d17d071b755a4bda37c1b43f47c2c",
+      "name": "ITC.ua",
+      "url": "https://itc.ua"
     }
   },
   {
@@ -57,96 +147,6 @@
       "id": "6f1ead09126f1f4738a48957e22f789c",
       "name": "РБК-Україна",
       "url": "https://www.rbc.ua"
-    }
-  },
-  {
-    "id": "3dcbeaae68c54ccc0b998567fe05d8d2",
-    "title": "Toyota почала переговори щодо придбання частки в Nissan - ЗМІ",
-    "description": "Toyota та Nissan обговорюють стратегічний альянс на тлі конкуренції з китайськими автовиробниками.",
-    "content": "Toyota та Nissan обговорюють стратегічний альянс на тлі конкуренції з китайськими автовиробниками.\nЯпонські автовиробники Toyota та Nissan обговорюють можливість укладення стратегічного альянсу, який може передбачати співпрацю у сфері силових установ... [1947 chars]",
-    "url": "https://ua.korrespondent.net/business/auto/4939947-Toyota-pochala-perehovory-schodo-prydbannia-chastky-v-Nissan-zmi",
-    "image": "https://kor.ill.in.ua/m/1260x900/4691680.jpg",
-    "publishedAt": "2026-12-23T19:29:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
-      "name": "Korrespondent.net",
-      "url": "https://ua.korrespondent.net"
-    }
-  },
-  {
-    "id": "41d23f9ae618ffb6ca24fc6ac273be28",
-    "title": "Майбутній електричний спорткар Audi помітили на відео під час випробувань",
-    "description": "Замаскований прототип майбутньої серійної моделі, яка дебютує у 20267 році, проходить випробування в німецькому Інгольштадті.",
-    "content": "Замаскований прототип майбутньої серійної моделі, яка дебютує у 20267 році, проходить випробування в німецькому Інгольштадті.\nAudi наближається до запуску серійного виробництва свого нового електричного спорткара, повідомляє Motor1. Замаскований прот... [1326 chars]",
-    "url": "https://ua.korrespondent.net/lifestyle/motors/4939941-maibutnii-elektrychnyi-sportkar-Audi-pomityly-na-video-pid-chas-vyprobuvan",
-    "image": "https://kor.ill.in.ua/m/1260x900/4691670.jpg",
-    "publishedAt": "2026-12-23T19:03:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
-      "name": "Korrespondent.net",
-      "url": "https://ua.korrespondent.net"
-    }
-  },
-  {
-    "id": "272ea78a3eecc862b873e8037b3f8dfc",
-    "title": "Новий завод BMW вже випустив 100 000 кросоверів iX3",
-    "description": "Компанія BMW відзначила важливе досягнення на своєму новозбудованому заводі в угорському місті Дебрецен.",
-    "content": "Компанія BMW відзначила важливе досягнення на своєму новозбудованому заводі в угорському місті Дебрецен.\nПідприємство в Дебрецені досягло цієї значної позначки в рекордно короткі терміни: з конвеєра зійшов 100-тисячний екземпляр моделі iX3. Особливо ... [2533 chars]",
-    "url": "https://motorcar.com.ua/news/bmw-ix3-vyrobnycztvo-zavod-rekord-2026/",
-    "image": "https://motorcar.com.ua/wp-content/uploads/2026/12/bmw-ix3-100-000-units-built-1.jpg",
-    "publishedAt": "2026-12-23T19:00:57Z",
-    "lang": "uk",
-    "source": {
-      "id": "ccf5b23cf2f813320e7baafea8cf4ea7",
-      "name": "Motorcar",
-      "url": "https://motorcar.com.ua"
-    }
-  },
-  {
-    "id": "334d1cfd876731a73c63743a15eb39f6",
-    "title": "Porsche назвала дату презентації електричного 718 Boxster",
-    "description": "Новий родстер отримає 800-вольтову платформу E-Core, акумулятор за сидіннями та окремі компоненти шасі від 911. Porsche також готує систему імітації перемикання передач і звуку бензинового двигуна.",
-    "content": "Новий родстер отримає 800-вольтову платформу E-Core, акумулятор за сидіннями та окремі компоненти шасі від 911. Porsche також готує систему імітації перемикання передач і звуку бензинового двигуна.\nPorsche оголосила дату прем’єри першого повністю еле... [1977 chars]",
-    "url": "https://ua.korrespondent.net/lifestyle/motors/4939924-Porsche-nazvala-datu-prezentatsii-elektrychnoho-718-Boxster",
-    "image": "https://kor.ill.in.ua/m/1260x900/4691647.jpg",
-    "publishedAt": "2026-12-23T18:03:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
-      "name": "Korrespondent.net",
-      "url": "https://ua.korrespondent.net"
-    }
-  },
-  {
-    "id": "8bc0b2f49b4f65b56851cf1fa7b272f3",
-    "title": "революційний електроспорткар помітили на тестах перед прем'єрою 2027 року",
-    "description": "Серійне купе зберегло радикальний дизайн шоу-кара, отримало 800-вольтову платформу з повним приводом quattro та мінімалістичний салон із фізичними перемикачами.",
-    "content": "Замаскований прототип серійної версії шоу-кара Audi Concept C помітили під час випробувань в Інгольштадті. Це дає змогу поглянути на серійну версію автомобіля напередодні її запланованої прем'єри у 2027 році, повідомляє Motor1.\nПопри чорно-білий каму... [3476 chars]",
-    "url": "https://www.unian.ua/economics/auto/audi-concept-c-revolyuciyniy-elektrosportkar-pomitili-na-testah-pered-prem-yeroyu-2027-roku-13600899.html",
-    "image": "https://images.unian.net/photos/2026_12/thumb_files/620_324_1798044858-8545.jpg?1",
-    "publishedAt": "2026-12-23T17:40:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "d4361862486677369ff2ae7719b8d313",
-      "name": "УНІАН",
-      "url": "https://www.unian.ua"
-    }
-  },
-  {
-    "id": "d6b4399bce7e79d007a56bfdc320e1b3",
-    "title": "OpenAI радилась з відьмами, астрологами та екстрасенсами щодо подальшого розвитку - це не жарт",
-    "description": "Як повідомляє Business Insider, великі техкомпанії з розвитку ШІ, зокрема, OpenAI, наймають відьом, екстрасенсів та астрологів для прогнозування власного подальшого розвитку.",
-    "content": "Як повідомляє Business Insider, великі техкомпанії з розвитку ШІ, зокрема, OpenAI, наймають відьом, екстрасенсів та астрологів для прогнозування власного подальшого розвитку.\nЧи дійсно OpenAI наймає відьом, астрологів та екстрасенсів\nЗазначається, що... [2702 chars]",
-    "url": "https://itc.ua/ua/novini/openai-radylas-z-vidmamy-astrologamy-ta-ekstrasensamy-shhodo-podalshogo-rozvytku-tse-ne-zhart/",
-    "image": "https://cdn.itc.ua/uploads/2026/12/india-new-delhi-january-2023-Depositphotos_639979930_L.jpg",
-    "publishedAt": "2026-12-23T17:12:31Z",
-    "lang": "uk",
-    "source": {
-      "id": "391d17d071b755a4bda37c1b43f47c2c",
-      "name": "ITC.ua",
-      "url": "https://itc.ua"
     }
   }
 ]
