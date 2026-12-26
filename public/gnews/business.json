@@ -1,5 +1,65 @@
 [
   {
+    "id": "4d5ab223fccc2d91b3014dfb5c4ff849",
+    "title": "Усуває головний недолік електрокарів: американські інженери представили бездротовий електродвигун",
+    "description": "Інженери представили бездротовий електродвигун, який не потребує вартісних магнітів та щіток аби крутити колеса електрокара.",
+    "content": "Американські інженери створили електродвигун на 200 кВт без рідкісноземельних магнітів і щіток з бездротовою передачею енергії до ротора. Розробка в перспективі може стати революційною для електрокарів.\nЕлектрокари більше не залежатимуть від магнітів... [2774 chars]",
+    "url": "https://itc.ua/ua/novini/usuvaye-golovnyj-nedolik-elektrokariv-amerykanski-inzhenery-predstavyly-bezdrotovyj-elektrodvygun/",
+    "image": "https://cdn.itc.ua/uploads/2026/12/imgonline-com-ua-convertoX6H9ajC0Vn2-scaled.jpg",
+    "publishedAt": "2026-12-25T15:19:28Z",
+    "lang": "uk",
+    "source": {
+      "id": "391d17d071b755a4bda37c1b43f47c2c",
+      "name": "ITC.ua",
+      "url": "https://itc.ua"
+    }
+  },
+  {
+    "id": "ae111d291109bff025fd1bb09e889a42",
+    "title": "Toyota планує виробити 10 мільйонів автомобілів у 2027 році",
+    "description": "Японський автовиробник прогнозує збільшення глобального виробництва приблизно на 3%, зокрема завдяки зростанню випуску гібридів до рекордних 5,3 млн автомобілів.",
+    "content": "Японський автовиробник прогнозує збільшення глобального виробництва приблизно на 3%, зокрема завдяки зростанню випуску гібридів до рекордних 5,3 млн автомобілів.\nToyota Motor планує збільшити глобальне виробництво автомобілів до 10 млн одиниць у 2027... [1680 chars]",
+    "url": "https://ua.korrespondent.net/business/auto/4940434-Toyota-planuie-vyrobyty-10-milioniv-avtomobiliv-u-2027-rotsi",
+    "image": "https://kor.ill.in.ua/m/1260x900/4692130.jpg",
+    "publishedAt": "2026-12-25T14:22:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
+      "name": "Korrespondent.net",
+      "url": "https://ua.korrespondent.net"
+    }
+  },
+  {
+    "id": "f7a96a68a09efc11d1f824f0b326f851",
+    "title": "За 10 років електромобілі стануть значно дешевшими за бензинові",
+    "description": "Через вдосконалення і здешевлення технологій електричних батарей вже за 10 років електромобілі істотно подешевшають - читайте докладно в матеріалі УНІАН",
+    "content": "Уже протягом наступного десятиліття електромобілі можуть стати значно доступнішими за автомобілі з двигунами внутрішнього згоряння. Причому тепер для цього вже не знадобляться державні субсидії чи податкові пільги. Про це пише видання Ceske noviny із... [2036 chars]",
+    "url": "https://www.unian.ua/economics/auto/za-10-rokiv-elektromobili-stanut-znachno-deshevshimi-za-benzinovi-13602711.html",
+    "image": "https://images.unian.net/photos/2026_12/thumb_files/620_324_1798206286-4562.jpg?1",
+    "publishedAt": "2026-12-25T13:58:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "d4361862486677369ff2ae7719b8d313",
+      "name": "УНІАН",
+      "url": "https://www.unian.ua"
+    }
+  },
+  {
+    "id": "3a85fa61ee5f379aaedff3f14038f5ea",
+    "title": "Ціни суттєво переписали: скільки українці можуть отримати грошей за старі золоті сережки та ланцюжки",
+    "description": "Вартість грама золотого брухту (зокрема, зламаних прикрас, старих сережок, ланцюжків, хрестиків тощо) залежить від проби металу . Найдорожча – проба 9",
+    "content": "Вартість грама золотого брухту (зокрема, зламаних прикрас, старих сережок, ланцюжків, хрестиків тощо) залежить від проби металу. Найдорожча – проба 999,9, грам виробу з якої, за даними НБУ станом на 25 грудня, коштував 5 167,8 грн. Найдешевша – проба... [1384 chars]",
+    "url": "https://www.obozrevatel.com/ukr/section-ekonomika-glavnaya/fea/news-tsiny-suttyevo-perepysaly-skilky-ukrayintsi-mozhut-otrymaty-hroshey-za-stari-zoloti-serezhky-ta-lantsyuzhky-25-12-2026.html",
+    "image": "https://i.obozrevatel.com/news/2026/3/13/catkin-jewellery-17236371920.jpg?size=1600x900",
+    "publishedAt": "2026-12-25T11:56:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "ca149ffefb31c86f82d7f299d744af59",
+      "name": "OBOZ.UA",
+      "url": "https://www.obozrevatel.com"
+    }
+  },
+  {
     "id": "1c5b9c249356d1accd4ec7a9893d3d2c",
     "title": "чим ще дивує лімузин",
     "description": "Найдовший автомобіль у світі The American Dream має довжину 30,54 метра, 26 коліс, басейн, джакузі та майданчик для вертольота. Як виглядає рекордний лімузин.",
@@ -87,66 +147,6 @@
       "id": "ccf5b23cf2f813320e7baafea8cf4ea7",
       "name": "Motorcar",
       "url": "https://motorcar.com.ua"
-    }
-  },
-  {
-    "id": "634b80e9a37ac87ddb39094643f5289d",
-    "title": "80% заряду за 5,5 хв і до 810 км: до чого Бетмен у Zeekr 001 2027",
-    "description": "Оновлений Zeekr 001 заряджається з 10 до 80% за 5,5 хвилини та має до 912 к.с. Порівнюємо версії, запас ходу до 810 км і пояснюємо, яка зарядка йому потрібна.",
-    "content": "П’ять із половиною хвилин біля зарядки, і батарея поповнилася з 10 до 80%. Таку швидкість обіцяє оновлений Zeekr 001, який добре знають українські покупці китайських електрокарів. У Китаї на нього вже приймають попередні замовлення, а продажі почнуть... [2303 chars]",
-    "url": "https://itc.ua/ua/novini/zeekr-001-2027-zariadka/",
-    "image": "https://cdn.itc.ua/uploads/2026/12/zeekr_001_2027_presales-1500x844-1.webp",
-    "publishedAt": "2026-12-24T16:02:32Z",
-    "lang": "uk",
-    "source": {
-      "id": "391d17d071b755a4bda37c1b43f47c2c",
-      "name": "ITC.ua",
-      "url": "https://itc.ua"
-    }
-  },
-  {
-    "id": "838f3a60998be2fc7ca31a22d5d7d2d0",
-    "title": "1Password позбавиться Linux після зламу • Межа",
-    "description": "Після зламу у листопаді 1Password вирішила відмовиться від комп'ютерів з Linux. Компанія пояснює це недоліками безпеки, що можуть призвести до виконання непідписаного коду.",
-    "content": "Після нещодавнього зламу 1Password вирішила поступово відмовиться від комп'ютерів під керуванням Linux. Небезпеку пояснюють виявленням слабких місць в захисті кінцевих точок та у засобах безпеки розгортання програмного забезпечення, повідомляє TechRa... [2386 chars]",
-    "url": "https://mezha.ua/news/1password-pozbavlyayetsya-linux-318579/",
-    "image": "https://img.mezha.ua/mezha/images/doc/0/a/339862/0a4f782656dc712906cc7c2d15cfb0e7.jpeg?w=1200&q=85&stamp=1798105821",
-    "publishedAt": "2026-12-24T13:44:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "6b0257d31504a630dde7752eed4e1e39",
-      "name": "Mezha",
-      "url": "https://mezha.ua"
-    }
-  },
-  {
-    "id": "d9c23057d9538fa21726da225d90aae8",
-    "title": "Два популярні у всьому світі японські автовиробники-гіганти можуть об’єднатися, - ЗМІ",
-    "description": "Японська компанія Honda Motor звернулася до Nissan Motor із пропозицією поглибити партнерство, що може передбачати також укладення альянсу - подробиці на УНІАН.",
-    "content": "Японська компанія Honda Motor запропонувала Nissan Motor об'єднати капітал, щоб зміцнити партнерство, повідомляє NHK.\nСеред питань, які обговорюватимуть під час майбутніх переговорів, – розмір частки Honda в Nissan і те, чи володітиме Nissan акціями ... [2882 chars]",
-    "url": "https://www.unian.ua/economics/auto/dva-populyarni-u-vsomu-sviti-yaponski-avtovirobniki-giganti-mozhut-ob-yednatisya-zmi-13601604.html",
-    "image": "https://images.unian.net/photos/2026_12/thumb_files/620_324_1798114076-9016.jpg?1",
-    "publishedAt": "2026-12-24T12:15:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "d4361862486677369ff2ae7719b8d313",
-      "name": "УНІАН",
-      "url": "https://www.unian.ua"
-    }
-  },
-  {
-    "id": "804164750088abb07f0b53c1f0b8fd69",
-    "title": "Названо найнадійніші автомобільні марки останніх років",
-    "description": "Фахівці американської організації Consumer Reports вивчили 320 000 автомобілів і склали рейтинг надійності марок.",
-    "content": "Фахівці американської організації Consumer Reports вивчили 320 000 автомобілів і склали рейтинг надійності марок. В основу лягли відповіді власників машин 2000–2026 модельних років: їх попросили оцінити транспортні засоби за 20 проблемними зонами.\nСп... [1070 chars]",
-    "url": "https://www.avtomir.ua/news/nazvano-najnadijnishi-avtomobilni-marky-ostannih-rokiv/",
-    "image": "https://www.avtomir.ua/wp-content/uploads/2026/12/young-man-sitting-in-car-depositphotos_145698693_l.webp",
-    "publishedAt": "2026-12-24T11:44:59Z",
-    "lang": "uk",
-    "source": {
-      "id": "0d8fa2a9055c6fc2ace2650b663c989a",
-      "name": "автосвіт",
-      "url": "https://www.avtomir.ua"
     }
   }
 ]
