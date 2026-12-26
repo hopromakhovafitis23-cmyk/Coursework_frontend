@@ -1,5 +1,35 @@
 [
   {
+    "id": "438b2ab7bd8f6c00ea8f6e90a9e100ce",
+    "title": "У Києві помітили рідкісний Chevrolet Chevelle 1967 року",
+    "description": "На вулицях Києва сфотографували класичний седан Chevrolet Chevelle 1967 року. Деталі про стан американського ретрокара та його двигун читайте на Авто24.",
+    "content": "Як повідомляє профільна спільнота Old Car Service, темно-синій автомобіль зафіксували на локації неподалік столичного музею ретротехніки Колеса Історії. Попри те, що процес обкатки відремонтованого мотора ще триває, масивний седан уже впевнено виїждж... [1425 chars]",
+    "url": "https://24tv.ua/auto/u_kyievi_zasvityvsia_spravzhnii_rarytet_ridkisnyi_sedan_chevrolet_chevelle_1967_roku_vyikhav_na_dorohy_n79074",
+    "image": "https://24tv.ua/auto/resources/photos/news/202612/79074cfb48555-307c-484e-a40f-cdc217050796.jpg",
+    "publishedAt": "2026-12-25T17:00:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
+    }
+  },
+  {
+    "id": "2fa169387f067ef138005ba12c71d57b",
+    "title": "Honda припиняє 25-річну співпрацю з GM",
+    "description": "Виробництво спільного з GM авто Honda Prologue завершиться до кінця грудня 2026 року, а сама компанія переорієнтовує співпрацю у сфері програмного забезпечення на Nissan.",
+    "content": "Виробництво спільного з GM авто Honda Prologue завершиться до кінця грудня 2026 року, а сама компанія переорієнтовує співпрацю у сфері програмного забезпечення на Nissan.\nКомпанія Honda припинить виробництво електричного кросовера Prologue до кінця г... [2506 chars]",
+    "url": "https://ua.korrespondent.net/business/auto/4940454-Honda-prypyniaie-25-richnu-spivpratsui-z-GM",
+    "image": "https://kor.ill.in.ua/m/1260x900/4692162.jpg",
+    "publishedAt": "2026-12-25T16:55:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
+      "name": "Korrespondent.net",
+      "url": "https://ua.korrespondent.net"
+    }
+  },
+  {
     "id": "4d5ab223fccc2d91b3014dfb5c4ff849",
     "title": "Усуває головний недолік електрокарів: американські інженери представили бездротовий електродвигун",
     "description": "Інженери представили бездротовий електродвигун, який не потребує вартісних магнітів та щіток аби крутити колеса електрокара.",
@@ -117,36 +147,6 @@
       "id": "052123f557cbbddd4dd84cb648e3b977",
       "name": "Українські Національні Новини (УНН)",
       "url": "https://unn.ua"
-    }
-  },
-  {
-    "id": "c60be3b2fc49dcba2de51269590206a9",
-    "title": "Найдешевший електромобіль Америки втратив базову версію",
-    "description": "Японський виробник Nissan прибрав найдешевшу версію Leaf, яка коштувала від 29 990 доларів та пропонувала батарею від 52 кВт-год.",
-    "content": "Японський виробник Nissan прибрав найдешевшу версію Leaf, яка коштувала від 29 990 доларів та пропонувала батарею від 52 кВт-год.\nNissan Leaf 2027 року коштуватиме від 36 765 доларів.\nЕлектрокар має швидшу систему заряджання, проте менший запас ходу.... [3164 chars]",
-    "url": "https://motorcar.com.ua/news/najdeshevshyj-elektromobil-ameryky-nissan-leaf-komplektacziyi-2027/",
-    "image": "https://motorcar.com.ua/wp-content/uploads/2025/08/2026-nissan-leaf-us-spec-2.webp",
-    "publishedAt": "2026-12-24T19:11:36Z",
-    "lang": "uk",
-    "source": {
-      "id": "ccf5b23cf2f813320e7baafea8cf4ea7",
-      "name": "Motorcar",
-      "url": "https://motorcar.com.ua"
-    }
-  },
-  {
-    "id": "dd7f1febb753d6cb8cb7964f6d37143d",
-    "title": "Toyota розробила нові потужні двигуни",
-    "description": "Нові високопродуктивні двигуни Toyota встановлюватимуть на різні моделі. 2,0-літровий чотирициліндровий двигун та 4,0-літровий V8 з’являться на кількох автомобілях.",
-    "content": "Нові високопродуктивні двигуни Toyota встановлюватимуть на різні моделі. 2,0-літровий чотирициліндровий двигун та 4,0-літровий V8 з’являться на кількох автомобілях.\nНе вперше Toyota робить ставку на двигуни внутрішнього згоряння, і для автоентузіасті... [4090 chars]",
-    "url": "https://motorcar.com.ua/news/toyota-rozrobyla-novi-potuzhni-dvyguny-2026/",
-    "image": "https://motorcar.com.ua/wp-content/uploads/2026/12/new-toyota-1.5-liter-engine-1.jpg",
-    "publishedAt": "2026-12-24T17:11:12Z",
-    "lang": "uk",
-    "source": {
-      "id": "ccf5b23cf2f813320e7baafea8cf4ea7",
-      "name": "Motorcar",
-      "url": "https://motorcar.com.ua"
     }
   }
 ]
