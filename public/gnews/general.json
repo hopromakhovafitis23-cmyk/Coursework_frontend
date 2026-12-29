@@ -1,42 +1,42 @@
 [
   {
-    "id": "e611fec0d02d1c614e09cda37480fa65",
-    "title": "Флагманські процесори AMD Zen 6 для сокету AM5 отримають до 24 ядер та 288 МБ кешу 3D V-Cache Gen 3",
-    "description": "Витік 22-ядерного AMD Zen 6 з результатом 21277 балів у Geekbench 6 та концепт 24-ядерного Olympic Ridge розкрили чіплети на 12 ядер та кеш 288 МБ.",
-    "content": "Грудневий витік тесту інженерного зразка мобільного процесора AMD Medusa Point у базі Geekbench 6 наочно підтвердив перехід архітектури Zen 6 на 12-ядерні обчислювальні чіплети. Протестований 22-ядерний і 44-потоковий чіп об'єднує базовий 10-ядерний ... [2351 chars]",
-    "url": "https://uk.gamegpu.com/news/zhelezo/flagmanskie-protsessory-amd-zen-6-dlya-soketa-am5-poluchat-do-24-yader-i-288-mb-kesha-3d-v-cache-gen-3",
-    "image": "https://gamegpu.com/images/1_2026/NEWS/Q1/Feb/flagmanskie-protsessory-amd_68aee_1_gpu.webp",
-    "publishedAt": "2026-12-28T03:27:12Z",
+    "id": "546be9cdff02b3315bbde7cd38bc2c06",
+    "title": "Росія готує масований ракетний удар протягом 48 годин - Генштаб",
+    "description": "Генштаб ЗСУ попередив про загрозу масованого ракетного обстрілу України в найближчі 48 годин. Сили оборони закликали громадян бути обачними, деталі – на Фактах ICTV",
+    "content": "Росія готується до масованого ракетного обстрілу України, який може відбутися протягом найближчих 48 годин. Сили оборони закликають громадян не ігнорувати повітряні тривоги та бути максимально обережними.\nПро це повідомив Генеральний штаб ЗСУ в понед... [1235 chars]",
+    "url": "https://fakty.com.ua/ua/ukraine/20261228-rf-gotuye-masovanyj-raketnyj-udar-po-ukrayini-v-najblyzhchi-48-godyn-genshtab/",
+    "image": "https://fakty.com.ua/wp-content/uploads/2025/07/09/obstrul-09-07-2025-768x432.jpg",
+    "publishedAt": "2026-12-28T13:30:00Z",
     "lang": "uk",
     "source": {
-      "id": "d4a46ced10b24e9b5fea2a92c9602fa2",
-      "name": "GameGPU",
-      "url": "https://uk.gamegpu.com"
+      "id": "10828aeaae724c71000c1326d888e604",
+      "name": "Факти ICTV",
+      "url": "https://fakty.com.ua"
     }
   },
   {
-    "id": "7a8e234e5cdf697032efb8125740e91f",
-    "title": "Свіжий патч Mesa 27.0 розкрив двократне зростання скалярних регістрів у відеокартах AMD Radeon RX 10000",
-    "description": "Інженери AMD запровадили підтримку архітектури RDNA 5 GFX13 - компілятор шейдерів ACO драйвера Mesa 27.0 зі зростанням регістрів в 2 рази і LDS до 96 КБ.",
-    "content": "Графічна архітектура наступного покоління AMD RDNA 5 для майбутньої серії настільних відеокарт Radeon RX 10000 подолала найважливіший етап програмної готовності 26 та 27 грудня 2026 року. Провідний інженер компанії AMD Mengyang Liu офіційно включив п... [2549 chars]",
-    "url": "https://uk.gamegpu.com/news/zhelezo/svezhij-patch-mesa-27-0-raskryl-dvukratnyj-rost-skalyarnykh-registrov-v-videokartakh-amd-radeon-rx-10000",
-    "image": "https://gamegpu.com/images/1_2026/NEWS/Q1/Feb/svezhij-patch-mesa-27-0-rask_2487c_1_gpu.webp",
-    "publishedAt": "2026-12-28T03:06:12Z",
+    "id": "2351ad5daac8c72d6d43d67311b94b96",
+    "title": "Російський дрон влучив у будинок редакторки \"Точки Сходу\" Валентини Дончевської в Києві. Її чоловік загинув",
+    "description": "У момент вибуху журналістка була біля вікна, але залишилася неушкодженою.",
+    "content": "У момент вибуху журналістка була біля вікна, але залишилася неушкодженою.\n27 грудня внаслідок удару російського безпілотника по будинку в Дніпровському районі Києва загинув чоловік редакторки сайту «Точка Сходу» Валентини Дончевської (Чурікової) Віта... [1868 chars]",
+    "url": "https://detector.media/infospace/article/255008/2026-12-28-rosiyskyy-dron-vluchyv-u-budynok-redaktorky-tochky-skhodu-valentyny-donchevskoi-v-kyievi-ii-cholovik-zagynuv/",
+    "image": "https://detector.media/doc/images/news/archive/2021/255008/ArticleImage_255008.jpg?t=1798466092",
+    "publishedAt": "2026-12-28T13:17:00Z",
     "lang": "uk",
     "source": {
-      "id": "d4a46ced10b24e9b5fea2a92c9602fa2",
-      "name": "GameGPU",
-      "url": "https://uk.gamegpu.com"
+      "id": "c5aed81ccfa2363a13757e53d9211b2a",
+      "name": "detector.media",
+      "url": "https://detector.media"
     }
   },
   {
-    "id": "e4b45035bc790d27365f84d6ee59d884",
-    "title": "Трамп залякує Конгрес \"неминучим\" вторгненням Китаю на Тайвань",
-    "description": "Адміністрація президента США боїться зруйнувати відносини з Китаєм, що нині є найкращими за всю історію .",
-    "content": "Адміністрація президента США боїться зруйнувати відносини з Китаєм, що нині \"є найкращими за всю історію\".\nАдміністрація президента США Дональда Трампа попередила Конгрес, що обмеження експорту американських мікросхем до Китаю може спровокувати війсь... [1489 chars]",
-    "url": "https://ua.korrespondent.net/world/4940830-tramp-zaliakuie-konhres-nemynuchym-vtorhnenniam-kytaui-na-taivan-zmi",
-    "image": "https://kor.ill.in.ua/m/1260x900/4692508.jpg",
-    "publishedAt": "2026-12-28T02:58:00Z",
+    "id": "0e75ee91ea928290c824c498252072ba",
+    "title": "Гаррі Поттер обійшов Дім дракона і майже наздогнав Гру престолів",
+    "description": "За першу добу після прем’єри серіал Гаррі Поттер подивилися 2,7 мільйона людей у Великій Британії.",
+    "content": "Про це повідомляє BBC.\nНайбільшу кількість переглядів 25 грудня отримало різдвяне звернення короля Чарльза, яке побачило понад 5 мільйонів глядачів. Його транслювали на кількох каналах та платформах.\nСвітовий реліз перших двох епізодів проєкту HBO Ma... [1504 chars]",
+    "url": "https://ua.korrespondent.net/showbiz/cinema/4940959-harri-potter-obiishov-dim-drakona-i-maizhe-nazdohnav-hru-prestoliv",
+    "image": "https://kor.ill.in.ua/m/1260x900/4692633.jpg",
+    "publishedAt": "2026-12-28T13:05:00Z",
     "lang": "uk",
     "source": {
       "id": "5f3893b2bdd83721567eef82ac0a6d2e",
@@ -45,28 +45,58 @@
     }
   },
   {
-    "id": "bb1fc41ea677c25ef45b7b0cb0e65b32",
-    "title": "Загибла жінка, люди під завалами зруйнованого будинку / NV",
-    "description": "Унаслідок нічної атаки на Дніпровський район Запоріжжя загинула жінка, приватний будинок зруйновано, тривають пошуково-рятувальні роботи",
-    "content": "У ніч проти 28 грудня російські війська завдали удару по Запоріжжю. Внаслідок атаки загинула жінка, ще двоє людей можуть перебувати під завалами зруйнованого будинку.\nПро це повідомив начальник Запорізької обласної військової адміністрації Михайло Се... [460 chars]",
-    "url": "https://nv.ua/ukr/ukraine/events/ataka-na-zaporizhzhya-zagibla-zhinka-lyudi-pid-zavalami-zruynovanogo-budinku-50671274.html",
-    "image": "https://static.nv.ua/shared/system/Article/posters/003/428/031/original/e5845f7e7222ad1e46e234faf811346e.png?q=85&stamp=20261228034313&f=webp",
-    "publishedAt": "2026-12-28T01:47:00Z",
+    "id": "0b7edcae30e7ef840a2566093da87999",
+    "title": "Залишаєш зарядний пристрій у розетці? Чому це небезпечно - Жіночий Журнал Liza",
+    "description": "Чи можна лишати зарядний пристрій у розетці, якщо не заряджаєш телефон? Ми розібрались у новій статті раз і назавжди.",
+    "content": "Це стається з усіма. Кудись бігла, забрала телефон й забула зарядний пристрій у розетці? Ми розібрались у новій статті, чому не варто цього робити.\nБагато хто тримає зарядний пристрій постійно ввімкненим в розетку: коло ліжка, за диваном або поруч із... [2552 chars]",
+    "url": "https://liza.ua/lifestyle/house/chy-mozhna-lyshaty-zaryadnyj-prystrij-u-rozettsi-koly-telefon-ne-zaryadzhayetsya/",
+    "image": "https://liza.ua/wp-content/uploads/2026/12/mike-winkler-WM5dFDWVrm8-unsplash.jpg",
+    "publishedAt": "2026-12-28T12:49:45Z",
     "lang": "uk",
     "source": {
-      "id": "f194bf27373973fc9320a73bf1f13909",
-      "name": "NV",
-      "url": "https://nv.ua"
+      "id": "b6317119d1e105e432b31d95b3609e04",
+      "name": "Женский журнал Лиза",
+      "url": "https://liza.ua"
     }
   },
   {
-    "id": "91f1ec81e4e98c6f75b007f53566030f",
-    "title": "Новорічне перемир’я в Україні",
-    "description": "У Кремлі заявили про підготовку до новорічного перемир’я та оцінили результати припинення вогню на католицьке Різдво. Що сказав Пєсков. ᐅ TSN.ua (новини 1+1)",
-    "content": "Росія готується до новорічного перемир’я у війні проти України.\nПро це заявив речник Кремля Дмитро Пєсков у коментарі російському пропагандистському агентству ТАСС.\nПредставник Кремля також прокоментував результати припинення вогню з нагоди католицьк... [1262 chars]",
-    "url": "https://tsn.ua/politika/u-kremli-zrobyly-zaiavu-pro-novorichne-peremyria-shcho-skazav-pyeskov-3254151.html",
-    "image": "https://img.tsn.ua/cached/934/tsn-0b4bc102/thumbs/1200x630/91/08/4f567edfeb4025dedbe0f30479400891.jpg",
-    "publishedAt": "2026-12-28T01:45:45Z",
+    "id": "be0870b8dcb2f98e39f0ae97603e58b9",
+    "title": "У гаражі знайшли рідкісний Lamborghini Diablo GT за $2 млн",
+    "description": "В Італії розшукали унікальний Lamborghini Diablo GT, що простояв у гаражі понад 20 років. Історію неймовірної автознахідки за $2 млн читайте на Авто24.",
+    "content": "Як повідомляє видання Motor1 із посиланням на блогера Леопольда Шварцфуртнера, незвичайний скарб переховувався в крихітному гірському селі Мадонна-дель-Сассо поблизу озера Орта на півночі Італії. Шукач рідкісних авто натрапив на машину наприкінці 202... [2044 chars]",
+    "url": "https://24tv.ua/auto/znakhidka_na_2_miliony_u_zanedbanomu_harazhi_vidshukaly_nedotorkanyi_lamborghini_diablo_gt_n79111",
+    "image": "https://24tv.ua/auto/resources/photos/news/202612/79111707b9ff0-4ecd-49ea-a818-6538e9579009.jpg",
+    "publishedAt": "2026-12-28T12:45:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
+    }
+  },
+  {
+    "id": "be4c5c5ee97f5dfbd7c8d2bce00e7bf3",
+    "title": "Дан Балан стане спеціальним гостем новорічного випуску \"Голосу країни 14\"",
+    "description": "Спецвипуск вийде на «1+1 Україна» в новорічну ніч опівночі.",
+    "content": "Спецвипуск вийде на «1+1 Україна» в новорічну ніч опівночі.\nМолдовський співак Дан Балан стане спеціальним гостем новорічного випуску 14 сезону «Голосу країни», під час якого оголосять імʼя переможця вокального проєкту. Про це повідомила пресслужба «... [1278 chars]",
+    "url": "https://detector.media/infospace/article/255013/2026-12-28-dan-balan-stane-spetsialnym-gostem-novorichnogo-vypusku-golosu-krainy-14/",
+    "image": "https://detector.media/doc/images/news/archive/2021/255013/ArticleImage_255013.jpg?t=1798464879",
+    "publishedAt": "2026-12-28T12:41:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "c5aed81ccfa2363a13757e53d9211b2a",
+      "name": "detector.media",
+      "url": "https://detector.media"
+    }
+  },
+  {
+    "id": "c3635eb1266f8f7a114c2ccad2dc87ab",
+    "title": "Астаф’єва, Решетнік та інші зірки відреагували на смерть чоловіка в Києві — Гламур",
+    "description": "Музикант Фагот повідомив про смерть друга Володимира Єрещенка, якого побили на переході в Києві - Даша Астаф’єва, Ектор Хіменес-Браво та інші зірки відреагували на трагедію ᐅTSN.ua(новини 1+1)",
+    "content": "Смерть Володимира Єрещенка, якого жорстоко побили на пішохідному переході в Києві, сколихнула український шоубізнес. Фагот, Даша Астаф’єва та інші знаменитості вимагають справедливого покарання для нападника.\n44-річний Володимир Єрещенко помер у ліка... [2699 chars]",
+    "url": "https://tsn.ua/glamur/fahot-vtratyv-druha-pislia-zorstokoho-pobyttia-v-kyyevi-astafyeva-reshetnik-ta-inshi-zirky-vidreahuvaly-3254519.html",
+    "image": "https://img.tsn.ua/cached/014/tsn-2814a636/thumbs/1200x630/ae/ba/10000a7e29d7261057d7c926327cbaae.jpg",
+    "publishedAt": "2026-12-28T12:33:42Z",
     "lang": "uk",
     "source": {
       "id": "ae8b9c98d707754fca5e1ea622855c50",
@@ -75,28 +105,28 @@
     }
   },
   {
-    "id": "9ba54502566077eda2fecc73647d2586",
-    "title": "GeForce RTX 5080 BTF отримала приховане харчування у незвичайному складанні ПК",
-    "description": "Ентузіаст зібрав чорно-білий ПК з відеокартою ASUS TUF Gaming RTX 5080 BTF та Ryzen 7 9850X3D у корпусі Lian Li Lancool 217 INF без видимих ​​кабелів.",
-    "content": "Ентузіаст під псевдонімом KneelbfZod представив у співтоваристві r/RTX5080 оновлену чорно-білу збірку ПК без видимих ​​кабелів на базі відеокарти ASUS TUF Gaming RTX 5080 BTF та процесора AMD Ryzen 7 9850X3D. Автор переніс усі комплектуючі до нового ... [2801 chars]",
-    "url": "https://uk.gamegpu.com/news/zhelezo/geforce-rtx-5080-btf-poluchila-skrytoe-pitanie-v-neobychnoj-sborke-pk",
-    "image": "https://gamegpu.com/images/1_2026/NEWS/Q4/Dec/27/ek_254_gpu.webp",
-    "publishedAt": "2026-12-28T01:09:39Z",
+    "id": "2f453c1bd8a90a1f6b1560fe0afa0163",
+    "title": "Дан Балан повертається на Голос країни",
+    "description": "Молдовський співак Дан Балан повертається на Голос країни. Він підготував сюрприз для українців. Що відомо про участь Дана Балана в Голосі країни-14 - дивіться на Show24",
+    "content": "Через безпекову ситуацію цього сезону від традиційного прямого ефіру відмовилися. Натомість переможця \"Голосу країни-14\" обиратимуть українці з усього світу за допомогою голосування в застосунку Дія. Наприкінці фіналу стало відомо, що на шоу результа... [960 chars]",
+    "url": "https://24tv.ua/show24/dan-balan-povertayetsya-golos-krayini-shho-pro-tse-vidomo-detali_n3234427",
+    "image": "https://24tv.ua/resources/photos/news/202612/3234427.jpg?v=1798460435000&w=1200&h=675&fit=cover",
+    "publishedAt": "2026-12-28T12:23:00Z",
     "lang": "uk",
     "source": {
-      "id": "d4a46ced10b24e9b5fea2a92c9602fa2",
-      "name": "GameGPU",
-      "url": "https://uk.gamegpu.com"
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
     }
   },
   {
-    "id": "10d02ef36ca172fbf5fbd85a703847bd",
-    "title": "Стало відомо, хто перемагає на виборах президента в Сербії",
-    "description": "У Сербії підраховують голоси, стало відомо, хто перемагає на виборах президента.",
-    "content": "За даними підрахунку голосів Державної виборчої комісії, на президентських виборах у Сербії кандидат від руху \"Студентський список\" Радомир Саїчич.\nДжерело: Reuters із посиланням на ДВК Сербії\nДеталі: Reuters зазначає, що Саїчіч перемагає на президен... [1692 chars]",
-    "url": "https://www.pravda.com.ua/news/2026/12/28/8069667/",
-    "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/f/f/985571/ff876c34fad251ba9a5247aa7b7dd7b7.jpeg?w=1200&q=85&stamp=1798418458",
-    "publishedAt": "2026-12-28T00:44:00Z",
+    "id": "97c841902fb05525bcd407aa37c3824c",
+    "title": "Зеленський: За даними розвідки, Росія готує удар 70 ракетами, потрібна ППО",
+    "description": "Президент Володимир Зеленський доручив своїй команді зв'язатися з представниками американської сторони та європейських партнерів щодо надання Україні додаткових засобів ППО з огляду на новий удар, який планує держава-агресор.",
+    "content": "Президент Володимир Зеленський доручив своїй команді зв'язатися з представниками американської сторони та європейських партнерів щодо надання Україні додаткових засобів ППО з огляду на новий удар, який планує держава-агресор.\nДжерело: глава держави в... [1883 chars]",
+    "url": "https://www.pravda.com.ua/news/2026/12/28/8069734/",
+    "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/a/c/985796/acdd18585538eb891536e7be674a9cb9.jpeg?w=1200&q=85&stamp=1798459917",
+    "publishedAt": "2026-12-28T12:12:00Z",
     "lang": "uk",
     "source": {
       "id": "f22da91c498603eb4d447ae38063cc99",
@@ -105,48 +135,18 @@
     }
   },
   {
-    "id": "470ad69dca1d36f52a1a24a5e8253938",
-    "title": "Мод Undead Damnation додав зомбі-апокаліпсис до ПК-версії Red Dead Redemption 2",
-    "description": "Мод Undead Damnation додав зомбі-апокаліпсис, оборону міст та чотирьох коней Апокаліпсису до ПК-версії Red Dead Redemption 2.",
-    "content": "Команда ентузіастів випустила безкоштовну модифікацію Undead Damnation для ПК-версії Red Dead Redemption 2. Проект з'явився на платформі Nexus Mods 23 грудня 2026, а вже наступного дня розробники опублікували перше оновлення. Авторами релізу виступил... [2799 chars]",
-    "url": "https://uk.gamegpu.com/news/igry/mod-undead-damnation-dobavil-zombi-apokalipsis-v-pk-versiyu-red-dead-redemption-2",
-    "image": "https://gamegpu.com/images/1_2026/NEWS/Q4/Dec/27/ek_302_gpu.webp",
-    "publishedAt": "2026-12-28T00:25:18Z",
+    "id": "e8d8aa081b67fb36e9a9d59262f0eb8b",
+    "title": "Ціна PS6 може приємно здивувати: прогноз аналітика",
+    "description": "Ціна PS6 на старті може виявитися нижчою за очікування. Аналітик Omdia пояснив, навіщо Sony доплачувати за консоль і до чого тут Nintendo Switch 2.",
+    "content": "Ціна PS6 на старті може бути не такою високою, як побоюються гравці. Старший аналітик Omdia Джеймс Маквіртер вважає, що Sony візьме частину вартості консолі на себе, аби якнайшвидше перевести на неї найактивніших гравців. Про це він розповів у новому... [1768 chars]",
+    "url": "https://itc.ua/ua/novini/ps6-tsina-sony-subsydiya-analityk/",
+    "image": "https://cdn.itc.ua/uploads/2026/12/ps5-pro-dualsense.jpg",
+    "publishedAt": "2026-12-28T12:03:49Z",
     "lang": "uk",
     "source": {
-      "id": "d4a46ced10b24e9b5fea2a92c9602fa2",
-      "name": "GameGPU",
-      "url": "https://uk.gamegpu.com"
-    }
-  },
-  {
-    "id": "347e8b1ac7bb5ad89cdef731a3393fdd",
-    "title": "Білий ПК з GeForce RTX 5080 та 64 ГБ ОЗУ DDR5 зібрав понад 580 лайків та суперечки про надлишок дисплеїв",
-    "description": "Ентузіаст зібрав білий ПК з Ryzen 9 9950X, GeForce RTX 5080 та екранами HYTE Y70 Touch Infinite, викликавши суперечки про яскраве підсвічування RGB.",
-    "content": "Користувач з ніком Jahkarim завершив флагманське біле складання ПК на базі процесора AMD Ryzen 9 9950X та відеокарти Gigabyte AORUS GeForce RTX 5080. Автор витратив багато годин на самостійний монтаж компонентів і довго чекав на доставку комплекту оп... [1653 chars]",
-    "url": "https://uk.gamegpu.com/news/zhelezo/belyj-pk-s-geforce-rtx-5080-i-64-gb-ozu-ddr5-sobral-bolee-580-lajkov-i-spory-o-pereizbytke-displeev",
-    "image": "https://gamegpu.com/images/1_2026/NEWS/Q4/Dec/27/screen_512_gpu.webp",
-    "publishedAt": "2026-12-28T00:09:39Z",
-    "lang": "uk",
-    "source": {
-      "id": "d4a46ced10b24e9b5fea2a92c9602fa2",
-      "name": "GameGPU",
-      "url": "https://uk.gamegpu.com"
-    }
-  },
-  {
-    "id": "4f67c8f972696453358b8e0de2f5f301",
-    "title": "Розплавлена ​​PlayStation 5 Slim запустилася після пожежі та врятувала 435 годин збережень",
-    "description": "PlayStation 5 Slim увімкнулась після вибуху газового обігрівача та пожежі, зберігши 435 годин локального прогресу в GTA VI та Red Dead Redemption 2.",
-    "content": "Ігрова консоль PlayStation 5 Slim витримала сильну домашню пожежу і успішно запустилася попри розплавлений корпус. Інцидент стався 26 грудня після вибуху газового обігрівача у їдальні житлового будинку. Вогонь швидко знищив їдальню, більшу частину ві... [2001 chars]",
-    "url": "https://uk.gamegpu.com/news/zhelezo/rasplavlennaya-playstation-5-slim-zapustilas-posle-pozhara-i-spasla-435-chasov-sokhranenij",
-    "image": "https://gamegpu.com/images/1_2026/NEWS/Q4/Dec/27/ek_296_gpu.webp",
-    "publishedAt": "2026-12-27T23:54:10Z",
-    "lang": "uk",
-    "source": {
-      "id": "d4a46ced10b24e9b5fea2a92c9602fa2",
-      "name": "GameGPU",
-      "url": "https://uk.gamegpu.com"
+      "id": "391d17d071b755a4bda37c1b43f47c2c",
+      "name": "ITC.ua",
+      "url": "https://itc.ua"
     }
   }
 ]
