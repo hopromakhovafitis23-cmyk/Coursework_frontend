@@ -1,5 +1,65 @@
 [
   {
+    "id": "d15ac0f803c3730273b37afe0202d03f",
+    "title": "За рахунок чого модульна система мінування Skorpion 2 здатна витіснити із інженерних місій людину та чим взагалі обумовлені контракти Латвії, Данії, а тепер і ФРН",
+    "description": "Бундесвер оснаститься модульними системами дистанційного мінування Skorpion 2, які серед іншого можна встановлювати й на наземні роботизовані комплекси",
+    "content": "Збройні сили Німеччини замовили сучасні системи дистанційного мінування Skorpion 2 у місцевої компанії Dynamit Nobel Defence, яка є дочірньою ізраїльської Rafael Advanced Defense Systems. Як відомо, Skorpion 2 є модульною, тож може використовуватися ... [2857 chars]",
+    "url": "https://defence-ua.com/news/za_rahunok_chogo_modulna_sistema_minuvannja_skorpion_2_zdatna_vitisniti_iz_inzhenernih_misij_ljudinu_ta_chim_vzagali_obumovleni_kontrakti_latviji_daniji_a_teper_i_frn-25189.html",
+    "image": "https://defence-ua.com/media/illustration/articles/24b6b33d2e61c0df.jpg",
+    "publishedAt": "2026-12-29T17:00:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "f488af954cb509cbacccbd34e7f47985",
+      "name": "Defense Express",
+      "url": "https://defence-ua.com"
+    }
+  },
+  {
+    "id": "d4c124ef32d5037ebffe57cf8a02bc6d",
+    "title": "електромобілі: Норвегія встановила рекорд продажів машин • Межа",
+    "description": "У Норвегії встановили новий річний рекорд реєстрацій нових автомобілів, причому 98% із них становлять електромобілі. Продажі різко зросли наприкінці року на тлі майбутнього скорочення податкових пільг для електрокарів, які з 2028 року планують повністю скасувати.",
+    "content": "У Норвегії кількість зареєстрованих нових легкових автомобілів за 2026 рік перевищила попередній рекорд, встановлений торік. При цьому майже всі нові машини в країні – електромобілі. Станом на кінець листопада їхня частка сягнула 98%, повідомляє ESG ... [1474 chars]",
+    "url": "https://mezha.ua/news/ev-zahopili-avtorinok-norvegiji-318689/",
+    "image": "https://img.mezha.ua/mezha/images/doc/a/a/340139/aabf253b5ee4da0a22814925c966128a.jpeg?w=1200&q=85&stamp=1798542497",
+    "publishedAt": "2026-12-29T13:18:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "6b0257d31504a630dde7752eed4e1e39",
+      "name": "Mezha",
+      "url": "https://mezha.ua"
+    }
+  },
+  {
+    "id": "19ffc946c1585413bd2182eca883f9e2",
+    "title": "Останній шанс зіграти: які ігри покинуть PS Plus у січні",
+    "description": "PS Plus втратить шість ігор 19 січня 2027 року, серед них Resident Evil Village. Скільки годин триває кожна і яку варто почати вже сьогодні.",
+    "content": "З каталогу PS Plus 19 січня зникнуть шість ігор, серед них Resident Evil Village і Like a Dragon: Infinite Wealth. До цього дня лишається три тижні. Ми зібрали, скільки триває кожна гра, щоб ви встигли пройти головне.\nЯкі ігри зникнуть і скільки часу... [1480 chars]",
+    "url": "https://itc.ua/ua/novini/ps-plus-6-igor-shcho-vstyhnuty-projty-do-19-sichnya/",
+    "image": "https://cdn.itc.ua/uploads/2026/12/playstation-plus.jpg",
+    "publishedAt": "2026-12-29T12:10:36Z",
+    "lang": "uk",
+    "source": {
+      "id": "391d17d071b755a4bda37c1b43f47c2c",
+      "name": "ITC.ua",
+      "url": "https://itc.ua"
+    }
+  },
+  {
+    "id": "9e51981655a5565cb7c221fd1d66cda7",
+    "title": "Volkswagen тестує бюджетний електрокар ID. Up",
+    "description": "Volkswagen вивів на тести новий компактний електромобіль ID. Up за 20 000 євро з технологіями Rivian. Усі деталі про бюджетну новинку читайте на Авто24.",
+    "content": "Як повідомляє профільне видання Electrek, перші шпигунські світлини серійного прототипу з'явилися в соцмережах після тестів на дорогах Німеччини. Серійний хетчбек майже повністю повторює стилістику раніше показаного концепту ID. EVERY1, демонструючи ... [2235 chars]",
+    "url": "https://24tv.ua/auto/narodnyi_elektrokar_za_20_tysiach_yevro_novyi_volkswagen_id_up_vpershe_pomityly_na_dorohakh_n79144",
+    "image": "https://24tv.ua/auto/resources/photos/news/202612/79144708a82a5-fcda-45d4-982b-5e0ac46a3cb6.jpg",
+    "publishedAt": "2026-12-29T11:45:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
+    }
+  },
+  {
     "id": "bc0f68d25107a8d0fd35a1f9b211c97b",
     "title": "Nissan відкликає понад 196 тисяч автомобілів у США",
     "description": "Через програмну помилку зображення з камери заднього виду може зникати або відображатися з викривленнями.",
@@ -87,66 +147,6 @@
       "id": "5f3893b2bdd83721567eef82ac0a6d2e",
       "name": "Korrespondent.net",
       "url": "https://ua.korrespondent.net"
-    }
-  },
-  {
-    "id": "86b12c2bd92fe91169c7b5778e77bfea",
-    "title": "Які смартфони втратять підтримку в 2027 році",
-    "description": "Використання смартфона без оновлень безпеки не робить його одразу ж непридатним, але суттєво підвищує ризики витоку особистих даних, кажуть фахівці.",
-    "content": "У 2027 році п’ять популярних смартфонів від різних брендів втратять офіційну програмну підтримку. Експерти видання BGR проаналізували графіки виробників і назвали конкретні моделі, яким незабаром перестануть надходити оновлення ОС або патчі безпеки.\n... [3827 chars]",
-    "url": "https://www.unian.ua/techno/software/yaki-smartfoni-vtratyat-pidtrimku-v-2027-roci-samsung-google-motorola-13605354.html",
-    "image": "https://images.unian.net/photos/2026_12/thumb_files/1000_545_1798471144-9182.jpg?1",
-    "publishedAt": "2026-12-28T20:35:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "d4361862486677369ff2ae7719b8d313",
-      "name": "УНІАН",
-      "url": "https://www.unian.ua"
-    }
-  },
-  {
-    "id": "cff5edd022e9539c733c2a395ebdd908",
-    "title": "Найдорожчий позашляховик світу розкрив секрети",
-    "description": "Позашляховик Karlmann King може здивувати не лише дизайном, але й цінником у 3,8 мільйона доларів. Що ж входить до ціни?",
-    "content": "Позашляховик Karlmann King може здивувати не лише дизайном, але й цінником у 3,8 мільйона доларів. Що ж входить до ціни?\nДизайн виконаний в стилі винищувача.\nПід капотом двигун V10.\nЦіна сягає 3,8 мільйона доларів.\nБільшість розкішних позашляховиків ... [6083 chars]",
-    "url": "https://motorcar.com.ua/news/karlmann-king-najdorozhchyj-pozashlyahovyk-sekrety-2026/",
-    "image": "https://motorcar.com.ua/wp-content/uploads/2026/12/karlmann-king.jpg",
-    "publishedAt": "2026-12-28T19:27:58Z",
-    "lang": "uk",
-    "source": {
-      "id": "ccf5b23cf2f813320e7baafea8cf4ea7",
-      "name": "Motorcar",
-      "url": "https://motorcar.com.ua"
-    }
-  },
-  {
-    "id": "ac4c558e3c71627474caa6e8b0b7888f",
-    "title": "Кондитери скаржаться на ШІ через нереалістичні дизайни тортів",
-    "description": "Клієнти замовляють торти за зображеннями штучного інтелекту, але кондитери не завжди можуть їх повторити. ШІ не враховує фізику, вагу конструкцій і властивості глазурі.",
-    "content": "Досконалі глазуровані поверхні, багатоярусні конструкції, незвичайні прикраси та елементи, які ніби зависають у повітрі. Такі торти давно стали популярними завдяки Instagram, але тепер кондитери стикаються з новою проблемою – клієнти приносять їм зоб... [2837 chars]",
-    "url": "https://24tv.ua/tech/konditeri-skarzhatsya-shi-cherez-nerealistichni-dizayni-tortiv_n3234671",
-    "image": "https://24tv.ua/resources/photos/news/202612/3234671.jpg?v=1798474149000&w=1200&h=675&fit=cover",
-    "publishedAt": "2026-12-28T18:30:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "e737a8e76b161ef4526698e2ec5f60c9",
-      "name": "24 Канал",
-      "url": "https://24tv.ua"
-    }
-  },
-  {
-    "id": "b65ed492bfaff8ca95c6ce286ae2f986",
-    "title": "Кентуккі скорочує виробництво бурбону, а запаси б'ють рекорди: що відбувається на світовому ринку віскі",
-    "description": "Ціни на американський віскі знижуються після кількох років ажіотажного попиту, а деякі пляшки бурбону, які раніше було складно знайти без переплати, поступово повертаються до доступнішого цінового діапазону. Про зміну ситуації на ринку пише Bloomberg.",
-    "content": "Ціни на американський віскі знижуються після кількох років ажіотажного попиту, а деякі пляшки бурбону, які раніше було складно знайти без переплати, поступово повертаються до доступнішого цінового діапазону. Про зміну ситуації на ринку пише Bloomberg... [4211 chars]",
-    "url": "https://minfin.com.ua/ua/2026/12/28/188988372/",
-    "image": "https://minfin.com.ua/img/2026/188988372/7400a1bccf723b3b24a6cfa9f85d6741.jpeg",
-    "publishedAt": "2026-12-28T17:40:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "6028444ee1303e4577f50406a4c7988e",
-      "name": "Мінфін",
-      "url": "https://minfin.com.ua"
     }
   }
 ]
