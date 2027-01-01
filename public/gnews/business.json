@@ -1,5 +1,35 @@
 [
   {
+    "id": "15649cc17c9dabef38d36f4d2dce3e03",
+    "title": "Чотири старі MacBook перетворились на сервер для запуску ШІ",
+    "description": "Розробник зібрав компактний сервер з чотирьох старих Macbook на якому без проблем запускає Claude.",
+    "content": "Розробник Бас Нейголт перетворив чотири старі MacBook на домашню серверну стійку для ШІ-агентів. Його основний ноутбук перестав справлятися, коли одночасно працювали від 15 до 40 сесій програмування.\nЧому одного MacBook забракло\nСамі агенти майже не ... [2460 chars]",
+    "url": "https://itc.ua/ua/novini/chotyry-stari-macbook-peretvorylys-na-server-dlya-zapusku-shi/",
+    "image": "https://cdn.itc.ua/uploads/2026/12/developer-turns-old-macbooks-into-test-servers-for-up-to-40-ai-agents.jpg",
+    "publishedAt": "2026-12-31T15:30:28Z",
+    "lang": "uk",
+    "source": {
+      "id": "391d17d071b755a4bda37c1b43f47c2c",
+      "name": "ITC.ua",
+      "url": "https://itc.ua"
+    }
+  },
+  {
+    "id": "d3e061d17e816b2da8d1c5799de5acd9",
+    "title": "UPG нарахує кешбек за пальне для генераторів",
+    "description": "Мережа АЗК UPG запустила акцію до 15 січня 2027 року - за кожен куплений літр бензину А-95 або дизельного пального EURO DIESEL клієнти отримуватимуть 4 гривні кешбеку - 24 Канал",
+    "content": "З 31 грудня 2026 року до 15 січня 2027 року клієнти, які заправляють каністри бензином А-95 або дизельним пальним EURO DIESEL, отримають кешбек у розмірі 4 гривень за кожен літр.\nЯк отримати кешбек?\nПід час відключень світла генератори дають змогу пі... [602 chars]",
+    "url": "https://24tv.ua/upg-narahuye-keshbek-za-palne-dlya-generatoriv-yak-yogo-otrimati_n3236426",
+    "image": "https://24tv.ua/resources/photos/news/202612/3236426.jpg?v=1798704485000&w=1200&h=675&fit=cover",
+    "publishedAt": "2026-12-31T13:00:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
+    }
+  },
+  {
     "id": "30885e4dc8181f7a37a5051a6ca868bf",
     "title": "Які автівки стали найпопулярнішими у 2026 році: топ-10 моделей авто",
     "description": "УНН Економіка ✎ У світі зареєстрували 78,3 млн нових автомобілів - на 4% менше, ніж роком раніше. У топ-10 зросли продажі Tesla Model Y і Kia\nSportage.",
@@ -27,6 +57,21 @@
       "id": "e737a8e76b161ef4526698e2ec5f60c9",
       "name": "24 Канал",
       "url": "https://24tv.ua"
+    }
+  },
+  {
+    "id": "45271c351e238f301fcf6d84e2f4713a",
+    "title": "Росію та Китай запідозрили в крадіжці коду ШІ Google - ЗМІ",
+    "description": "Зловмисник скористався вразливістю облікових даних співробітника, але його доступ заблокували, заявили в Google.",
+    "content": "Зловмисник скористався вразливістю облікових даних співробітника, але його доступ заблокували, заявили в Google.\nРозслідування кібератаки на Google, під час якої 24–25 грудня хакер проник у тестове хмарне середовище та викрав код моделей Gemini 4 Hyd... [1618 chars]",
+    "url": "https://ua.korrespondent.net/world/4941746-rosiui-ta-kytai-zapidozryly-v-kradizhtsi-kodu-shi-Google-zmi",
+    "image": "https://kor.ill.in.ua/m/1260x900/4693357.jpg",
+    "publishedAt": "2026-12-31T03:33:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
+      "name": "Korrespondent.net",
+      "url": "https://ua.korrespondent.net"
     }
   },
   {
@@ -102,51 +147,6 @@
       "id": "e737a8e76b161ef4526698e2ec5f60c9",
       "name": "24 Канал",
       "url": "https://24tv.ua"
-    }
-  },
-  {
-    "id": "fdde1b458eb4a418e09378c18a7ba157",
-    "title": "\"Доїмо як корів\": керівник Gucci образив найбагатших клієнтів бренду",
-    "description": "Після витоку відеозапису керівник компанії перепросив за свої слова, а акції власника Gucci просіли",
-    "content": "Генеральний директор французької групи Kering Лука де Мео опинився в центрі скандалу після витоку відеозапису внутрішньої наради, на якій він обговорював найбагатших клієнтів модних брендів компанії. Керівник назвав їх «божевільними» та заявив, що ко... [1877 chars]",
-    "url": "https://glavcom.ua/world/observe/dojimo-jak-koriv-kerivnik-gucci-obraziv-najbahatshikh-klijentiv-brendu-1165999.html",
-    "image": "https://glavcom.ua/img/article/11659/99_main-v1798648398.webp",
-    "publishedAt": "2026-12-30T16:33:17Z",
-    "lang": "uk",
-    "source": {
-      "id": "170951208432adcfd96b2d9def1a0127",
-      "name": "Главком",
-      "url": "https://glavcom.ua"
-    }
-  },
-  {
-    "id": "ac4c703d35037c8aacb97261b36923e6",
-    "title": "На Львівщині продають ГАЗ-21 Волга 1965 року за $11 500",
-    "description": "У Золочеві виставили на продаж відреставровану Волгу 1965 року з пробігом 1000 км. Подробиці про стан та ціну раритетного седана читайте на Авто24.",
-    "content": "Як повідомляє topgir.com.ua, йдеться про бежевий седан третього покоління у базовій комплектації, який зберігався виключно в сухому гаражі. Під його капотом встановлено 2,4-літровий бензиновий агрегат на 65 кінських сил, що передає тягу на задню вісь... [1034 chars]",
-    "url": "https://24tv.ua/auto/vidrestavrovana_volha_1965_roku_z_novym_motorom_na_lvivshchyni_prodaiut_rarytet_za_tsinoiu_svizhoho_krosovera_n79205",
-    "image": "https://24tv.ua/auto/resources/photos/news/202612/7920599f0e288-668c-477d-b2c9-5391942099fa.jpg",
-    "publishedAt": "2026-12-30T16:15:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "e737a8e76b161ef4526698e2ec5f60c9",
-      "name": "24 Канал",
-      "url": "https://24tv.ua"
-    }
-  },
-  {
-    "id": "129547ab676c24736ef75589639b3d42",
-    "title": "чому акції Tesla падають",
-    "description": "За останні тижні акції SpaceX зросли на 17%, тоді як Tesla просіла. У Bloomberg Intelligence попереджають про брак драйверів для автовиробника найближчим часом.",
-    "content": "Вихід SpaceX на публічний ринок похитнув позиції Tesla серед інвесторів, які шукають альтернативу для вкладень в екосистему Ілона Маска. Водночас скептицизм щодо ШІ-проєктів та зірвані переговори про злиття двох компаній тиснуть на акції автовиробник... [1783 chars]",
-    "url": "https://delo.ua/news/tesla-vitratit-20-mlrd-na-si-do-2030-roku-ale-pributki-kompaniyi-padayut-shho-cekaje-na-akciyi-479162/",
-    "image": "https://delo.ua/static/content/thumbs/1200x630/9/75/kfjxhu---c1200x630x50px50p--789a49bc77ecbc6f9fe76527bdc98759.jpg",
-    "publishedAt": "2026-12-30T15:17:28Z",
-    "lang": "uk",
-    "source": {
-      "id": "089318c55bc4acf31cc81fdec955261d",
-      "name": "Delo.ua",
-      "url": "https://delo.ua"
     }
   }
 ]
