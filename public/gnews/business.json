@@ -1,5 +1,65 @@
 [
   {
+    "id": "0b74e86758c6b0a5c2375c6d7671d7b6",
+    "title": "історія бренду та імперії Inditex Амансіо Ортеги",
+    "description": "Хто стоїть за брендом Bershka. Як колишній кур'єр Амансіо Ортега створив імперію Inditex із чистим прибутком понад 6 мільярдів євро та передав бізнес доньці - Бізнес.",
+    "content": "Хто володіє популярним брендом молодіжного одягу\nЯк зазначають аналітики Forbes, за глобальною мережею Bershka стоїть іспанський холдинг Inditex. Головним акціонером та ідейним натхненником корпорації залишається мільярдер Амансіо Ортега Гаона, який ... [2102 chars]",
+    "url": "https://24tv.ua/business/hto-vlasnik-bershka-istoriya-brendu-imperiyi-inditex-amansio_n3235430",
+    "image": "https://24tv.ua/resources/photos/news/202612/3235430.jpg?v=1798560668000&w=1200&h=675&fit=cover",
+    "publishedAt": "2026-12-31T20:00:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
+    }
+  },
+  {
+    "id": "e8bd94090ed591cc941b71b47f86d538",
+    "title": "Долар показав найбільше річне зростання, а євро - найбільше падіння з 2015 року: які причини",
+    "description": "УНН Слайдер ✎ Індекс долара зріс приблизно на 9%, а євро подешевшав на 9,9%. Для обох валют це найбільші річні зміни з 2015 року.",
+    "content": "Американський долар завершує цей рік з найбільшим зростанням за останні 10 років. На його курс вплинула жорстка монетарна політика Федеральної резервної системи США (ФРС) та інвестиції в технології ШІ. Про це повідомляє Reuters, пише УНН.\nЗа даними в... [774 chars]",
+    "url": "https://unn.ua/news/dolar-pokazav-naibilshe-richne-zrostannia-a-yevro-naibilshe-padinnia-z-2015-roku-yaki-prychyny",
+    "image": "https://unn.ua/img/2026/12/31/1798744382-1479-large.webp",
+    "publishedAt": "2026-12-31T19:18:53Z",
+    "lang": "uk",
+    "source": {
+      "id": "052123f557cbbddd4dd84cb648e3b977",
+      "name": "Українські Національні Новини (УНН)",
+      "url": "https://unn.ua"
+    }
+  },
+  {
+    "id": "358056e40c22701030643edf93a39f41",
+    "title": "Вартість утримання авто в Україні",
+    "description": "Скільки коштує утримувати авто за пробігу 15 000 км на рік. Порівнюємо бензин, ГБО й електрокар, ціни на ТО та додаткові витрати взимку.",
+    "content": "Станом на 28 грудня 2026 року бензин А-95 в Україні коштував у середньому 77,03 грн/л, дизель – 89,50 грн/л, автогаз – 56,41 грн/л. Для розрахунку беремо ціни з моніторингу AZS-UA та однаковий річний пробіг. Порівнюємо повсякденні витрати, які можна ... [4604 chars]",
+    "url": "https://24tv.ua/auto/u_skilky_obiishlos_utrymuvaty_avto_v_ukraini_v_2026_rotsi_benzyn_haz_i_elektryka_n79128",
+    "image": "https://24tv.ua/auto/resources/photos/news/202612/791288dcfd9e1-a5d1-4e28-bb8e-960eec7974e6.jpg",
+    "publishedAt": "2026-12-31T18:50:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
+    }
+  },
+  {
+    "id": "8225f81867a4bd9507d7d3e13027edb4",
+    "title": "Найпопулярніші авто у Європі в 2026 році",
+    "description": "За січень–листопад 2026 року Renault Clio залишився найпопулярнішим авто Європи, хоча його продажі впали на 13,2%. Tesla Model Y посіла друге місце, додавши 41,3%.",
+    "content": "Незважаючи на зниження продажів на 13,2%, Renault Clio залишається лідером європейського авторинку, який за 2026 рік зріс на 4,8%.\nЗа січень–листопад 2026 року європейці придбали 14 493 535 нових автомобілів. Попри відчутне падіння попиту, французьки... [1897 chars]",
+    "url": "https://today.ua/496839-najpopulyarnishi-avto-yevropi-u-2026-roci-yaka-model-lidiruye-popri-padinnya-prodazhiv/",
+    "image": "https://today.ua/storage/images/media/dec2026/22786-renault-clio-crop-1200-675.webp",
+    "publishedAt": "2026-12-31T18:06:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "3c4c1bd00c486397f0eed2b180a72c3c",
+      "name": "Today.ua",
+      "url": "https://today.ua"
+    }
+  },
+  {
     "id": "15649cc17c9dabef38d36f4d2dce3e03",
     "title": "Чотири старі MacBook перетворились на сервер для запуску ШІ",
     "description": "Розробник зібрав компактний сервер з чотирьох старих Macbook на якому без проблем запускає Claude.",
@@ -87,66 +147,6 @@
       "id": "5f3893b2bdd83721567eef82ac0a6d2e",
       "name": "Korrespondent.net",
       "url": "https://ua.korrespondent.net"
-    }
-  },
-  {
-    "id": "0114b76d247c54ee523c93ff4bee4339",
-    "title": "BMW збільшила заявлений запас ходу iX5 до 734 км",
-    "description": "Електричний кросовер BMW 2027 модельного року підвищив оцінку запасу ходу до за методикою EPA з 700 до 734 км.",
-    "content": "Електричний кросовер BMW 2027 модельного року підвищив оцінку запасу ходу до за методикою EPA з 700 до 734 км.\nBMW вдруге підвищила попередню оцінку запасу ходу електричного кросовера iX5 ще до початку його продажів у США, повідомляє Electrek. На аме... [1383 chars]",
-    "url": "https://ua.korrespondent.net/lifestyle/motors/4941687-BMW-zbilshyla-zaiavlenyi-zapas-khodu-iX5-do-734-km",
-    "image": "https://kor.ill.in.ua/m/1260x900/4693308.jpg",
-    "publishedAt": "2026-12-30T19:23:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "5f3893b2bdd83721567eef82ac0a6d2e",
-      "name": "Korrespondent.net",
-      "url": "https://ua.korrespondent.net"
-    }
-  },
-  {
-    "id": "041f79e0cddc7be59e2047f4ed49eb3d",
-    "title": "Reebok, \"Арсен\", Koton. 10 брендів і мереж, які залишили український ринок у 2026 році",
-    "description": "Чому закрилися магазини Reebok, \"Арсену\" та Koton, що відбувається з \"Чистенько\" й \"Сирним королівством\" і де ще можна купити товари цих брендів.",
-    "content": "Фото: колаж Retailers.ua\nУ травні львів’яни востаннє купували продукти в \"Арсені\", а вже в серпні за двома знайомими адресами містяни вперше зайшли до NOVUS. Цієї ж весни Reebok і турецький бренд одягу Koton закрили свої останні фірмові магазини в Ук... [11029 chars]",
-    "url": "https://retailers.ua/news/menedjment/reebok-arsen-koton-10-brendiv-i-merej-z-yakimi-ukrayina-poproschalasya-u-2026-rotsi",
-    "image": "https://retailers.ua/media/news/364-s/00/22/22899/4-4-35497.jpg",
-    "publishedAt": "2026-12-30T19:05:19Z",
-    "lang": "uk",
-    "source": {
-      "id": "e1db65ee22b4e2d08bcca5c44a306103",
-      "name": "Retailers.ua",
-      "url": "https://retailers.ua"
-    }
-  },
-  {
-    "id": "acfe76b55ac772497bd8061956e4ea48",
-    "title": "Інженери компанії Маска таємно використовували моделі ШІ Anthropic для навчання чатбота Grok",
-    "description": "Інженери компанії Маска таємно використовували моделі ШІ Anthropic для навчання чатбота Grok - однак компанія Anthropic це помітила і доступ заблокували",
-    "content": "Інженери компанії SpaceX, що належить американському мільярдеру Ілону Маску, таємно використовували моделі штучного інтелекту Anthropic для навчання свого чатбота Grok. Anthropic це помітила, і доступ перекрили.\nПро це пише The New York Times з посил... [1297 chars]",
-    "url": "https://babel.ua/news/132889-nyt-inzheneri-spacex-ponad-rid-tayemno-navchali-grok-na-modelyah-anthropic-kompaniya-pomitila-ce-i-zakrila-dostup",
-    "image": "https://babel.ua/static/content/frtlki9g/thumbs/1200x630/4/e7/af93a69093757cf8412bb476bb1b9e74.jpg?v=8530",
-    "publishedAt": "2026-12-30T18:29:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "d5c141466738ababa5e945e8f8127bbf",
-      "name": "Бабель",
-      "url": "https://babel.ua"
-    }
-  },
-  {
-    "id": "e3a8ba387f2c58ffeeb272298186071e",
-    "title": "ТОП-10 вживаних кросоверів з-за кордону в Україні",
-    "description": "Українці пригнали понад 118 тисяч кросоверів за 11 місяців. Які моделі стали найпопулярнішими та яким моторам віддають перевагу, дізнавайтеся на Авто24.",
-    "content": "Згідно зі статистикою асоціації Укравтопром, абсолютна більшість покупців вживаних паркетників віддає перевагу бензиновим двигунам. Такі модифікації охопили 58% усього обсягу ввезених кросоверів, суттєво потіснивши дизельні агрегати.\nДизелю віддали п... [1475 chars]",
-    "url": "https://24tv.ua/auto/krosovery_zakhopyly_ponad_polovynu_importu_avto_top_10_uliublentsiv_ukraintsiv_n79200",
-    "image": "https://24tv.ua/auto/resources/photos/news/202612/79200018284b2-3ce5-4be9-a67d-07afe5631da1.jpg",
-    "publishedAt": "2026-12-30T17:15:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "e737a8e76b161ef4526698e2ec5f60c9",
-      "name": "24 Канал",
-      "url": "https://24tv.ua"
     }
   }
 ]
