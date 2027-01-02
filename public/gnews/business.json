@@ -1,5 +1,50 @@
 [
   {
+    "id": "99d9cae573db7f6a9888ef4112e9e94c",
+    "title": "YSIM закриває всі магазини в Україні. Які причини рішення",
+    "description": "YSIM закриває всі 10 магазинів і зупиняє виробництво через падіння купівельної спроможності та погіршення безпекової ситуації.",
+    "content": "Фото: YSIM\nУкраїнський бренд одягу YSIM закриває всі фізичні магазини та зупиняє виробництво. Про це компанія повідомила на офіційному сайті та у своїх соціальних мережах. Інформацію також підтвердила СЕО компанії Анна Усатенко в коментарі LIGA.net\nО... [1066 chars]",
+    "url": "https://retailers.ua/news/menedjment/ukrayinskiy-brend-odyagu-ysim-zakrivaye-magazini-i-zupinyaye-virobnitstvo",
+    "image": "https://retailers.ua/media/news/364-s/00/23/23024/52132282205582857452-35570.jpg",
+    "publishedAt": "2027-01-01T13:03:43Z",
+    "lang": "uk",
+    "source": {
+      "id": "e1db65ee22b4e2d08bcca5c44a306103",
+      "name": "Retailers.ua",
+      "url": "https://retailers.ua"
+    }
+  },
+  {
+    "id": "498419e18a609436ecde081239dcae75",
+    "title": "Гордон Рамзі купив 815-сильний Ford Mustang GTD за 380 тисяч доларів",
+    "description": "Зірковий шеф Гордон Рамзі поповнив колекцію карбоновим Ford Mustang GTD потужністю 815 к.с. Усі технічні подробиці та деталі покупки читайте на Авто24.",
+    "content": "Як повідомляє американське видання Motor1, новеньке купе доставили зірковому клієнту через дилерський центр Galpin Motors у Лос-Анджелесі. Президент автосалону Бо Бекманн особисто показав фото передачі машини, жартома охрестивши її \"Chef Special Liqu... [2031 chars]",
+    "url": "https://24tv.ua/auto/hordon_ramzi_kupyv_815_sylnyi_ford_mustang_gtd_za_380_tysiach_dolariv_n79109",
+    "image": "https://24tv.ua/auto/resources/photos/news/202612/791092f98cef7-8bba-4530-a5f7-ff4c73f77afa.jpg",
+    "publishedAt": "2027-01-01T12:45:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "e737a8e76b161ef4526698e2ec5f60c9",
+      "name": "24 Канал",
+      "url": "https://24tv.ua"
+    }
+  },
+  {
+    "id": "d6c08c39d6d7d9539c17f4e60827a7cd",
+    "title": "Роботи Tesla навчилися грати у футбол і переносити дивани",
+    "description": "Tesla показала відео з гуманоїдними роботами Optimus Gen 3, які грають у футбол, переносять меблі та виконують інші завдання без дистанційного керування. Компанія також продемонструвала оновлений дизайн роботів і розповіла про їхнє навчання.",
+    "content": "Tesla опублікувала відео з третім поколінням гуманоїдного робота Optimus, у якому показала його автономні можливості. Роботи грають у футбол, переносять меблі, збирають предмети з полиць і пересуваються нерівною поверхнею без дистанційного керування ... [1760 chars]",
+    "url": "https://mezha.ua/news/tesla-pokazala-robotiv-optimus-gen-3-318774/",
+    "image": "https://img.mezha.ua/mezha/images/doc/c/a/340676/caca2716f452822e29a3a55fe20e757f.jpeg?w=1200&q=85&stamp=1798805365",
+    "publishedAt": "2027-01-01T12:19:00Z",
+    "lang": "uk",
+    "source": {
+      "id": "6b0257d31504a630dde7752eed4e1e39",
+      "name": "Mezha",
+      "url": "https://mezha.ua"
+    }
+  },
+  {
     "id": "e500af8521326e56e750f3f1d9f5464f",
     "title": "Працюватимуть по 16 годин на день: гуманоїдні роботи виходять на заводи у Німеччині",
     "description": "Гуманоїдні роботи вже з січня почнуть працювати одразу на кількох підприємствах в Німеччині, маючи серйозну перевагу над людьми.",
@@ -102,51 +147,6 @@
       "id": "052123f557cbbddd4dd84cb648e3b977",
       "name": "Українські Національні Новини (УНН)",
       "url": "https://unn.ua"
-    }
-  },
-  {
-    "id": "358056e40c22701030643edf93a39f41",
-    "title": "Вартість утримання авто в Україні",
-    "description": "Скільки коштує утримувати авто за пробігу 15 000 км на рік. Порівнюємо бензин, ГБО й електрокар, ціни на ТО та додаткові витрати взимку.",
-    "content": "Станом на 28 грудня 2026 року бензин А-95 в Україні коштував у середньому 77,03 грн/л, дизель – 89,50 грн/л, автогаз – 56,41 грн/л. Для розрахунку беремо ціни з моніторингу AZS-UA та однаковий річний пробіг. Порівнюємо повсякденні витрати, які можна ... [4604 chars]",
-    "url": "https://24tv.ua/auto/u_skilky_obiishlos_utrymuvaty_avto_v_ukraini_v_2026_rotsi_benzyn_haz_i_elektryka_n79128",
-    "image": "https://24tv.ua/auto/resources/photos/news/202612/791288dcfd9e1-a5d1-4e28-bb8e-960eec7974e6.jpg",
-    "publishedAt": "2026-12-31T18:50:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "e737a8e76b161ef4526698e2ec5f60c9",
-      "name": "24 Канал",
-      "url": "https://24tv.ua"
-    }
-  },
-  {
-    "id": "8225f81867a4bd9507d7d3e13027edb4",
-    "title": "Найпопулярніші авто у Європі в 2026 році",
-    "description": "За січень–листопад 2026 року Renault Clio залишився найпопулярнішим авто Європи, хоча його продажі впали на 13,2%. Tesla Model Y посіла друге місце, додавши 41,3%.",
-    "content": "Незважаючи на зниження продажів на 13,2%, Renault Clio залишається лідером європейського авторинку, який за 2026 рік зріс на 4,8%.\nЗа січень–листопад 2026 року європейці придбали 14 493 535 нових автомобілів. Попри відчутне падіння попиту, французьки... [1897 chars]",
-    "url": "https://today.ua/496839-najpopulyarnishi-avto-yevropi-u-2026-roci-yaka-model-lidiruye-popri-padinnya-prodazhiv/",
-    "image": "https://today.ua/storage/images/media/dec2026/22786-renault-clio-crop-1200-675.webp",
-    "publishedAt": "2026-12-31T18:06:00Z",
-    "lang": "uk",
-    "source": {
-      "id": "3c4c1bd00c486397f0eed2b180a72c3c",
-      "name": "Today.ua",
-      "url": "https://today.ua"
-    }
-  },
-  {
-    "id": "15649cc17c9dabef38d36f4d2dce3e03",
-    "title": "Чотири старі MacBook перетворились на сервер для запуску ШІ",
-    "description": "Розробник зібрав компактний сервер з чотирьох старих Macbook на якому без проблем запускає Claude.",
-    "content": "Розробник Бас Нейголт перетворив чотири старі MacBook на домашню серверну стійку для ШІ-агентів. Його основний ноутбук перестав справлятися, коли одночасно працювали від 15 до 40 сесій програмування.\nЧому одного MacBook забракло\nСамі агенти майже не ... [2460 chars]",
-    "url": "https://itc.ua/ua/novini/chotyry-stari-macbook-peretvorylys-na-server-dlya-zapusku-shi/",
-    "image": "https://cdn.itc.ua/uploads/2026/12/developer-turns-old-macbooks-into-test-servers-for-up-to-40-ai-agents.jpg",
-    "publishedAt": "2026-12-31T15:30:28Z",
-    "lang": "uk",
-    "source": {
-      "id": "391d17d071b755a4bda37c1b43f47c2c",
-      "name": "ITC.ua",
-      "url": "https://itc.ua"
     }
   }
 ]
